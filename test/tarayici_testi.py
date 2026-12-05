@@ -41,6 +41,8 @@ def cevapla(p, limit=200, foto_tipler=None):
         if foto_tipler is not None and anahtar not in gorulen:
             foto(p, f"tip-{len(gorulen):02d}")
         gorulen[anahtar] = gorulen.get(anahtar, 0) + 1
+        if p.locator("[data-ac]").count():
+            p.locator("[data-ac]").click(); p.wait_for_timeout(80)
         if p.locator("[data-ogren]").count():
             (p.locator("[data-biliyorum]") if random.random() < 0.2 else p.locator("[data-ogren]")).click()
         elif p.locator("[data-goster]").count():
@@ -138,7 +140,8 @@ with sync_playwright() as pw:
         p.goto(URL); p.wait_for_selector(".kurulum")
         p.click("[data-basla]"); p.wait_for_selector(".ana"); foto(p, f"{ad}-ana")
         p.click("[data-calis]"); p.wait_for_selector(".calis")
-        p.click("[data-ogren]"); p.wait_for_timeout(200); foto(p, f"{ad}-kart")
+        foto(p, f"{ad}-kart-kapali")
+        p.click("[data-kart]"); p.wait_for_timeout(200); foto(p, f"{ad}-kart")
         ctx.close()
     b.close()
 

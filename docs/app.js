@@ -7,7 +7,7 @@ const GUN = 864e5, DK = 6e4, SAAT = 36e5;
 const TUR_BOYU = 20;                       // bir turdaki cevap sayısı
 const CEKIRDEK = { k: 850, p: 250, b: 150 }; // grup başına çekirdek deste
 const KARISIM = { k: 0.65, p: 0.23, b: 0.12 };
-const VARSAYILAN = { theme: null, ex1: '2027-02-28', ex2: '2027-03-28', tts: true, hedef: 15 };
+const VARSAYILAN = { theme: null, ex1: '2027-02-28', ex2: '2027-03-28', ad1: 'YÖKDİL', ad2: 'YDS', tts: true, hedef: 15 };
 
 const TEMALAR = [
   { id: 'kagit', ad: 'Kâğıt', bg: '#f4efe4', sf: '#fffdf7', ink: '#2a2520', ac: '#27467a', f: 'var(--serif)' },
@@ -350,7 +350,8 @@ function anaEkran() {
     const t = S.settings[k]; if (!t) return '';
     const g = gunFarki(t);
     if (g < 0) return '';
-    return `<span class="cip ${i === 0 || !S.settings.ex1 || gunFarki(S.settings.ex1) < 0 ? 'vurgu' : ''}">${i + 1}. sınav · ${g === 0 ? 'bugün' : g + ' gün'}</span>`;
+    const ad = S.settings['ad' + (i + 1)] || `${i + 1}. sınav`;
+    return `<span class="cip ${i === 0 || !S.settings.ex1 || gunFarki(S.settings.ex1) < 0 ? 'vurgu' : ''}">${kac(ad)} · ${g === 0 ? 'bugün' : g + ' gün'}</span>`;
   }).join('');
   // son 7 gün
   const gunler = [];
@@ -482,22 +483,42 @@ function tanisEkran(k) {
   const detay = [];
   if (k.fn) detay.push(`<span class="cip">İşlev: ${kac(k.fn.join(' / '))}</span>`);
   if (k.y) detay.push(`<span class="cip">Arkasından: ${kac(YAPI[k.y].ad)}</span>`);
+  // Önce yalnız İngilizcesi; anlam dokununca açılır, karar düğmeleri ondan sonra gelir
   calisCerceve(`
-    <article class="yuzey kart">
+    <article class="yuzey kart kapali" data-kart>
       ${kartUst(k, 'yeni kart')}
       <div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>
       <div class="ayrac"></div>
-      <div class="anlam">${kac(k.tr)}</div>
-      ${detay.length ? `<div class="kart-ust">${detay.join('')}</div>` : ''}
-      ${k.y ? `<div class="ornek-kutu" lang="en">${YAPI[k.y].ornek}</div>` : ''}
-      <div class="ipucu">YDS'de ${k.n} kez geçti${k.dc ? `, ${k.dc} kez doğru cevap oldu` : ''}.</div>
+      <div class="anlam bekliyor" data-anlam>Anlamını tahmin et, sonra dokun.</div>
+      <div class="gizli" data-detay>
+        ${detay.length ? `<div class="kart-ust">${detay.join('')}</div>` : ''}
+        ${k.y ? `<div class="ornek-kutu" lang="en">${YAPI[k.y].ornek}</div>` : ''}
+        <div class="ipucu">YDS'de ${k.n} kez geçti${k.dc ? `, ${k.dc} kez doğru cevap oldu` : ''}.</div>
+      </div>
     </article>`,
-    `<div class="iki">
-      <button class="btn ikincil" data-biliyorum>Zaten biliyorum</button>
-      <button class="btn birincil" data-ogren>Öğren</button>
-    </div>`);
+    `<button class="btn birincil tam" data-ac>Anlamını göster</button>`);
   if (S.settings.tts) setTimeout(() => oku(k.en, $('.ses')), 250);
+  const ac = () => {
+    const kart = $('[data-kart]');
+    if (!kart || !kart.classList.contains('kapali')) return;
+    etkilesim();
+    kart.classList.remove('kapali');
+    const a = $('[data-anlam]'); a.textContent = k.tr; a.classList.remove('bekliyor');
+    $('[data-detay]').classList.remove('gizli');
+    $('.alt').innerHTML = `<div class="iki">
+      <button class="btn ikincil" data-biliyorum>Zaten biliyordum</button>
+      <button class="btn birincil" data-ogren>Öğren</button>
+    </div>`;
+    tanisKarar(k);
+  };
+  $('[data-ac]').onclick = ac;
+  $('[data-kart]').onclick = e => { if (!e.target.closest('[data-oku]')) ac(); };
+  klavye = e => { if (e.key === ' ' || e.key === 'Enter') ac(); };
+}
+function tanisKarar(k) {
+  klavye = e => { if (e.key === '1') $('[data-biliyorum]').click(); else if (e.key === '2' || e.key === 'Enter') $('[data-ogren]').click(); };
   $('[data-ogren]').onclick = () => {
+    klavye = null;
     etkilesim();
     OT.q.shift(); OT.yeni++; bugun().n++;
     S.cards[k.id] = { ...(S.cards[k.id] || {}), st: 'n', u: Date.now() };
@@ -506,6 +527,7 @@ function tanisEkran(k) {
     kaydet(); siradaki();
   };
   $('[data-biliyorum]').onclick = () => {
+    klavye = null;
     etkilesim();
     OT.q.shift(); bugun().n++;
     biliniyorIsaretle(k.id);
@@ -594,12 +616,12 @@ function cevirEkran(k) {
       ${kartUst(k, 'hatırlıyor musun?')}
       <div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>
       <div class="ayrac"></div>
-      <div class="anlam" data-anlam style="color:var(--muted)">Anlamını düşün, sonra göster.</div>
+      <div class="anlam bekliyor" data-anlam>Anlamını düşün, sonra dokun.</div>
     </article>`,
     `<button class="btn birincil tam" data-goster>Göster</button>`);
   const goster_ = () => {
     etkilesim();
-    $('[data-anlam]').textContent = k.tr; $('[data-anlam]').style.color = '';
+    $('[data-anlam]').textContent = k.tr; $('[data-anlam]').classList.remove('bekliyor');
     const c = S.cards[k.id];
     const et = [1, 2, 3, 4].map(g => planla(c, g, Date.now(), false).etiket);
     $('.alt').innerHTML = `<div class="notlar">
@@ -611,6 +633,7 @@ function cevirEkran(k) {
     klavye = e => { const n = parseInt(e.key, 10); if (n >= 1 && n <= 4) $(`[data-g="${n}"]`).click(); };
   };
   $('[data-goster]').onclick = goster_;
+  $('[data-kart]').onclick = e => { if (!e.target.closest('[data-oku]') && $('[data-goster]')) goster_(); };
   klavye = e => { if (e.key === ' ' || e.key === 'Enter') goster_(); };
 }
 
@@ -784,8 +807,8 @@ function ayarlarAc() {
     <div class="grup"><span class="etiket">Tema</span>${temaIzgara(aktifTema)}</div>
     <div class="grup"><span class="etiket">Sınav tarihleri</span>
       <div class="liste">
-        <label>1. sınav <input type="date" data-ex="ex1" value="${st.ex1 || ''}"></label>
-        <label>2. sınav <input type="date" data-ex="ex2" value="${st.ex2 || ''}"></label>
+        <label class="sinav-satir"><input class="sinav-ad" type="text" data-ad="ad1" value="${kac(st.ad1 || '')}" placeholder="1. sınav" aria-label="1. sınavın adı"> <input type="date" data-ex="ex1" value="${st.ex1 || ''}"></label>
+        <label class="sinav-satir"><input class="sinav-ad" type="text" data-ad="ad2" value="${kac(st.ad2 || '')}" placeholder="2. sınav" aria-label="2. sınavın adı"> <input type="date" data-ex="ex2" value="${st.ex2 || ''}"></label>
       </div>
       <p class="kucuk-not" style="margin:8px 4px 0">Günlük yeni kart sayısı ilk sınava göre ayarlanır.</p>
     </div>
@@ -820,6 +843,7 @@ function ayarlarAc() {
     $$('[data-tema]', sayfa).forEach(x => x.classList.toggle('secili', x === b));
   });
   $$('[data-ex]', sayfa).forEach(i => i.onchange = () => { st[i.dataset.ex] = i.value || null; kaydet(); });
+  $$('[data-ad]', sayfa).forEach(i => i.onchange = () => { st[i.dataset.ad] = i.value.trim(); kaydet(); });
   $('[data-hedef]', sayfa).onchange = e => { st.hedef = +e.target.value; kaydet(); };
   $('[data-tts]', sayfa).onchange = e => { st.tts = e.target.checked; kaydet(); if (st.tts) oku('hello'); };
   $('[data-yedekle]', sayfa).onclick = yedekPaylas;
@@ -932,8 +956,8 @@ function karsilamaEkran() {
     <div class="grup" style="margin:0"><span class="etiket" style="display:block;margin:0 4px 8px">Temanı seç</span>${temaIzgara(aktif)}</div>
     <div class="grup" style="margin:0"><span class="etiket" style="display:block;margin:0 4px 8px">Sınav tarihlerin</span>
       <div class="liste">
-        <label>1. sınav <input type="date" data-ex="ex1" value="${st.ex1}"></label>
-        <label>2. sınav <input type="date" data-ex="ex2" value="${st.ex2}"></label>
+        <label class="sinav-satir"><input class="sinav-ad" type="text" data-ad="ad1" value="${kac(st.ad1 || '')}" placeholder="1. sınav" aria-label="1. sınavın adı"> <input type="date" data-ex="ex1" value="${st.ex1}"></label>
+        <label class="sinav-satir"><input class="sinav-ad" type="text" data-ad="ad2" value="${kac(st.ad2 || '')}" placeholder="2. sınav" aria-label="2. sınavın adı"> <input type="date" data-ex="ex2" value="${st.ex2}"></label>
       </div>
     </div>
     <button class="btn birincil tam" data-eleme>Önce bildiklerimi ayıklayayım</button>
@@ -942,6 +966,7 @@ function karsilamaEkran() {
   </div>`;
   $$('[data-tema]').forEach(b => b.onclick = () => { st.theme = b.dataset.tema; temaUygula(st.theme); kaydet(); $$('[data-tema]').forEach(x => x.classList.toggle('secili', x === b)); });
   $$('[data-ex]').forEach(i => i.onchange = () => { st[i.dataset.ex] = i.value || null; kaydet(); });
+  $$('[data-ad]').forEach(i => i.onchange = () => { st[i.dataset.ad] = i.value.trim(); kaydet(); });
   const bitir = () => { S.hosgeldin = 1; if (!st.theme) st.theme = aktif; kaydet(true); };
   $('[data-eleme]').onclick = () => { bitir(); goster('eleme'); };
   $('[data-basla]').onclick = () => { bitir(); goster('ana'); };
