@@ -961,14 +961,15 @@ async function swKaydet() {
   if (!('serviceWorker' in navigator) || location.protocol === 'file:') return;
   try {
     const reg = await navigator.serviceWorker.register('sw.js');
-    const hazir = w => toast('Yeni sürüm hazır', { ad: 'Yenile', f: () => w.postMessage('gec') });
+    let istendi = false; // yalnız kullanıcı "Yenile"ye dokunduysa yeniden yükle (ilk kurulumda değil)
+    const hazir = w => toast('Yeni sürüm hazır', { ad: 'Yenile', f: () => { istendi = true; w.postMessage('gec'); } });
     if (reg.waiting && navigator.serviceWorker.controller) hazir(reg.waiting);
     reg.addEventListener('updatefound', () => {
       const w = reg.installing;
       w?.addEventListener('statechange', () => { if (w.state === 'installed' && navigator.serviceWorker.controller) hazir(w); });
     });
     let yenilendi = false;
-    navigator.serviceWorker.addEventListener('controllerchange', () => { if (!yenilendi) { yenilendi = true; kaydet(true); location.reload(); } });
+    navigator.serviceWorker.addEventListener('controllerchange', () => { if (istendi && !yenilendi) { yenilendi = true; kaydet(true); location.reload(); } });
     document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') reg.update().catch(() => {}); });
   } catch (e) { /* çevrimdışı ilk açılış vb. */ }
 }
