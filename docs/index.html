@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>YDS Kelime Defteri</title>
+<meta name="description" content="YDS 2020–2026 sınavlarında çıkan kelime ve kalıplarla aralıklı tekrar çalışması">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="YDS Kelime">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#f5f1e8" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1420" media="(prefers-color-scheme: dark)">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikon-180.png">
+<link rel="icon" type="image/png" href="ikon-192.png">
+<link rel="stylesheet" href="style.css">
+<script>
+  // Tema, ilk boyamadan önce uygulanır (yanıp sönme olmasın)
+  try {
+    var s = JSON.parse(localStorage.getItem('yds.v1') || '{}').settings || {};
+    var t = s.theme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'gece' : 'kagit');
+    document.documentElement.dataset.theme = t;
+  } catch (e) { document.documentElement.dataset.theme = 'kagit'; }
+</script>
+</head>
+<body>
+<div id="app" aria-live="polite"><div class="yukleniyor"><span></span></div></div>
+<div id="toast" role="status"></div>
+<script src="app.js" defer></script>
+</body>
+</html>

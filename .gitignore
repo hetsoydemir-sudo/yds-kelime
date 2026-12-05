@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.DS_Store
+# Kaynak PDF ve ondan çıkan ham tablo depoya girmez (telif: Enes Özdemir)
+veri/kaynak.pdf
+veri/ham.json
