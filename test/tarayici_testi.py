@@ -72,6 +72,7 @@ with sync_playwright() as pw:
     # 2) Karşılama → tema → eleme
     ctx, p = sayfa_ac(b)
     p.goto(URL); p.wait_for_selector(".kurulum"); foto(p, "02-karsilama")
+    p.evaluate("KORUMA_MS = 0")  # robot insandan hızlı tıklar; çift dokunma koruması 8. bölümde ayrıca sınanıyor
     p.click("[data-tema='kagit']")
     p.click("[data-eleme]"); p.wait_for_selector(".eleme-kart"); foto(p, "03-eleme")
     p.click("[data-surukle]"); p.wait_for_timeout(100); foto(p, "04-eleme-anlam")
@@ -105,6 +106,39 @@ with sync_playwright() as pw:
     p.click("[data-usta]"); p.wait_for_selector(".calis"); foto(p, "09-usta")
     t2 = cevapla(p, limit=80); print("usta tipleri:", t2); foto(p, "10-usta-ozet")
     p.click("[data-ana]")
+
+    # 4b) Listelerim: liste ekranı, arama, listeye göre eleme ve çalışma
+    p.wait_for_selector(".listelerim"); foto(p, "12-ana-listelerim")
+    ilk_yeniler = p.evaluate("yeniKartlar(8).map(k => (k.ls ? 'L:' : '') + k.en)")
+    print("ilk 8 yeni kart (L: liste):", ilk_yeniler)
+    p.click("[data-liste='a']"); p.wait_for_selector(".liste-ekran"); foto(p, "13-liste-akindil")
+    toplam = p.locator(".kelime-satir").count()
+    p.fill("[data-ara]", "katlan"); p.wait_for_timeout(150)
+    gorunen = p.locator(".kelime-satir:visible")
+    print("aramada 'katlan': görünen", gorunen.count(), "/", toplam, gorunen.all_inner_texts()[:4])
+    assert 0 < gorunen.count() < 10, "arama satırları gizlemiyor"
+    foto(p, "14-liste-arama")
+    p.fill("[data-ara]", "qqqq"); p.wait_for_timeout(100)
+    assert p.locator("[data-sonuc-yok]").is_visible() and p.locator(".kelime-satir:visible").count() == 0
+    p.fill("[data-ara]", ""); p.wait_for_timeout(100)
+    assert p.locator(".kelime-satir:visible").count() == toplam
+    p.click("[data-l-eleme]"); p.wait_for_selector(".eleme-kart")
+    print("liste elemesi başlığı:", p.inner_text(".calis-ust .etiket"))
+    for i in range(6):
+        p.click("[data-sag]" if i % 2 else "[data-sol]"); p.wait_for_timeout(230)
+    p.click("[data-kapat]"); p.wait_for_selector(".liste-ekran")
+    p.click("[data-l-calis]"); p.wait_for_selector(".calis")
+    if p.locator("[data-ac]").count():
+        p.click("[data-ac]"); p.wait_for_timeout(150); foto(p, "15-liste-tanis-acik")
+    tl = cevapla(p, limit=60); print("liste oturumu tipleri:", tl)
+    p.click("[data-ana]"); p.wait_for_selector(".liste-ekran"); foto(p, "16-liste-sonra")
+    ld = p.evaluate("listeDurum('a')"); print("akındil durumu:", ld)
+    if ld["bil"]:
+        p.click("[data-filtre='bil']"); p.wait_for_timeout(100)
+        print("'elendi' süzgeci:", p.locator(".kelime-satir:visible").count(), "satır (beklenen", ld["bil"], ")")
+        assert p.locator(".kelime-satir:visible").count() == ld["bil"]
+        foto(p, "17-liste-suzgec"); p.click("[data-filtre='bil']")
+    p.click("[data-geri-ana]"); p.wait_for_selector(".ana")
 
     # 5) Ayarlar ve temalar
     p.click("[data-ayar]"); p.wait_for_selector(".sayfa"); p.wait_for_timeout(400); foto(p, "11-ayarlar")
@@ -142,7 +176,53 @@ with sync_playwright() as pw:
         p.click("[data-calis]"); p.wait_for_selector(".calis")
         foto(p, f"{ad}-kart-kapali")
         p.click("[data-kart]"); p.wait_for_timeout(200); foto(p, f"{ad}-kart")
+        alt = p.locator(".alt .btn").first.bounding_box()
+        print(ad, "karar düğmesi ekranda mı:", alt["y"] + alt["height"] <= h, f"(alt kenar {alt['y'] + alt['height']:.0f} / {h})")
         ctx.close()
+
+    # 8) Çift dokunma ve mantık kontrolleri (koruma açık, gerçek süreler)
+    ctx, p = sayfa_ac(b)
+    p.goto(URL); p.wait_for_selector(".kurulum"); p.click("[data-basla]"); p.wait_for_selector(".ana")
+    p.dblclick("[data-calis]"); p.wait_for_timeout(500)
+    r = p.evaluate("({cevap: OT.cevap, kartlar: Object.keys(S.cards).length, ac: !!document.querySelector('[data-ac]')})")
+    print("'Çalışmaya başla' çift dokunma:", r); assert r["cevap"] == 0 and r["kartlar"] == 0 and r["ac"]
+    p.dblclick("[data-ac]"); p.wait_for_timeout(500)
+    r = p.evaluate("({kartlar: Object.values(S.cards).map(c => c.st), karar: !!document.querySelector('[data-ogren]')})")
+    print("'Anlamını göster' çift dokunma:", r); assert r["kartlar"] == [] and r["karar"]
+    p.click("[data-ogren]"); p.wait_for_timeout(450)
+    n1 = p.evaluate("bugun().n")
+    p.click("[data-kapat]"); p.wait_for_selector(".ana"); p.wait_for_timeout(400)
+    p.click("[data-calis]"); p.wait_for_selector(".calis")
+    r = p.evaluate("({n: bugun().n, ilk: OT.q[0], tn: Object.entries(S.cards).filter(([i, c]) => c.tn).map(([i]) => i)})")
+    print("yarım kalan tanışma:", r, "önce n =", n1)
+    assert r["n"] == n1 and r["ilk"]["tur"] == "soru" and r["ilk"]["id"] in r["tn"]
+    p.wait_for_timeout(450); p.click("[data-kapat]"); p.wait_for_selector(".ana")
+    p.evaluate("goster('eleme')"); p.wait_for_selector(".eleme-kart"); p.wait_for_timeout(300)
+    p.dblclick("[data-sag]"); p.wait_for_timeout(500)
+    r = p.evaluate("ELEME.gecmis.length"); print("elemede çift dokunma, karar sayısı:", r); assert r == 1
+    p.click("[data-kapat]"); p.wait_for_selector(".ana")
+    r = p.evaluate("""() => {
+      // 1) Yanlış sonra doğru: '1 g' denen kart bugün yeniden gelmesin
+      const k = KARTLAR.find(x => !S.cards[x.id]); const t = Date.now();
+      const a = planla(null, 1, t, false).n, b = planla(a, 3, t + 6e4, false);
+      S.cards[k.id] = b.n; const bugunGelir = bugunVadeli().some(x => x.id === k.id); delete S.cards[k.id];
+      // 2) Çeldiriciler: aynı eş anlam grubundan ya da listede yan yana duran kart çıkmasın
+      let ihlal = 0, deneme = 0;
+      for (const x of KARTLAR.filter(x => x.eg || x.lp)) for (let i = 0; i < 4; i++) { deneme++; for (const y of cevreden(x, 4)) if (esMi(x, y) || listedeYakin(x, y)) ihlal++; }
+      // 3) Listeden gelen yeni kartta 'Diğer anlamları' satırı olmasın
+      const yapay = KARTLAR.filter(x => !x.n && x.ltr && ikinciAnlam(x)).length;
+      return { etiket: b.etiket, bugunGelir, ihlal, deneme, yapay, esli: KARTLAR.filter(x => x.es).length };
+    }""")
+    print("mantık kontrolleri:", r); assert not r["bugunGelir"] and r["ihlal"] == 0 and r["yapay"] == 0
+    p.evaluate("guncelleme = { ad: 'Yenile', f: () => {} }; toast('Kopyalandı')"); p.wait_for_timeout(3400)
+    r = p.inner_text("#toast"); print("güncelleme bildirimi geri geldi mi:", r.replace("\n", " ")); assert "Yeni sürüm" in r
+    # Eş anlamlı kartı aç: satırlar ve görünüm
+    p.evaluate("goster('calis', {ekstra: 1})"); p.wait_for_timeout(300)
+    print("çalışma ekranında güncelleme bildirimi gizli mi:", not p.locator("#toast.acik").count()); assert not p.locator("#toast.acik").count()
+    p.evaluate("""() => { guncelleme = null; const k = KART.get('2|suggest|'); OT = { mod: 'normal', liste: 'a', q: [{ id: k.id, tur: 'tanis' }], cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0 }; ekran = 'calis'; siradaki(); }""")
+    p.wait_for_timeout(400); p.click("[data-ac]"); p.wait_for_timeout(300); foto(p, "18-es-anlamlilar")
+    print("suggest kartı:", p.inner_text(".kart").replace("\n", " | ")[:400])
+    ctx.close()
     b.close()
 
 print("HATALAR:", hatalar or "yok")

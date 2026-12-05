@@ -128,20 +128,140 @@ DUZELT_TR = {
 CIKAR = {"8|take ~ into account|", "8|get rid of|"}
 
 
+# Listede edilgen ya da ikinci yazımla geçen, destede başka biçimde duran kalıplar
+LISTE_ESDEGER = {"exposed to": "expose to", "composed of": "compose of", "count upon": "count on", "rest upon": "rest on",
+                 "faced with": "face"}
+# Alp HC ve Common Vocab'da öğretmenin yan yana koyduğu eş anlamlılar: birbirine çeldirici olmasın
+KARISTIRMA = [["corroborate", "substantiate"], ["counteract", "offset"], ["run into", "come up against"],
+              ["mitigate", "lessen"], ["sort out", "iron out"], ["do away with", "phase out", "weed out"],
+              ["rationale", "justification"], ["meticulous", "rigorous", "stringent"], ["marginal", "negligible"],
+              ["sporadic", "intermittent"], ["scarcity", "deficiency"], ["dwindle", "shrink"],
+              ["allegedly", "ostensibly", "supposedly", "apparently"]]
+# Boşluk sorusunda ikisi de doğru olan parçacıklar (keep on / keep up "devam etmek")
+PARCACIK_ES = {"put": {"off", "back"}, "break": {"up", "away"}}
+SAF_PARCACIK = PARCACIK - EDATLAR
+LISTE_TABLO = {"f": [2], "i": [1], "s": [1], "z": [1, 7], "ph": [4, 3, 8, 9, 5, 6, 7, 2]}
+TUR_AD = {"i": "isim", "s": "sıfat", "z": "zarf"}
+
+
+def norm(s):
+    """Eşleştirme anahtarı: küçük harf, parantez/sb/sth/be atılır, İngiliz–Amerikan yazımı birleşir."""
+    s = s.lower().replace("’", "'")
+    s = re.sub(r"\(.*?\)", " ", s)
+    s = re.sub(r"\b(sb|sth|someone|something|one's)\b", " ", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"^be ", "", s)
+    s = re.sub(r"(?<=[a-z]{3})is(e|ed|es|ing|ation|ations)\b", r"iz\1", s)    # realise→realize (raise, rise değil)
+    s = re.sub(r"yse\b", "yze", s)
+    s = re.sub(r"(?<=[a-z]{2})our(?=(s|ed|ing|able|ite|ful)?\b)", "or", s)  # behaviour→behavior (four, hour değil)
+    return s
+
+
+def varyantlar(en):
+    """'depend on/upon' → depend on, depend upon"""
+    out = [[]]
+    for w in en.split():
+        alts = w.split("/")
+        out = [o + [a] for o in out for a in alts]
+    v = set()
+    for o in out:
+        s = " ".join(o)
+        v.add(norm(s))
+        if "(" in s:  # 'pay attention (to)' → hem 'pay attention' hem 'pay attention to'
+            v.add(norm(s.replace("(", " ").replace(")", " ")))
+    return v
+
+
+ONEK = re.compile(r"^((-\S+|ile|birin[ie]?|birinden|bir( şey(i|e|den)?| konuya)?)\s+)+")
+
+
+def anahtar_tr(x):
+    """Anlam öbeğinin karşılaştırma anahtarı: '-den kaynaklanmak' ile 'kaynaklanmak' aynıdır."""
+    x = re.sub(r"\([^)]*\)", " ", x.lower())
+    x = re.sub(r"\s+", " ", x.replace("...", " ").replace("…", " ")).strip()
+    return ONEK.sub("", x)
+
+
+def anahtarlar_tr(tr):
+    return {anahtar_tr(x) for x in re.split(r"[,;]", tr) if anahtar_tr(x)}
+
+
+def anlam_birlestir(parcalar, en_cok=4):
+    out, yer = [], {}
+    for tr in parcalar:
+        for x in re.split(r"[,;]", tr):
+            x = re.sub(r"^-\s+", "", x.strip()).strip()
+            if not x:
+                continue
+            a = anahtar_tr(x) or x.lower()
+            if a in yer:  # aynı anlamın ekli hali daha öğretici: 'kaynaklanmak' → '-den kaynaklanmak'
+                j = yer[a]
+                if x.startswith("-") and not out[j].startswith("-"):
+                    out[j] = x
+                continue
+            yer[a] = len(out); out.append(x)
+    return ", ".join(out[:en_cok])
+
+
 def oturum_kisa(o):
     return o.replace("YDS/1", "YDS-1").replace("YDS/2", "YDS-2")
 
 
 def main():
     ham = json.loads((KOK / "ham.json").read_text())
-    kartlar, kimlikler = [], set()
+    listeler = json.loads((KOK / "listeler.json").read_text())
+    dizin = collections.defaultdict(list)  # (tablo, tür, anahtar) → ham satırları
     for x in ham:
+        for v in varyantlar(x["en"]):
+            dizin[(x["tablo"], x["tur"], v)].append(x)
+    zorla, yapay, oge_satir = set(), [], {}
+    yapay_dizin = {}
+    for L in listeler:
+        for i, o in enumerate(L["ogeler"]):
+            pos, anahtar = o["pos"], norm(o["en"])
+            anahtar = LISTE_ESDEGER.get(anahtar, anahtar)
+            denenecek = [anahtar] + sorted({LISTE_ESDEGER.get(v, v) for v in varyantlar(o["en"])} - {anahtar})
+            if pos == "ph" and " " not in anahtar:
+                pos = "f"
+            x = None
+            for t in LISTE_TABLO[pos]:
+                tur = TUR_AD.get(pos) if t == 1 else None
+                for a in denenecek:
+                    adaylar = dizin.get((t, tur, a))
+                    if adaylar:
+                        x = adaylar[0]; break
+                if x:
+                    break
+            if x is None:  # PDF'te yok: listeden yeni kart
+                if (pos, anahtar) not in yapay_dizin:
+                    ws = anahtar.split()
+                    if pos == "f":
+                        t = 2
+                    elif pos in TUR_AD:
+                        t = 1
+                    elif any(w in SAF_PARCACIK for w in ws[1:]):
+                        t = 4                      # phase out, come up against
+                    elif len(ws) == 2 and ws[1] in EDATLAR:
+                        t = 3                      # stare at, approve of
+                    elif len(ws) >= 2 and ws[1] in PARCACIK:
+                        t = 4
+                    else:
+                        t = 8                      # pay attention to, come to terms with
+                    x = {"tablo": t, "sira": 0, "en": o["en"], "tur": TUR_AD.get(pos) if t == 1 else None, "tr": o["tr"],
+                         "islev": None, "toplam": 0, "kok": 0, "dogru": 0, "celdirici": 0, "oturum_sayisi": 0, "kaynaklar": []}
+                    yapay_dizin[(pos, anahtar)] = x; yapay.append(x)
+                x = yapay_dizin[(pos, anahtar)]
+            zorla.add(id(x))
+            oge_satir[(L["id"], i)] = x
+    satir_kid = {}
+    kartlar, kimlikler = [], set()
+    for x in ham + yapay:
         t = x["tablo"]
         # Doğrudan sorulma: kelimelerde yalnız kelime soruları (1–6) ve paragraf boşlukları (17–26);
         # 7–16 dilbilgisi sorularıdır ("have been" şıkkı "have"i kelime sorusu yapmaz)
         do = any("DÖ" in (k.get("etiket") or "") and (t > 2 or k["soru"] <= 6 or 17 <= k["soru"] <= 26)
                  for k in x["kaynaklar"])
-        if t in (1, 2) and x["oturum_sayisi"] < 3 and not do:
+        if t in (1, 2) and x["oturum_sayisi"] < 3 and not do and id(x) not in zorla:
             continue
         ek = x["tur"] or (x["islev"] if t == 7 else "") or ""
         kid = f"{t}|{x['en']}|{ek}"
@@ -152,7 +272,8 @@ def main():
         if kid in CIKAR:
             continue
         kimlikler.add(kid)
-        puan = (2 * x["dogru"] + x["celdirici"] + 0.15 * x["kok"]) ** 0.5 * (x["oturum_sayisi"] / 12) ** 0.7
+        satir_kid[id(x)] = kid
+        puan = (2 * x["dogru"] + x["celdirici"] + 0.15 * x["kok"]) ** 0.5 * (x["oturum_sayisi"] / 12) ** 0.7 if x["toplam"] else 0.0
         if do:
             puan *= 1.6
         k = {
@@ -212,6 +333,13 @@ def main():
             diger = (kokler[(k["t"], k["gap"][0])] | set(k.get("alt", []))) - {k["gap"][1]}
             if diger:
                 k["alt"] = sorted(diger)
+    for k in kartlar:
+        if k["t"] == 4 and "gap" in k:
+            fiil = k["gap"][0].split()[0]
+            if fiil in PARCACIK_ES and k["gap"][0] == fiil + " ___" and k["gap"][1] in PARCACIK_ES[fiil]:
+                diger = (PARCACIK_ES[fiil] | set(k.get("alt", []))) - {k["gap"][1]}
+                if diger:
+                    k["alt"] = sorted(diger)
     yazilis = collections.defaultdict(list)
     for k in kartlar:
         if k["t"] in (6, 7):
@@ -269,7 +397,76 @@ def main():
             else:
                 print("set atlandı", otur, soru, sorted(turler))
 
-    veri = {"kartlar": kartlar, "setler": setler}
+    KT = {c["id"]: c for c in kartlar}
+    anlamlar, liste_en, liste_cikti = collections.defaultdict(list), collections.defaultdict(list), []
+    esler, egrup = collections.defaultdict(list), collections.defaultdict(set)
+    for L in listeler:
+        bolumler, gorulen = [], set()
+        gruplar = collections.defaultdict(list)
+        for i, o in enumerate(L["ogeler"]):
+            kid = satir_kid.get(id(oge_satir[(L["id"], i)]))
+            if not kid:
+                print("UYARI: listede eşleşmeyen", L["id"], o["en"]); continue
+            tr = o["tr"]
+            # 'be exposed to' → 'expose to' gibi başka biçimle eşleştiyse anlamın hangi biçime ait olduğu yazılır
+            if norm(o["en"]).split()[0] != norm(KT[kid]["en"]).split()[0] and not anahtarlar_tr(tr) <= anahtarlar_tr(KT[kid]["tr"]):
+                tr = f"({o['en']}) {tr}"
+            anlamlar[kid].append(tr)
+            liste_en[kid].append(o["en"])
+            if "g" in o:
+                gruplar[o["g"]].append((kid, o["tr"], o["en"]))
+            if kid in gorulen:
+                continue
+            gorulen.add(kid)
+            if not bolumler or bolumler[-1]["ad"] != o["b"]:
+                bolumler.append({"ad": o["b"], "ids": []})
+            bolumler[-1]["ids"].append(kid)
+        for g, uyeler in gruplar.items():
+            kimlik = list(dict.fromkeys(kid for kid, _, _ in uyeler))
+            if len(kimlik) < 2:
+                continue
+            bicim = {}
+            for k2, _, en2 in uyeler:
+                bicim.setdefault(k2, en2)
+            for kid in kimlik:
+                kendi_tr = next(tr for k2, tr, _ in uyeler if k2 == kid)
+                diger = [bicim[k2] for k2 in kimlik if k2 != kid]
+                if all(e["en"] != diger for e in esler[kid]):
+                    esler[kid].append({"tr": kendi_tr, "en": diger})
+                egrup[kid].add(g)
+        liste_cikti.append({"id": L["id"], "ad": L["ad"], "kisa": L["kisa"], "bolumler": bolumler})
+    # elle belirlenen eş anlam kümeleri (yalnız çeldirici dışlama)
+    en_dizin = collections.defaultdict(list)
+    for c in kartlar:
+        for v in varyantlar(c["en"]):
+            en_dizin[v].append(c["id"])
+    for j, kume in enumerate(KARISTIRMA):
+        for w in kume:
+            kids = en_dizin.get(norm(w))
+            if not kids:
+                print("UYARI: KARISTIRMA kartı yok:", w); continue
+            for kid in kids:
+                egrup[kid].add(1000 + j)
+    for kid, parcalar in anlamlar.items():
+        k = KT[kid]
+        ltr = anlam_birlestir(parcalar)
+        # Liste maddesinin parantezli kısmı kartta yoksa ('stop (from)' → stop) ya da liste anlamı tablodakiyle
+        # hiç örtüşmüyorsa ve kelime sınavda sık geçtiyse, tablodaki temel anlam başa gelir
+        parantez = any(w not in k["en"].split() for en in liste_en[kid] for p_ in re.findall(r"\(([^)]*)\)", en) for w in p_.split())
+        if k["n"] and (parantez or (k["n"] >= 3 and not (anahtarlar_tr(ltr) & anahtarlar_tr(k["tr"])))):
+            ltr = anlam_birlestir([k["tr"]] + parcalar)
+        if ltr != k["tr"]:
+            k["ltr"] = ltr
+    for kid, es in esler.items():
+        KT[kid]["es"] = es
+    for kid, g in egrup.items():
+        KT[kid]["eg"] = sorted(g)
+    for L in liste_cikti:
+        print("liste", L["ad"], sum(len(b["ids"]) for b in L["bolumler"]), "kart")
+    print("listeden yeni kart (PDF'te yok):", len(yapay), "| PDF'ten listeyle eklenen:",
+          sum(1 for x in ham if id(x) in zorla and x["tablo"] in (1, 2) and x["oturum_sayisi"] < 3))
+
+    veri = {"kartlar": kartlar, "setler": setler, "listeler": liste_cikti}
     metin = json.dumps(veri, ensure_ascii=False, separators=(",", ":"))
     surum = hashlib.sha1(metin.encode()).hexdigest()[:8]
     (SITE / "data.json").write_text(metin)

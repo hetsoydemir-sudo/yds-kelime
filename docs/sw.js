@@ -1,5 +1,5 @@
 /* Çevrimdışı önbellek. SURUM her yayında değişir; kullanıcı verisi (localStorage) buraya hiç girmez. */
-const SURUM = 'yds-2ddf021a66';
+const SURUM = 'yds-1a896e977f';
 const DOSYALAR = ['./', 'index.html', 'style.css', 'app.js', 'data.json', 'manifest.webmanifest', 'ikon-180.png', 'ikon-192.png', 'ikon-512.png'];
 
 self.addEventListener('install', e => {

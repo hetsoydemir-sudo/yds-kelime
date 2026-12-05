@@ -4,3 +4,5 @@ __pycache__/
 # Kaynak PDF ve ondan çıkan ham tablo depoya girmez (telif: Enes Özdemir)
 veri/kaynak.pdf
 veri/ham.json
+# Kuzenin kelime listelerinin Word dosyaları (öğretmen materyali) depoya girmez
+veri/listeler/*.docx

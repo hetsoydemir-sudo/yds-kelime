@@ -1,0 +1,6056 @@
+[
+ {
+  "id": "b",
+  "ad": "YDS Common Vocab",
+  "kisa": "Common Vocab",
+  "ogeler": [
+   {
+    "en": "abolish",
+    "tr": "ortadan kaldırmak, yürürlükten kaldırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "accelerate",
+    "tr": "hızlandırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "accomplish",
+    "tr": "başarmak, tamamlamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "acquire",
+    "tr": "edinmek, kazanmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "adapt",
+    "tr": "uyum sağlamak, uyarlamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "address",
+    "tr": "ele almak, çözmeye çalışmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "affect",
+    "tr": "etkilemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "allocate",
+    "tr": "tahsis etmek, ayırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "alter",
+    "tr": "değiştirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "assess",
+    "tr": "değerlendirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "assume",
+    "tr": "varsaymak, üstlenmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "attain",
+    "tr": "elde etmek, ulaşmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "attribute",
+    "tr": "atfetmek, bağlamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "avoid",
+    "tr": "kaçınmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "contribute",
+    "tr": "katkıda bulunmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "convey",
+    "tr": "iletmek, aktarmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "decline",
+    "tr": "azalmak, reddetmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "demonstrate",
+    "tr": "göstermek, kanıtlamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "derive",
+    "tr": "türemek, elde etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "diminish",
+    "tr": "azaltmak, azalmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "distinguish",
+    "tr": "ayırt etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "eliminate",
+    "tr": "ortadan kaldırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "emphasise",
+    "tr": "vurgulamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "enhance",
+    "tr": "geliştirmek, artırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "establish",
+    "tr": "kurmak, ortaya koymak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "exceed",
+    "tr": "aşmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "exhibit",
+    "tr": "sergilemek, göstermek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "expand",
+    "tr": "genişletmek, genişlemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "facilitate",
+    "tr": "kolaylaştırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "generate",
+    "tr": "üretmek, oluşturmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "imply",
+    "tr": "ima etmek, anlamına gelmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "implement",
+    "tr": "uygulamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "impose",
+    "tr": "dayatmak, uygulamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "indicate",
+    "tr": "belirtmek, göstermek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "inhibit",
+    "tr": "engellemek, baskılamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "maintain",
+    "tr": "sürdürmek, korumak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "obtain",
+    "tr": "elde etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "perceive",
+    "tr": "algılamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "prevent",
+    "tr": "önlemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "promote",
+    "tr": "teşvik etmek, desteklemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "reduce",
+    "tr": "azaltmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "regulate",
+    "tr": "düzenlemek, denetlemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "relieve",
+    "tr": "hafifletmek, rahatlatmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "require",
+    "tr": "gerektirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "retain",
+    "tr": "muhafaza etmek, elinde tutmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "reveal",
+    "tr": "ortaya çıkarmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "substitute",
+    "tr": "yerine koymak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "sustain",
+    "tr": "sürdürmek, devam ettirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "undermine",
+    "tr": "zayıflatmak, baltalamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "undergo",
+    "tr": "geçirmek, maruz kalmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "undertake",
+    "tr": "üstlenmek, girişmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "abundance",
+    "tr": "bolluk",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "access",
+    "tr": "erişim",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "achievement",
+    "tr": "başarı",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "approach",
+    "tr": "yaklaşım, yöntem",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "assessment",
+    "tr": "değerlendirme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "assumption",
+    "tr": "varsayım",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "awareness",
+    "tr": "farkındalık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "capacity",
+    "tr": "kapasite, yetenek",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "circumstance",
+    "tr": "koşul, durum",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "consequence",
+    "tr": "sonuç",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "constraint",
+    "tr": "kısıtlama",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "controversy",
+    "tr": "tartışma, ihtilaf",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "decline",
+    "tr": "azalma, düşüş",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "deficiency",
+    "tr": "eksiklik, yetersizlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "diversity",
+    "tr": "çeşitlilik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "drawback",
+    "tr": "dezavantaj, sakınca",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "evidence",
+    "tr": "kanıt, delil",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "extent",
+    "tr": "derece, kapsam",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "failure",
+    "tr": "başarısızlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "feasibility",
+    "tr": "uygulanabilirlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "fluctuation",
+    "tr": "dalgalanma",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "impact",
+    "tr": "etki",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "implication",
+    "tr": "sonuç, olası etki, ima",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "incentive",
+    "tr": "teşvik, özendirici unsur",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "inequality",
+    "tr": "eşitsizlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "insight",
+    "tr": "kavrayış, derin anlayış",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "limitation",
+    "tr": "sınırlama",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "magnitude",
+    "tr": "büyüklük, önem derecesi",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "outcome",
+    "tr": "sonuç",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "phenomenon",
+    "tr": "olgu",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "prevalence",
+    "tr": "yaygınlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "proportion",
+    "tr": "oran",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "reliability",
+    "tr": "güvenilirlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "requirement",
+    "tr": "gereklilik, koşul",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "scarcity",
+    "tr": "kıtlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "significance",
+    "tr": "önem, anlamlılık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "shortage",
+    "tr": "eksiklik, kıtlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "strategy",
+    "tr": "strateji",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "tendency",
+    "tr": "eğilim",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "threat",
+    "tr": "tehdit",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "validity",
+    "tr": "geçerlilik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "variation",
+    "tr": "değişim, çeşitlilik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "vulnerability",
+    "tr": "savunmasızlık, hassasiyet",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "welfare",
+    "tr": "refah, esenlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "abundant",
+    "tr": "bol",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "accurate",
+    "tr": "doğru, kesin",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "adequate",
+    "tr": "yeterli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "adverse",
+    "tr": "olumsuz, zararlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "apparent",
+    "tr": "görünür, açık",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "beneficial",
+    "tr": "yararlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "capable",
+    "tr": "yetenekli, muktedir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "compelling",
+    "tr": "ikna edici, güçlü",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "considerable",
+    "tr": "önemli miktarda, kayda değer",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "consistent",
+    "tr": "tutarlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "controversial",
+    "tr": "tartışmalı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "crucial",
+    "tr": "çok önemli, kritik",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "deficient",
+    "tr": "eksik, yetersiz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "distinct",
+    "tr": "farklı, belirgin",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "diverse",
+    "tr": "çeşitli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "dominant",
+    "tr": "baskın, hâkim",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "efficient",
+    "tr": "verimli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "eligible",
+    "tr": "uygun, hak sahibi",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "equivalent",
+    "tr": "eşdeğer",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "essential",
+    "tr": "temel, vazgeçilmez",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "evident",
+    "tr": "açık, belli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "feasible",
+    "tr": "uygulanabilir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "fundamental",
+    "tr": "temel",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "gradual",
+    "tr": "kademeli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "inevitable",
+    "tr": "kaçınılmaz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "insufficient",
+    "tr": "yetersiz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "intensive",
+    "tr": "yoğun",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "mutual",
+    "tr": "karşılıklı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "numerous",
+    "tr": "çok sayıda",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "obscure",
+    "tr": "belirsiz, bilinmeyen",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "potential",
+    "tr": "potansiyel, olası",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "predominant",
+    "tr": "baskın, ağırlıklı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "reliable",
+    "tr": "güvenilir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "relevant",
+    "tr": "ilgili",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "reluctant",
+    "tr": "isteksiz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "scarce",
+    "tr": "kıt, az bulunan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "significant",
+    "tr": "önemli, anlamlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "substantial",
+    "tr": "önemli ölçüde, kayda değer",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "sufficient",
+    "tr": "yeterli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "susceptible",
+    "tr": "yatkın, hassas",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "sustainable",
+    "tr": "sürdürülebilir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "temporary",
+    "tr": "geçici",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "unprecedented",
+    "tr": "eşi benzeri görülmemiş",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "vulnerable",
+    "tr": "savunmasız, hassas",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "widespread",
+    "tr": "yaygın",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "accordingly",
+    "tr": "buna göre",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "apparently",
+    "tr": "görünüşe göre",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "approximately",
+    "tr": "yaklaşık olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "consequently",
+    "tr": "sonuç olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "conversely",
+    "tr": "tersine",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "deliberately",
+    "tr": "bilerek, kasıtlı olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "considerably",
+    "tr": "önemli ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "effectively",
+    "tr": "etkili biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "eventually",
+    "tr": "sonunda, nihayetinde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "exclusively",
+    "tr": "yalnızca, münhasıran",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "explicitly",
+    "tr": "açıkça",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "frequently",
+    "tr": "sık sık",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "gradually",
+    "tr": "kademeli olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "increasingly",
+    "tr": "giderek artan biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "inevitably",
+    "tr": "kaçınılmaz olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "merely",
+    "tr": "sadece, yalnızca",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "negligibly",
+    "tr": "ihmal edilebilir ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "nevertheless",
+    "tr": "bununla birlikte",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "occasionally",
+    "tr": "ara sıra",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "particularly",
+    "tr": "özellikle",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "potentially",
+    "tr": "potansiyel olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "previously",
+    "tr": "önceden",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "primarily",
+    "tr": "öncelikle, esas olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "relatively",
+    "tr": "nispeten",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "remarkably",
+    "tr": "dikkat çekici biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "respectively",
+    "tr": "sırasıyla",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "roughly",
+    "tr": "kabaca, yaklaşık olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "significantly",
+    "tr": "önemli ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "simultaneously",
+    "tr": "aynı anda",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "specifically",
+    "tr": "özellikle, belirli olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "subsequently",
+    "tr": "daha sonra",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "therefore",
+    "tr": "bu nedenle",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "thereby",
+    "tr": "böylece, bu yolla",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "ultimately",
+    "tr": "nihayetinde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "virtually",
+    "tr": "neredeyse",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "widely",
+    "tr": "geniş ölçüde, yaygın biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "account for",
+    "tr": "açıklamak; oranını oluşturmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "bring about",
+    "tr": "meydana getirmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "bring up",
+    "tr": "gündeme getirmek; yetiştirmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "call for",
+    "tr": "gerektirmek; çağrıda bulunmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "carry out",
+    "tr": "gerçekleştirmek, yürütmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "come across",
+    "tr": "rastlamak; izlenim vermek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "come about",
+    "tr": "meydana gelmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "come up with",
+    "tr": "bir fikir veya çözüm üretmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "consist of",
+    "tr": "-den oluşmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "deal with",
+    "tr": "ele almak, ilgilenmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "depend on",
+    "tr": "bağlı olmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "draw on",
+    "tr": "yararlanmak, kaynak olarak kullanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "find out",
+    "tr": "öğrenmek, keşfetmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "give rise to",
+    "tr": "yol açmak, neden olmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "go through",
+    "tr": "deneyimlemek; incelemek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "lead to",
+    "tr": "yol açmak, neden olmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "look into",
+    "tr": "araştırmak, incelemek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "make up",
+    "tr": "oluşturmak; uydurmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "point out",
+    "tr": "belirtmek, dikkat çekmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "put forward",
+    "tr": "öne sürmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "rely on",
+    "tr": "güvenmek, dayanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "result from",
+    "tr": "-den kaynaklanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "result in",
+    "tr": "ile sonuçlanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "set out",
+    "tr": "yola çıkmak; açıklamaya başlamak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "set up",
+    "tr": "kurmak, oluşturmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "stem from",
+    "tr": "kaynaklanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "take into account",
+    "tr": "göz önünde bulundurmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "take over",
+    "tr": "devralmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "turn out",
+    "tr": "sonuçlanmak, ortaya çıkmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "work out",
+    "tr": "çözmek; sonuç vermek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   }
+  ]
+ },
+ {
+  "id": "a",
+  "ad": "Akındil Verb Set",
+  "kisa": "Akındil",
+  "ogeler": [
+   {
+    "en": "live",
+    "tr": "yaşamak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 0
+   },
+   {
+    "en": "reside",
+    "tr": "ikamet etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 0
+   },
+   {
+    "en": "inhabit",
+    "tr": "içinde yaşamak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 0
+   },
+   {
+    "en": "occupy",
+    "tr": "işgal etmek, yer kaplamak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 0
+   },
+   {
+    "en": "populate",
+    "tr": "nüfuslandırmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 0
+   },
+   {
+    "en": "settle",
+    "tr": "yerleşmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 0
+   },
+   {
+    "en": "undergo",
+    "tr": "geçirmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 1
+   },
+   {
+    "en": "experience",
+    "tr": "deneyimlemek, yaşamak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 1
+   },
+   {
+    "en": "go through",
+    "tr": "süreçten geçmek, atlatmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 1
+   },
+   {
+    "en": "be faced with",
+    "tr": "karşı karşıya kalmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 1
+   },
+   {
+    "en": "be exposed to",
+    "tr": "maruz kalmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 1
+   },
+   {
+    "en": "put up with",
+    "tr": "katlanmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 2
+   },
+   {
+    "en": "bear",
+    "tr": "dayanmak, katlanmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 2
+   },
+   {
+    "en": "stand",
+    "tr": "tahammül etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 2
+   },
+   {
+    "en": "withstand",
+    "tr": "direnmek, karşı koymak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 2
+   },
+   {
+    "en": "tolerate",
+    "tr": "hoşgörmek, tahammül etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 2
+   },
+   {
+    "en": "endure",
+    "tr": "göğüs germek, dayanmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 2
+   },
+   {
+    "en": "survive",
+    "tr": "hayatta kalmak, sağ kurtulmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 2
+   },
+   {
+    "en": "start (off)",
+    "tr": "başlamak, işe koyulmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 3
+   },
+   {
+    "en": "begin",
+    "tr": "başlamak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 3
+   },
+   {
+    "en": "initiate",
+    "tr": "başlatmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 3
+   },
+   {
+    "en": "launch",
+    "tr": "başlatmak, piyasaya sürmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 3
+   },
+   {
+    "en": "introduce",
+    "tr": "tanıtmak, tanıştırmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 3
+   },
+   {
+    "en": "take up",
+    "tr": "başlamak, üstlenmek",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 3
+   },
+   {
+    "en": "break out",
+    "tr": "patlak vermek",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 3
+   },
+   {
+    "en": "originate from",
+    "tr": "kaynaklanmak, köken almak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 4
+   },
+   {
+    "en": "derive from",
+    "tr": "kaynaklanmak, türemek",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 4
+   },
+   {
+    "en": "come from",
+    "tr": "-den gelmek, kaynaklanmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 4
+   },
+   {
+    "en": "result from",
+    "tr": "-den kaynaklanmak, sonucu olmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 4
+   },
+   {
+    "en": "stem from",
+    "tr": "-den kaynaklanmak, ileri gelmek",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 4
+   },
+   {
+    "en": "argue",
+    "tr": "tartışmak, savunmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 5
+   },
+   {
+    "en": "dispute",
+    "tr": "itiraz etmek, tartışmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 5
+   },
+   {
+    "en": "quarrel",
+    "tr": "kavga etmek, ağız dalaşına girmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 5
+   },
+   {
+    "en": "negotiate",
+    "tr": "müzakere etmek, pazarlık yapmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 5
+   },
+   {
+    "en": "discuss",
+    "tr": "tartışmak, görüşmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 5
+   },
+   {
+    "en": "debate",
+    "tr": "münazara etmek, tartışmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 5
+   },
+   {
+    "en": "exchange ideas",
+    "tr": "fikir alışverişinde bulunmak",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 5
+   },
+   {
+    "en": "bargain",
+    "tr": "pazarlık yapmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 5
+   },
+   {
+    "en": "offer",
+    "tr": "teklif etmek, sunmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 6
+   },
+   {
+    "en": "propose",
+    "tr": "önermek, teklif etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 6
+   },
+   {
+    "en": "suggest",
+    "tr": "önermek, tavsiye etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 6
+   },
+   {
+    "en": "recommend",
+    "tr": "tavsiye etmek, önermek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 6
+   },
+   {
+    "en": "advise",
+    "tr": "öğüt vermek, tavsiye etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 6
+   },
+   {
+    "en": "come up with",
+    "tr": "ortaya atmak, fikir üretmek",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 6
+   },
+   {
+    "en": "show",
+    "tr": "göstermek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 7
+   },
+   {
+    "en": "indicate",
+    "tr": "işaret etmek, belirtmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 7
+   },
+   {
+    "en": "reveal",
+    "tr": "ortaya çıkarmak, açığa vurmak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 7
+   },
+   {
+    "en": "demonstrate",
+    "tr": "göstermek, kanıtlamak",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 7
+   },
+   {
+    "en": "suggest (that)",
+    "tr": "olduğunu öne sürmek, düşündürmek",
+    "b": "Verb set 1",
+    "pos": "ph",
+    "g": 7
+   },
+   {
+    "en": "signify",
+    "tr": "anlamına gelmek, ifade etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 7
+   },
+   {
+    "en": "present",
+    "tr": "sunmak, takdim etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 7
+   },
+   {
+    "en": "think",
+    "tr": "düşünmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 8
+   },
+   {
+    "en": "feel",
+    "tr": "hissetmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 8
+   },
+   {
+    "en": "ponder",
+    "tr": "derinlemesine düşünmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 8
+   },
+   {
+    "en": "consider",
+    "tr": "dikkate almak, değerlendirmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 8
+   },
+   {
+    "en": "regard",
+    "tr": "olarak görmek, kabul etmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 8
+   },
+   {
+    "en": "view",
+    "tr": "görmek, değerlendirmek",
+    "b": "Verb set 1",
+    "pos": "f",
+    "g": 8
+   },
+   {
+    "en": "stop (from)",
+    "tr": "engellemek, alıkoymak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 9
+   },
+   {
+    "en": "cease",
+    "tr": "sona ermek, durmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 9
+   },
+   {
+    "en": "quit",
+    "tr": "bırakmak, vazgeçmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 9
+   },
+   {
+    "en": "halt",
+    "tr": "durdurmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 9
+   },
+   {
+    "en": "give up",
+    "tr": "vazgeçmek, pes etmek",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 9
+   },
+   {
+    "en": "abandon",
+    "tr": "terk etmek, bırakmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 9
+   },
+   {
+    "en": "terminate",
+    "tr": "sonlandırmak, sona erdirmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 9
+   },
+   {
+    "en": "understand",
+    "tr": "anlamak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 10
+   },
+   {
+    "en": "comprehend",
+    "tr": "kavramak, anlamak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 10
+   },
+   {
+    "en": "realize",
+    "tr": "farkına varmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 10
+   },
+   {
+    "en": "recognize",
+    "tr": "tanımak, fark etmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 10
+   },
+   {
+    "en": "perceive",
+    "tr": "algılamak, fark etmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 10
+   },
+   {
+    "en": "learn",
+    "tr": "öğrenmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 11
+   },
+   {
+    "en": "discover",
+    "tr": "keşfetmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 11
+   },
+   {
+    "en": "find out",
+    "tr": "öğrenmek, ortaya çıkarmak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 11
+   },
+   {
+    "en": "sort out",
+    "tr": "çözmek, halletmek",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 11
+   },
+   {
+    "en": "pick up",
+    "tr": "öğrenmek, edinmek",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 11
+   },
+   {
+    "en": "figure out",
+    "tr": "çözmek, anlamak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 11
+   },
+   {
+    "en": "conclude",
+    "tr": "sonuca varmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 11
+   },
+   {
+    "en": "emerge",
+    "tr": "ortaya çıkmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 12
+   },
+   {
+    "en": "arise",
+    "tr": "ortaya çıkmak, meydana gelmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 12
+   },
+   {
+    "en": "originate",
+    "tr": "kaynaklanmak, ortaya çıkmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 12
+   },
+   {
+    "en": "appear",
+    "tr": "görünmek, ortaya çıkmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 12
+   },
+   {
+    "en": "develop",
+    "tr": "gelişmek, geliştirmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 12
+   },
+   {
+    "en": "show up",
+    "tr": "ortaya çıkmak, görünmek",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 12
+   },
+   {
+    "en": "enable",
+    "tr": "olanak sağlamak, mümkün kılmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 13
+   },
+   {
+    "en": "empower",
+    "tr": "güçlendirmek, yetki vermek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 13
+   },
+   {
+    "en": "facilitate",
+    "tr": "kolaylaştırmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 13
+   },
+   {
+    "en": "make possible",
+    "tr": "mümkün kılmak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 13
+   },
+   {
+    "en": "weaken",
+    "tr": "zayıflatmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "ruin",
+    "tr": "mahvetmek, harap etmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "harm",
+    "tr": "zarar vermek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "undermine",
+    "tr": "zayıflatmak, baltalamak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "damage",
+    "tr": "zarar vermek, hasar vermek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "spoil",
+    "tr": "bozmak, mahvetmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "disrupt",
+    "tr": "aksatmak, sekteye uğratmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "devastate",
+    "tr": "yıkıma uğratmak, mahvetmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "demolish",
+    "tr": "yıkmak, yerle bir etmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 14
+   },
+   {
+    "en": "mess up",
+    "tr": "berbat etmek, mahvetmek",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 14
+   },
+   {
+    "en": "cause",
+    "tr": "neden olmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 15
+   },
+   {
+    "en": "lead to",
+    "tr": "yol açmak, neden olmak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 15
+   },
+   {
+    "en": "bring about",
+    "tr": "meydana getirmek, yol açmak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 15
+   },
+   {
+    "en": "contribute to",
+    "tr": "katkıda bulunmak, neden olmaya katkı sağlamak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 15
+   },
+   {
+    "en": "result in",
+    "tr": "ile sonuçlanmak, yol açmak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 15
+   },
+   {
+    "en": "end in",
+    "tr": "ile sonuçlanmak",
+    "b": "Verb set 2",
+    "pos": "ph",
+    "g": 15
+   },
+   {
+    "en": "trigger",
+    "tr": "tetiklemek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 16
+   },
+   {
+    "en": "stimulate",
+    "tr": "teşvik etmek, harekete geçirmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 16
+   },
+   {
+    "en": "prompt",
+    "tr": "sevk etmek, yol açmak",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 16
+   },
+   {
+    "en": "inspire",
+    "tr": "ilham vermek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 16
+   },
+   {
+    "en": "motivate",
+    "tr": "motive etmek, teşvik etmek",
+    "b": "Verb set 2",
+    "pos": "f",
+    "g": 16
+   },
+   {
+    "en": "suppose",
+    "tr": "varsaymak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 17
+   },
+   {
+    "en": "assume",
+    "tr": "varsaymak, kabul etmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 17
+   },
+   {
+    "en": "presume",
+    "tr": "varsaymak, öngörmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 17
+   },
+   {
+    "en": "imagine",
+    "tr": "hayal etmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 17
+   },
+   {
+    "en": "visualize",
+    "tr": "gözünde canlandırmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 17
+   },
+   {
+    "en": "judge",
+    "tr": "yargılamak, değerlendirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 18
+   },
+   {
+    "en": "evaluate",
+    "tr": "değerlendirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 18
+   },
+   {
+    "en": "assess",
+    "tr": "değerlendirmek, ölçmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 18
+   },
+   {
+    "en": "grade",
+    "tr": "not vermek, derecelendirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 18
+   },
+   {
+    "en": "let",
+    "tr": "izin vermek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 19
+   },
+   {
+    "en": "permit",
+    "tr": "izin vermek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 19
+   },
+   {
+    "en": "allow",
+    "tr": "izin vermek, müsaade etmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 19
+   },
+   {
+    "en": "consent",
+    "tr": "rıza göstermek, onay vermek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 19
+   },
+   {
+    "en": "authorize",
+    "tr": "yetkilendirmek, izin vermek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 19
+   },
+   {
+    "en": "agree",
+    "tr": "kabul etmek, aynı fikirde olmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 20
+   },
+   {
+    "en": "settle",
+    "tr": "anlaşmaya varmak, uzlaşmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 20
+   },
+   {
+    "en": "come to terms with",
+    "tr": "kabullenmek, uzlaşmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 20
+   },
+   {
+    "en": "reach a consensus",
+    "tr": "fikir birliğine varmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 20
+   },
+   {
+    "en": "reach an agreement",
+    "tr": "anlaşmaya varmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 20
+   },
+   {
+    "en": "oppose",
+    "tr": "karşı çıkmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 21
+   },
+   {
+    "en": "resist",
+    "tr": "direnmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 21
+   },
+   {
+    "en": "reject",
+    "tr": "reddetmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 21
+   },
+   {
+    "en": "refuse",
+    "tr": "reddetmek, geri çevirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 21
+   },
+   {
+    "en": "decline",
+    "tr": "reddetmek, geri çevirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 21
+   },
+   {
+    "en": "turn down",
+    "tr": "reddetmek, geri çevirmek",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 21
+   },
+   {
+    "en": "deny",
+    "tr": "inkâr etmek, reddetmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 21
+   },
+   {
+    "en": "discard",
+    "tr": "gözden çıkarmak, atmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 22
+   },
+   {
+    "en": "dispose of",
+    "tr": "bertaraf etmek, elden çıkarmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 22
+   },
+   {
+    "en": "get rid of",
+    "tr": "kurtulmak, ortadan kaldırmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 22
+   },
+   {
+    "en": "explain",
+    "tr": "açıklamak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 23
+   },
+   {
+    "en": "clarify",
+    "tr": "açıklığa kavuşturmak, netleştirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 23
+   },
+   {
+    "en": "make clear",
+    "tr": "açık hâle getirmek, netleştirmek",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 23
+   },
+   {
+    "en": "shed light on sth",
+    "tr": "bir konuya ışık tutmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 23
+   },
+   {
+    "en": "enlighten",
+    "tr": "aydınlatmak, bilgilendirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 23
+   },
+   {
+    "en": "prohibit",
+    "tr": "yasaklamak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 24
+   },
+   {
+    "en": "ban",
+    "tr": "yasaklamak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 24
+   },
+   {
+    "en": "forbid",
+    "tr": "yasaklamak, men etmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 24
+   },
+   {
+    "en": "outlaw",
+    "tr": "kanun dışı ilan etmek, yasaklamak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 24
+   },
+   {
+    "en": "restrain",
+    "tr": "dizginlemek, kısıtlamak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 24
+   },
+   {
+    "en": "succeed in",
+    "tr": "başarmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 25
+   },
+   {
+    "en": "accomplish",
+    "tr": "başarmak, tamamlamak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 25
+   },
+   {
+    "en": "achieve",
+    "tr": "elde etmek, başarmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 25
+   },
+   {
+    "en": "attain (goal)",
+    "tr": "bir hedefe ulaşmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 25
+   },
+   {
+    "en": "realize",
+    "tr": "gerçekleştirmek, hayata geçirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 25
+   },
+   {
+    "en": "fulfil",
+    "tr": "yerine getirmek, gerçekleştirmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 25
+   },
+   {
+    "en": "count on",
+    "tr": "güvenmek, bel bağlamak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "count upon",
+    "tr": "güvenmek, bel bağlamak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "rely on",
+    "tr": "güvenmek, dayanmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "rely upon",
+    "tr": "güvenmek, dayanmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "depend on",
+    "tr": "bağlı olmak, güvenmek",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "depend upon",
+    "tr": "bağlı olmak, güvenmek",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "rest on",
+    "tr": "dayanmak, temel almak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "rest upon",
+    "tr": "dayanmak, temel almak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "trust in",
+    "tr": "güvenmek, inanmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "believe in",
+    "tr": "inanmak, güvenmek",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 26
+   },
+   {
+    "en": "utilize",
+    "tr": "kullanmak, yararlanmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 27
+   },
+   {
+    "en": "use",
+    "tr": "kullanmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 27
+   },
+   {
+    "en": "benefit from",
+    "tr": "yararlanmak, fayda sağlamak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 27
+   },
+   {
+    "en": "employ",
+    "tr": "kullanmak, istihdam etmek",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 27
+   },
+   {
+    "en": "harness",
+    "tr": "yararlanmak, etkili biçimde kullanmak",
+    "b": "Verb set 3",
+    "pos": "f",
+    "g": 27
+   },
+   {
+    "en": "run on",
+    "tr": "ile çalışmak, kullanarak çalışmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 27
+   },
+   {
+    "en": "rely on",
+    "tr": "güvenmek, dayanmak",
+    "b": "Verb set 3",
+    "pos": "ph",
+    "g": 27
+   },
+   {
+    "en": "manage",
+    "tr": "yönetmek, idare etmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 28
+   },
+   {
+    "en": "direct",
+    "tr": "yönlendirmek, yönetmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 28
+   },
+   {
+    "en": "supervise",
+    "tr": "denetlemek, gözetmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 28
+   },
+   {
+    "en": "administer",
+    "tr": "idare etmek, yönetmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 28
+   },
+   {
+    "en": "govern",
+    "tr": "yönetmek, hükmetmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 28
+   },
+   {
+    "en": "rule",
+    "tr": "hükmetmek, yönetmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 28
+   },
+   {
+    "en": "run",
+    "tr": "yönetmek, işletmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 28
+   },
+   {
+    "en": "build",
+    "tr": "inşa etmek, kurmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 29
+   },
+   {
+    "en": "construct",
+    "tr": "inşa etmek, oluşturmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 29
+   },
+   {
+    "en": "establish",
+    "tr": "kurmak, tesis etmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 29
+   },
+   {
+    "en": "found",
+    "tr": "kurmak, temelini atmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 29
+   },
+   {
+    "en": "set up",
+    "tr": "kurmak, oluşturmak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 29
+   },
+   {
+    "en": "erect",
+    "tr": "dikmek, inşa etmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 29
+   },
+   {
+    "en": "hinder",
+    "tr": "engellemek, aksatmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 30
+   },
+   {
+    "en": "hamper",
+    "tr": "engellemek, zorlaştırmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 30
+   },
+   {
+    "en": "obstruct",
+    "tr": "engellemek, önünü kesmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 30
+   },
+   {
+    "en": "block",
+    "tr": "engellemek, bloke etmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 30
+   },
+   {
+    "en": "inhibit",
+    "tr": "baskılamak, engellemek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 30
+   },
+   {
+    "en": "prevent (from)",
+    "tr": "engellemek, önlemek",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 30
+   },
+   {
+    "en": "spend",
+    "tr": "harcamak, zaman geçirmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 31
+   },
+   {
+    "en": "consume",
+    "tr": "tüketmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 31
+   },
+   {
+    "en": "exploit",
+    "tr": "sömürmek, istismar etmek, yararlanmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 31
+   },
+   {
+    "en": "waste",
+    "tr": "israf etmek, boşa harcamak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 31
+   },
+   {
+    "en": "throw away",
+    "tr": "atmak, çöpe atmak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 31
+   },
+   {
+    "en": "undertake",
+    "tr": "üstlenmek, girişmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 32
+   },
+   {
+    "en": "take on",
+    "tr": "üstlenmek, sorumluluk almak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 32
+   },
+   {
+    "en": "embark on",
+    "tr": "girişmek, başlamak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 32
+   },
+   {
+    "en": "shoulder",
+    "tr": "üstlenmek, yüklenmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 32
+   },
+   {
+    "en": "assume",
+    "tr": "üstlenmek, sorumluluğu almak, varsaymak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 32
+   },
+   {
+    "en": "get",
+    "tr": "elde etmek, almak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 33
+   },
+   {
+    "en": "buy",
+    "tr": "satın almak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 33
+   },
+   {
+    "en": "purchase",
+    "tr": "satın almak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 33
+   },
+   {
+    "en": "obtain",
+    "tr": "elde etmek, edinmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 33
+   },
+   {
+    "en": "take over",
+    "tr": "devralmak, kontrolü ele geçirmek",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 33
+   },
+   {
+    "en": "acquire",
+    "tr": "edinmek, elde etmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 33
+   },
+   {
+    "en": "deal with",
+    "tr": "ele almak, ilgilenmek, başa çıkmak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 34
+   },
+   {
+    "en": "cope with",
+    "tr": "başa çıkmak, üstesinden gelmek",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 34
+   },
+   {
+    "en": "tackle",
+    "tr": "ele almak, çözmeye çalışmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 34
+   },
+   {
+    "en": "handle",
+    "tr": "ele almak, idare etmek, başa çıkmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 34
+   },
+   {
+    "en": "address",
+    "tr": "ele almak, çözüm getirmek",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 34
+   },
+   {
+    "en": "search for",
+    "tr": "aramak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 35
+   },
+   {
+    "en": "seek",
+    "tr": "aramak, peşinde olmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 35
+   },
+   {
+    "en": "look for",
+    "tr": "aramak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 35
+   },
+   {
+    "en": "try to find",
+    "tr": "bulmaya çalışmak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 35
+   },
+   {
+    "en": "hunt",
+    "tr": "avlamak, aramak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 35
+   },
+   {
+    "en": "explore",
+    "tr": "keşfetmek, araştırmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 35
+   },
+   {
+    "en": "recollect",
+    "tr": "hatırlamak, anımsamak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 36
+   },
+   {
+    "en": "recall",
+    "tr": "hatırlamak, anımsamak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 36
+   },
+   {
+    "en": "remember",
+    "tr": "hatırlamak, anımsamak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 36
+   },
+   {
+    "en": "remind of",
+    "tr": "hatırlatmak, anımsatmak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 36
+   },
+   {
+    "en": "remind about",
+    "tr": "bir konuyu hatırlatmak",
+    "b": "Verb set 4",
+    "pos": "ph",
+    "g": 36
+   },
+   {
+    "en": "evoke",
+    "tr": "çağrıştırmak, anımsatmak",
+    "b": "Verb set 4",
+    "pos": "f",
+    "g": 36
+   },
+   {
+    "en": "fund",
+    "tr": "fon sağlamak, finanse etmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 37
+   },
+   {
+    "en": "finance",
+    "tr": "finanse etmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 37
+   },
+   {
+    "en": "subsidize",
+    "tr": "sübvanse etmek, maddi destek sağlamak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 37
+   },
+   {
+    "en": "provide with",
+    "tr": "sağlamak, temin etmek",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 37
+   },
+   {
+    "en": "provide for",
+    "tr": "ihtiyaçlarını karşılamak, geçimini sağlamak",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 37
+   },
+   {
+    "en": "supply with",
+    "tr": "tedarik etmek, sağlamak",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 37
+   },
+   {
+    "en": "grant",
+    "tr": "vermek, tahsis etmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 37
+   },
+   {
+    "en": "offer",
+    "tr": "teklif etmek, sunmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 37
+   },
+   {
+    "en": "afford",
+    "tr": "maddi gücü yetmek, karşılayabilmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 37
+   },
+   {
+    "en": "develop",
+    "tr": "geliştirmek, gelişmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 38
+   },
+   {
+    "en": "advance",
+    "tr": "ilerletmek, ilerlemek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 38
+   },
+   {
+    "en": "progress",
+    "tr": "ilerlemek, gelişmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 38
+   },
+   {
+    "en": "improve",
+    "tr": "iyileştirmek, geliştirmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 38
+   },
+   {
+    "en": "thrive",
+    "tr": "gelişip serpilmek, başarılı olmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 38
+   },
+   {
+    "en": "prosper",
+    "tr": "refah içinde gelişmek, zenginleşmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 38
+   },
+   {
+    "en": "expand",
+    "tr": "genişletmek, genişlemek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 38
+   },
+   {
+    "en": "cancel",
+    "tr": "iptal etmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 39
+   },
+   {
+    "en": "call off",
+    "tr": "iptal etmek, durdurmak",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 39
+   },
+   {
+    "en": "withdraw",
+    "tr": "geri çekmek, çekilmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 39
+   },
+   {
+    "en": "remove",
+    "tr": "kaldırmak, ortadan kaldırmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 39
+   },
+   {
+    "en": "abolish",
+    "tr": "kaldırmak, lağvetmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 39
+   },
+   {
+    "en": "reverse",
+    "tr": "tersine çevirmek, geri almak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 39
+   },
+   {
+    "en": "run out (of)",
+    "tr": "tükenmek, bitmek",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 40
+   },
+   {
+    "en": "use up",
+    "tr": "tüketmek, bitirmek",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 40
+   },
+   {
+    "en": "exhaust",
+    "tr": "tüketmek, tüketip bitirmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 40
+   },
+   {
+    "en": "deplete",
+    "tr": "azaltmak, tüketmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 40
+   },
+   {
+    "en": "expire",
+    "tr": "süresi dolmak, sona ermek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 40
+   },
+   {
+    "en": "lessen",
+    "tr": "azaltmak, hafifletmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 41
+   },
+   {
+    "en": "decrease",
+    "tr": "azalmak, azaltmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 41
+   },
+   {
+    "en": "diminish",
+    "tr": "azalmak, azaltmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 41
+   },
+   {
+    "en": "reduce",
+    "tr": "azaltmak, düşürmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 41
+   },
+   {
+    "en": "fall",
+    "tr": "düşmek, azalmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 41
+   },
+   {
+    "en": "drop",
+    "tr": "düşmek, düşürmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 41
+   },
+   {
+    "en": "shrink",
+    "tr": "küçülmek, daralmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 41
+   },
+   {
+    "en": "rise",
+    "tr": "artmak, yükselmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 42
+   },
+   {
+    "en": "increase",
+    "tr": "artırmak, artmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 42
+   },
+   {
+    "en": "mount",
+    "tr": "artmak, yükselmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 42
+   },
+   {
+    "en": "climb",
+    "tr": "yükselmek, tırmanmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 42
+   },
+   {
+    "en": "foster",
+    "tr": "teşvik etmek, geliştirmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 43
+   },
+   {
+    "en": "enhance",
+    "tr": "artırmak, geliştirmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 43
+   },
+   {
+    "en": "promote",
+    "tr": "teşvik etmek, desteklemek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 43
+   },
+   {
+    "en": "exceed",
+    "tr": "aşmak, geçmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 44
+   },
+   {
+    "en": "surpass",
+    "tr": "geride bırakmak, aşmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 44
+   },
+   {
+    "en": "overtake",
+    "tr": "geride bırakmak, sollamak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 44
+   },
+   {
+    "en": "excel",
+    "tr": "üstün olmak, başarılı olmak",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 44
+   },
+   {
+    "en": "consider",
+    "tr": "dikkate almak, değerlendirmek",
+    "b": "Verb set 5",
+    "pos": "f",
+    "g": 45
+   },
+   {
+    "en": "pay attention to",
+    "tr": "dikkat etmek, dikkatini vermek",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 45
+   },
+   {
+    "en": "take sth into account",
+    "tr": "bir şeyi hesaba katmak",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 45
+   },
+   {
+    "en": "take sth into consideration",
+    "tr": "bir şeyi göz önünde bulundurmak, dikkate almak",
+    "b": "Verb set 5",
+    "pos": "ph",
+    "g": 45
+   },
+   {
+    "en": "ignore",
+    "tr": "görmezden gelmek, önemsememek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 46
+   },
+   {
+    "en": "neglect",
+    "tr": "ihmal etmek, savsaklamak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 46
+   },
+   {
+    "en": "disregard",
+    "tr": "dikkate almamak, göz ardı etmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 46
+   },
+   {
+    "en": "overlook",
+    "tr": "gözden kaçırmak, göz ardı etmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 46
+   },
+   {
+    "en": "fit with",
+    "tr": "uyumlu olmak, yakışmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 47
+   },
+   {
+    "en": "fit in",
+    "tr": "uyum sağlamak, ortama ayak uydurmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 47
+   },
+   {
+    "en": "adapt to",
+    "tr": "uyum sağlamak, adapte olmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 47
+   },
+   {
+    "en": "go with",
+    "tr": "uymak, yakışmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 47
+   },
+   {
+    "en": "hire",
+    "tr": "işe almak, kiralamak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 48
+   },
+   {
+    "en": "employ",
+    "tr": "istihdam etmek, çalıştırmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 48
+   },
+   {
+    "en": "recruit",
+    "tr": "işe almak, personel temin etmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 48
+   },
+   {
+    "en": "change",
+    "tr": "değiştirmek, değişmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 49
+   },
+   {
+    "en": "shift",
+    "tr": "kaydırmak, değiştirmek, yön değiştirmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 49
+   },
+   {
+    "en": "modify",
+    "tr": "değiştirmek, üzerinde değişiklik yapmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 49
+   },
+   {
+    "en": "adjust",
+    "tr": "ayarlamak, uyarlamak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 49
+   },
+   {
+    "en": "adapt",
+    "tr": "uyarlamak, adapte etmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 49
+   },
+   {
+    "en": "revise",
+    "tr": "gözden geçirmek, yeniden düzenlemek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 49
+   },
+   {
+    "en": "evolve into",
+    "tr": "dönüşmek, evrilmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 50
+   },
+   {
+    "en": "transform into",
+    "tr": "dönüşmek, dönüştürmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 50
+   },
+   {
+    "en": "revolutionize",
+    "tr": "köklü değişiklik yapmak, devrim yaratmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 50
+   },
+   {
+    "en": "reform",
+    "tr": "reform yapmak, ıslah etmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 50
+   },
+   {
+    "en": "turn into",
+    "tr": "dönüşmek, dönüştürmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 50
+   },
+   {
+    "en": "convert into",
+    "tr": "dönüştürmek, çevirmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 50
+   },
+   {
+    "en": "convert to",
+    "tr": "dönüşmek, çevirmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 50
+   },
+   {
+    "en": "date to",
+    "tr": "tarihlenmek, geçmişe dayanmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 51
+   },
+   {
+    "en": "date back to",
+    "tr": "geçmişe dayanmak, tarihi ...'ya uzanmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 51
+   },
+   {
+    "en": "go back to",
+    "tr": "geriye gitmek, geçmişe dayanmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 51
+   },
+   {
+    "en": "trace back to",
+    "tr": "kökenini ...'ya dayandırmak, izini sürmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 51
+   },
+   {
+    "en": "fade",
+    "tr": "solmak, giderek azalmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 52
+   },
+   {
+    "en": "vanish",
+    "tr": "ortadan kaybolmak, yok olmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 52
+   },
+   {
+    "en": "disappear",
+    "tr": "kaybolmak, ortadan yok olmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 52
+   },
+   {
+    "en": "die out",
+    "tr": "nesli tükenmek, yok olmak",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 52
+   },
+   {
+    "en": "go extinct",
+    "tr": "nesli tükenmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 52
+   },
+   {
+    "en": "become extinct",
+    "tr": "nesli tükenmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 52
+   },
+   {
+    "en": "terminate",
+    "tr": "sonlandırmak, sona erdirmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 53
+   },
+   {
+    "en": "demolish",
+    "tr": "yıkmak, yerle bir etmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 53
+   },
+   {
+    "en": "destroy",
+    "tr": "yok etmek, tahrip etmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 53
+   },
+   {
+    "en": "eradicate",
+    "tr": "kökünü kazımak, ortadan kaldırmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 53
+   },
+   {
+    "en": "wipe out",
+    "tr": "yok etmek, silip süpürmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 53
+   },
+   {
+    "en": "postpone",
+    "tr": "ertelemek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 54
+   },
+   {
+    "en": "put off",
+    "tr": "ertelemek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 54
+   },
+   {
+    "en": "delay",
+    "tr": "geciktirmek, ertelemek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 54
+   },
+   {
+    "en": "retard",
+    "tr": "yavaşlatmak, geciktirmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 54
+   },
+   {
+    "en": "procrastinate",
+    "tr": "ertelemek, işi savsaklamak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 54
+   },
+   {
+    "en": "interrupt",
+    "tr": "sözünü kesmek, kesintiye uğratmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 55
+   },
+   {
+    "en": "interfere",
+    "tr": "müdahale etmek, karışmak",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 55
+   },
+   {
+    "en": "step in",
+    "tr": "araya girmek, müdahale etmek",
+    "b": "Verb set 6",
+    "pos": "ph",
+    "g": 55
+   },
+   {
+    "en": "intervene",
+    "tr": "müdahale etmek, araya girmek",
+    "b": "Verb set 6",
+    "pos": "f",
+    "g": 55
+   },
+   {
+    "en": "release",
+    "tr": "serbest bırakmak, yayımlamak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 56
+   },
+   {
+    "en": "emit",
+    "tr": "yaymak, salmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 56
+   },
+   {
+    "en": "leak",
+    "tr": "sızdırmak, sızmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 56
+   },
+   {
+    "en": "fire",
+    "tr": "işten çıkarmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 57
+   },
+   {
+    "en": "dismiss",
+    "tr": "işten çıkarmak, görevden uzaklaştırmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 57
+   },
+   {
+    "en": "lay sb off",
+    "tr": "birini işten çıkarmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 57
+   },
+   {
+    "en": "make sb redundant",
+    "tr": "birini işten çıkarmak (pozisyonunu gereksiz hâle getirmek)",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 57
+   },
+   {
+    "en": "suspend",
+    "tr": "askıya almak, geçici olarak uzaklaştırmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 58
+   },
+   {
+    "en": "freeze",
+    "tr": "dondurmak, dondurulmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 58
+   },
+   {
+    "en": "isolate",
+    "tr": "izole etmek, yalıtmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 59
+   },
+   {
+    "en": "exclude",
+    "tr": "dışlamak, hariç tutmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 59
+   },
+   {
+    "en": "omit",
+    "tr": "atlamak, dahil etmemek",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 59
+   },
+   {
+    "en": "leave out",
+    "tr": "dışarıda bırakmak, dahil etmemek",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 59
+   },
+   {
+    "en": "include",
+    "tr": "içermek, dahil etmek",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 60
+   },
+   {
+    "en": "contain",
+    "tr": "içermek, barındırmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 60
+   },
+   {
+    "en": "encompass",
+    "tr": "kapsamak, içine almak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 60
+   },
+   {
+    "en": "consist of",
+    "tr": "-den oluşmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 60
+   },
+   {
+    "en": "be made up of",
+    "tr": "-den oluşmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 60
+   },
+   {
+    "en": "be composed of",
+    "tr": "-den meydana gelmek, -den oluşmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 60
+   },
+   {
+    "en": "obey",
+    "tr": "itaat etmek, uymak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 61
+   },
+   {
+    "en": "conform to",
+    "tr": "uyum sağlamak, uygun davranmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 61
+   },
+   {
+    "en": "abide by",
+    "tr": "uymak, riayet etmek",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 61
+   },
+   {
+    "en": "comply with",
+    "tr": "uymak, gereğini yerine getirmek",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 61
+   },
+   {
+    "en": "stick to",
+    "tr": "bağlı kalmak, sadık kalmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 61
+   },
+   {
+    "en": "refer to",
+    "tr": "atıfta bulunmak, bahsetmek",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 62
+   },
+   {
+    "en": "mean",
+    "tr": "anlamına gelmek, ifade etmek",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 62
+   },
+   {
+    "en": "signify",
+    "tr": "anlamına gelmek, belirtmek",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 62
+   },
+   {
+    "en": "stand for",
+    "tr": "temsil etmek, kısaltması olmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 62
+   },
+   {
+    "en": "symbolize",
+    "tr": "sembolize etmek, simgelemek",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 62
+   },
+   {
+    "en": "look at",
+    "tr": "bakmak, incelemek",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 63
+   },
+   {
+    "en": "stare at",
+    "tr": "dik dik bakmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 63
+   },
+   {
+    "en": "gaze at",
+    "tr": "uzun uzun bakmak, hayranlıkla seyretmek",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 63
+   },
+   {
+    "en": "glance at",
+    "tr": "göz atmak, şöyle bir bakmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 63
+   },
+   {
+    "en": "glimpse at",
+    "tr": "kısaca görmek, göz ucuyla görmek",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 63
+   },
+   {
+    "en": "separate",
+    "tr": "ayırmak, ayrılmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 64
+   },
+   {
+    "en": "break up",
+    "tr": "ayrılmak, parçalanmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 64
+   },
+   {
+    "en": "break apart",
+    "tr": "parçalara ayrılmak, parçalamak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 64
+   },
+   {
+    "en": "differ",
+    "tr": "farklı olmak, ayrılmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 64
+   },
+   {
+    "en": "set apart",
+    "tr": "ayırt etmek, farklı kılmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 64
+   },
+   {
+    "en": "split up",
+    "tr": "bölmek, ayrılmak",
+    "b": "Verb set 7",
+    "pos": "ph",
+    "g": 64
+   },
+   {
+    "en": "divorce",
+    "tr": "boşanmak, ayırmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 64
+   },
+   {
+    "en": "fight",
+    "tr": "dövüşmek, mücadele etmek",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 65
+   },
+   {
+    "en": "combat",
+    "tr": "mücadele etmek, savaşmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 65
+   },
+   {
+    "en": "battle",
+    "tr": "savaşmak, mücadele etmek",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 65
+   },
+   {
+    "en": "clash",
+    "tr": "çatışmak, çarpışmak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 65
+   },
+   {
+    "en": "struggle",
+    "tr": "mücadele etmek, çabalamak",
+    "b": "Verb set 7",
+    "pos": "f",
+    "g": 65
+   },
+   {
+    "en": "classify",
+    "tr": "sınıflandırmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 66
+   },
+   {
+    "en": "determine",
+    "tr": "belirlemek, tespit etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 66
+   },
+   {
+    "en": "specify",
+    "tr": "belirtmek, açıkça tanımlamak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 66
+   },
+   {
+    "en": "define",
+    "tr": "tanımlamak, tanımını yapmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 66
+   },
+   {
+    "en": "label",
+    "tr": "etiketlemek, adlandırmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 66
+   },
+   {
+    "en": "detect",
+    "tr": "tespit etmek, saptamak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 67
+   },
+   {
+    "en": "spot",
+    "tr": "fark etmek, tespit etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 67
+   },
+   {
+    "en": "locate",
+    "tr": "yerini belirlemek, konumunu tespit etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 67
+   },
+   {
+    "en": "diagnose",
+    "tr": "teşhis etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 67
+   },
+   {
+    "en": "find",
+    "tr": "bulmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 67
+   },
+   {
+    "en": "identify",
+    "tr": "tanımlamak, kimliğini belirlemek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 67
+   },
+   {
+    "en": "recognize",
+    "tr": "tanımak, fark etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 68
+   },
+   {
+    "en": "realize",
+    "tr": "farkına varmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 68
+   },
+   {
+    "en": "notice",
+    "tr": "fark etmek, dikkatini çekmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 68
+   },
+   {
+    "en": "describe",
+    "tr": "tanımlamak, betimlemek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 69
+   },
+   {
+    "en": "depict",
+    "tr": "tasvir etmek, betimlemek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 69
+   },
+   {
+    "en": "portray",
+    "tr": "tasvir etmek, canlandırmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 69
+   },
+   {
+    "en": "picture",
+    "tr": "gözünde canlandırmak, hayal etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 69
+   },
+   {
+    "en": "characterize",
+    "tr": "nitelendirmek, karakterize etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 69
+   },
+   {
+    "en": "help",
+    "tr": "yardım etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 70
+   },
+   {
+    "en": "aid",
+    "tr": "yardım etmek, desteklemek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 70
+   },
+   {
+    "en": "assist",
+    "tr": "yardımcı olmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 70
+   },
+   {
+    "en": "support",
+    "tr": "desteklemek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 70
+   },
+   {
+    "en": "back up",
+    "tr": "desteklemek, arka çıkmak",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 70
+   },
+   {
+    "en": "cooperate (with)",
+    "tr": "iş birliği yapmak",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 70
+   },
+   {
+    "en": "contribute to",
+    "tr": "katkıda bulunmak",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 70
+   },
+   {
+    "en": "accept",
+    "tr": "kabul etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 71
+   },
+   {
+    "en": "acknowledge",
+    "tr": "kabul etmek, kabul ettiğini belirtmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 71
+   },
+   {
+    "en": "agree",
+    "tr": "kabul etmek, aynı fikirde olmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 71
+   },
+   {
+    "en": "consent",
+    "tr": "rıza göstermek, onay vermek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 71
+   },
+   {
+    "en": "admit",
+    "tr": "itiraf etmek, kabul etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 71
+   },
+   {
+    "en": "approve of",
+    "tr": "onaylamak, uygun bulmak",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 71
+   },
+   {
+    "en": "confirm",
+    "tr": "doğrulamak, teyit etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 72
+   },
+   {
+    "en": "verify",
+    "tr": "doğruluğunu kontrol etmek, doğrulamak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 72
+   },
+   {
+    "en": "validate",
+    "tr": "geçerliliğini doğrulamak, onaylamak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 72
+   },
+   {
+    "en": "justify",
+    "tr": "haklı çıkarmak, gerekçelendirmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 73
+   },
+   {
+    "en": "rationalize",
+    "tr": "mantıklı göstermeye çalışmak, akla uygun hâle getirmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 73
+   },
+   {
+    "en": "affect",
+    "tr": "etkilemek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 74
+   },
+   {
+    "en": "impress",
+    "tr": "etkilemek, izlenim bırakmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 74
+   },
+   {
+    "en": "appeal to",
+    "tr": "cazip gelmek, hitap etmek",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 74
+   },
+   {
+    "en": "influence",
+    "tr": "etkilemek, nüfuz etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 74
+   },
+   {
+    "en": "manipulate",
+    "tr": "yönlendirmek, manipüle etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 74
+   },
+   {
+    "en": "astonish",
+    "tr": "şaşırtmak, hayrete düşürmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 75
+   },
+   {
+    "en": "amaze",
+    "tr": "hayrete düşürmek, şaşırtmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 75
+   },
+   {
+    "en": "continue",
+    "tr": "devam etmek, sürdürmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 76
+   },
+   {
+    "en": "keep on",
+    "tr": "devam etmek, sürdürmek",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 76
+   },
+   {
+    "en": "go on",
+    "tr": "devam etmek, sürmek",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 76
+   },
+   {
+    "en": "carry on",
+    "tr": "sürdürmek, devam etmek",
+    "b": "Verb set 8",
+    "pos": "ph",
+    "g": 76
+   },
+   {
+    "en": "proceed",
+    "tr": "ilerlemek, devam etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 76
+   },
+   {
+    "en": "like",
+    "tr": "beğenmek, hoşlanmak",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 77
+   },
+   {
+    "en": "appreciate",
+    "tr": "takdir etmek, değer vermek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 77
+   },
+   {
+    "en": "admire",
+    "tr": "hayranlık duymak, takdir etmek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 77
+   },
+   {
+    "en": "respect",
+    "tr": "saygı duymak, saygı göstermek",
+    "b": "Verb set 8",
+    "pos": "f",
+    "g": 77
+   }
+  ]
+ },
+ {
+  "id": "c",
+  "ad": "Alp HC Yeni Liste",
+  "kisa": "Alp HC",
+  "ogeler": [
+   {
+    "en": "exacerbate",
+    "tr": "daha da kötüleştirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "alleviate",
+    "tr": "hafifletmek, azaltmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "mitigate",
+    "tr": "etkisini hafifletmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "undermine",
+    "tr": "zayıflatmak, baltalamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "substantiate",
+    "tr": "kanıtlarla desteklemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "corroborate",
+    "tr": "doğrulamak, teyit etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "refute",
+    "tr": "çürütmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "invalidate",
+    "tr": "geçersiz kılmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "contradict",
+    "tr": "çelişmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "substantiate",
+    "tr": "kanıtlamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "circumvent",
+    "tr": "etrafından dolaşmak, bertaraf etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "preclude",
+    "tr": "önlemek, imkânsız kılmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "necessitate",
+    "tr": "gerekli kılmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "entail",
+    "tr": "gerektirmek, beraberinde getirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "constrain",
+    "tr": "kısıtlamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "impede",
+    "tr": "engellemek, ilerlemeyi zorlaştırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "hamper",
+    "tr": "aksatmak, engellemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "hinder",
+    "tr": "engel olmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "foster",
+    "tr": "geliştirmek, teşvik etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "cultivate",
+    "tr": "geliştirmek, beslemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "instigate",
+    "tr": "başlatmak, kışkırtmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "provoke",
+    "tr": "kışkırtmak, yol açmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "prompt",
+    "tr": "tetiklemek, harekete geçirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "induce",
+    "tr": "neden olmak, teşvik etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "precipitate",
+    "tr": "ani olarak neden olmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "trigger",
+    "tr": "tetiklemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "culminate",
+    "tr": "sonuçlanmak, doruğa ulaşmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "dwindle",
+    "tr": "giderek azalmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "diminish",
+    "tr": "azaltmak, azalmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "deteriorate",
+    "tr": "kötüleşmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "proliferate",
+    "tr": "hızla çoğalmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "prevail",
+    "tr": "hâkim olmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "persist",
+    "tr": "sürmek, devam etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "fluctuate",
+    "tr": "dalgalanmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "surpass",
+    "tr": "aşmak, geride bırakmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "outweigh",
+    "tr": "daha ağır basmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "offset",
+    "tr": "telafi etmek, dengelemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "counteract",
+    "tr": "karşı koymak, etkisini azaltmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "eradicate",
+    "tr": "kökünü kazımak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "deplete",
+    "tr": "tüketmek, azaltmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "replenish",
+    "tr": "yenilemek, yeniden doldurmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "scrutinise",
+    "tr": "titizlikle incelemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "ascertain",
+    "tr": "kesin olarak belirlemek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "discern",
+    "tr": "ayırt etmek, fark etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "infer",
+    "tr": "çıkarım yapmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "presume",
+    "tr": "varsaymak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "anticipate",
+    "tr": "öngörmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "acknowledge",
+    "tr": "kabul etmek, tanımak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "concede",
+    "tr": "istemeyerek kabul etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "contend",
+    "tr": "iddia etmek, savunmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "assert",
+    "tr": "ileri sürmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "advocate",
+    "tr": "savunmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "attribute",
+    "tr": "atfetmek, bağlamak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "allocate",
+    "tr": "tahsis etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "accumulate",
+    "tr": "biriktirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "retain",
+    "tr": "muhafaza etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "withstand",
+    "tr": "dayanmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "succumb",
+    "tr": "yenik düşmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "evade",
+    "tr": "kaçınmak, atlatmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "exploit",
+    "tr": "sömürmek, yararlanmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "derive",
+    "tr": "elde etmek, kaynaklanmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "comply",
+    "tr": "uymak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "adhere",
+    "tr": "bağlı kalmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "reconcile",
+    "tr": "uzlaştırmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "reinforce",
+    "tr": "güçlendirmek, pekiştirmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "undermine",
+    "tr": "temelini sarsmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "disclose",
+    "tr": "açıklamak, ifşa etmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "distort",
+    "tr": "çarpıtmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "discriminate",
+    "tr": "ayırt etmek, ayrımcılık yapmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "deteriorate",
+    "tr": "bozulmak",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "transcend",
+    "tr": "aşmak, ötesine geçmek",
+    "b": "Fiiller",
+    "pos": "f"
+   },
+   {
+    "en": "prevalence",
+    "tr": "yaygınlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "scarcity",
+    "tr": "kıtlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "abundance",
+    "tr": "bolluk",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "discrepancy",
+    "tr": "tutarsızlık, uyuşmazlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "disparity",
+    "tr": "eşitsizlik, uçurum",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "controversy",
+    "tr": "tartışma, ihtilaf",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "constraint",
+    "tr": "kısıtlama",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "hindrance",
+    "tr": "engel",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "implication",
+    "tr": "olası sonuç, çıkarım",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "rationale",
+    "tr": "gerekçe, mantıksal temel",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "justification",
+    "tr": "haklı gerekçe",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "premise",
+    "tr": "öncül, temel kabul",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "hypothesis",
+    "tr": "hipotez",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "assertion",
+    "tr": "iddia",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "contention",
+    "tr": "sav, iddia",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "allegation",
+    "tr": "iddia, suçlama",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "misconception",
+    "tr": "yanlış kanı",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "perception",
+    "tr": "algı",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "susceptibility",
+    "tr": "yatkınlık, hassasiyet",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "vulnerability",
+    "tr": "savunmasızlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "resilience",
+    "tr": "dayanıklılık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "endurance",
+    "tr": "dayanma gücü",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "deterioration",
+    "tr": "kötüleşme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "depletion",
+    "tr": "tükenme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "extinction",
+    "tr": "soyun tükenmesi",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "intervention",
+    "tr": "müdahale",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "implementation",
+    "tr": "uygulama",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "enforcement",
+    "tr": "yürürlüğe koyma",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "scrutiny",
+    "tr": "titiz inceleme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "endeavour",
+    "tr": "çaba, girişim",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "breakthrough",
+    "tr": "büyük buluş, atılım",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "advancement",
+    "tr": "ilerleme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "emergence",
+    "tr": "ortaya çıkış",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "incidence",
+    "tr": "görülme sıklığı",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "magnitude",
+    "tr": "büyüklük, önem",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "extent",
+    "tr": "derece, kapsam",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "threshold",
+    "tr": "eşik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "allocation",
+    "tr": "tahsis",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "expenditure",
+    "tr": "harcama",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "revenue",
+    "tr": "gelir",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "deficiency",
+    "tr": "eksiklik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "surplus",
+    "tr": "fazlalık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "liability",
+    "tr": "sorumluluk, yükümlülük",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "accountability",
+    "tr": "hesap verebilirlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "legitimacy",
+    "tr": "meşruiyet",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "credibility",
+    "tr": "güvenilirlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "integrity",
+    "tr": "dürüstlük, bütünlük",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "autonomy",
+    "tr": "özerklik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "sovereignty",
+    "tr": "egemenlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "deterioration",
+    "tr": "bozulma",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "retaliation",
+    "tr": "misilleme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "deprivation",
+    "tr": "mahrumiyet",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "prevalence",
+    "tr": "yaygınlık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "displacement",
+    "tr": "yerinden edilme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "deterioration",
+    "tr": "kötüleşme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "intervention",
+    "tr": "müdahale",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "incentive",
+    "tr": "teşvik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "counterpart",
+    "tr": "muadil, karşılık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "aftermath",
+    "tr": "sonraki dönem, sonuçlar",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "discrepancy",
+    "tr": "çelişki, farklılık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "inclination",
+    "tr": "eğilim",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "apprehension",
+    "tr": "endişe, kaygı",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "resentment",
+    "tr": "kızgınlık, gücenme",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "reluctance",
+    "tr": "isteksizlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "ambiguity",
+    "tr": "belirsizlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "coherence",
+    "tr": "tutarlılık",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "feasibility",
+    "tr": "uygulanabilirlik",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "adversity",
+    "tr": "zorluk, sıkıntı",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "impairment",
+    "tr": "bozulma, işlev kaybı",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "hindrance",
+    "tr": "engel",
+    "b": "İsimler",
+    "pos": "i"
+   },
+   {
+    "en": "detrimental",
+    "tr": "zararlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "adverse",
+    "tr": "olumsuz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "conducive",
+    "tr": "elverişli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "susceptible",
+    "tr": "yatkın, hassas",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "vulnerable",
+    "tr": "savunmasız",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "inherent",
+    "tr": "doğasında bulunan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "intrinsic",
+    "tr": "özünde bulunan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "extrinsic",
+    "tr": "dışsal",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "inevitable",
+    "tr": "kaçınılmaz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "indispensable",
+    "tr": "vazgeçilmez",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "arbitrary",
+    "tr": "keyfî",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "ambiguous",
+    "tr": "belirsiz, muğlak",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "obscure",
+    "tr": "anlaşılması güç",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "explicit",
+    "tr": "açık, net",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "implicit",
+    "tr": "örtük",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "plausible",
+    "tr": "makul, akla yatkın",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "compelling",
+    "tr": "ikna edici",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "substantial",
+    "tr": "kayda değer",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "negligible",
+    "tr": "ihmal edilebilir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "marginal",
+    "tr": "sınırlı, çok az",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "profound",
+    "tr": "derin, köklü",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "superficial",
+    "tr": "yüzeysel",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "rigorous",
+    "tr": "titiz, sıkı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "meticulous",
+    "tr": "son derece dikkatli",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "comprehensive",
+    "tr": "kapsamlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "exhaustive",
+    "tr": "eksiksiz, ayrıntılı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "preliminary",
+    "tr": "ön hazırlık niteliğinde",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "subsequent",
+    "tr": "sonraki",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "concurrent",
+    "tr": "eş zamanlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "consecutive",
+    "tr": "ardışık",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "persistent",
+    "tr": "sürekli, ısrarcı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "recurrent",
+    "tr": "tekrarlayan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "sporadic",
+    "tr": "düzensiz aralıklarla görülen",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "intermittent",
+    "tr": "kesintili",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "transient",
+    "tr": "geçici",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "sustainable",
+    "tr": "sürdürülebilir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "feasible",
+    "tr": "uygulanabilir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "viable",
+    "tr": "geçerli, uygulanabilir",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "obsolete",
+    "tr": "modası geçmiş",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "unprecedented",
+    "tr": "eşi benzeri görülmemiş",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "contentious",
+    "tr": "tartışmalı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "reluctant",
+    "tr": "isteksiz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "resilient",
+    "tr": "dayanıklı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "fragile",
+    "tr": "kırılgan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "robust",
+    "tr": "güçlü, sağlam",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "coherent",
+    "tr": "tutarlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "contradictory",
+    "tr": "çelişkili",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "compatible",
+    "tr": "uyumlu",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "incompatible",
+    "tr": "uyumsuz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "detrimental",
+    "tr": "olumsuz etkili",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "conspicuous",
+    "tr": "göze çarpan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "inherent",
+    "tr": "doğal olarak var olan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "susceptible",
+    "tr": "kolayca etkilenebilen",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "plausible",
+    "tr": "inandırıcı, makul",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "elusive",
+    "tr": "ele geçirilmesi veya anlaşılması zor",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "ambiguous",
+    "tr": "birden fazla anlama gelebilen",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "stringent",
+    "tr": "katı, sıkı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "exhaustive",
+    "tr": "kapsamlı, ayrıntılı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "redundant",
+    "tr": "gereksiz, fazlalık",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "sporadic",
+    "tr": "ara sıra meydana gelen",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "adverse",
+    "tr": "ters, olumsuz",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "pervasive",
+    "tr": "her yere yayılmış, nüfuz etmiş",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "detrimental",
+    "tr": "zararlı",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "disproportionate",
+    "tr": "orantısız",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "inherent",
+    "tr": "içkin, doğasında bulunan",
+    "b": "Sıfatlar",
+    "pos": "s"
+   },
+   {
+    "en": "considerably",
+    "tr": "önemli ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "substantially",
+    "tr": "büyük ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "predominantly",
+    "tr": "ağırlıklı olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "inherently",
+    "tr": "doğası gereği",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "intrinsically",
+    "tr": "özünde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "inevitably",
+    "tr": "kaçınılmaz olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "ostensibly",
+    "tr": "görünüşte",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "allegedly",
+    "tr": "iddiaya göre",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "supposedly",
+    "tr": "sözde, güya",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "retrospectively",
+    "tr": "geriye dönük olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "subsequently",
+    "tr": "daha sonra",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "consequently",
+    "tr": "sonuç olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "conversely",
+    "tr": "tersine",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "respectively",
+    "tr": "sırasıyla",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "collectively",
+    "tr": "topluca",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "progressively",
+    "tr": "giderek",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "increasingly",
+    "tr": "giderek artan biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "disproportionately",
+    "tr": "orantısız biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "scarcely",
+    "tr": "neredeyse hiç",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "invariably",
+    "tr": "istisnasız, daima",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "sporadically",
+    "tr": "düzensiz aralıklarla",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "persistently",
+    "tr": "sürekli olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "extensively",
+    "tr": "geniş ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "meticulously",
+    "tr": "titizlikle",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "rigorously",
+    "tr": "sıkı ve titiz biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "plausibly",
+    "tr": "makul biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "profoundly",
+    "tr": "derinden",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "adversely",
+    "tr": "olumsuz biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "marginally",
+    "tr": "çok az ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "negligibly",
+    "tr": "ihmal edilebilir ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "substantially",
+    "tr": "kayda değer ölçüde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "predominantly",
+    "tr": "esas olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "inadvertently",
+    "tr": "istemeden, farkında olmadan",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "deliberately",
+    "tr": "kasten",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "inherently",
+    "tr": "yapısı gereği",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "remarkably",
+    "tr": "dikkat çekici biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "seemingly",
+    "tr": "görünüşe göre",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "virtually",
+    "tr": "neredeyse, fiilen",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "retrospectively",
+    "tr": "geriye bakıldığında",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "unequivocally",
+    "tr": "kesin ve açık biçimde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "allegedly",
+    "tr": "iddiaya göre",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "scarcely",
+    "tr": "güçlükle, neredeyse hiç",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "sporadically",
+    "tr": "ara sıra",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "accordingly",
+    "tr": "buna uygun olarak",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "thereby",
+    "tr": "böylece, bu yolla",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "nonetheless",
+    "tr": "buna rağmen",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "henceforth",
+    "tr": "bundan böyle",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "thereby",
+    "tr": "bu sayede",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "adversely",
+    "tr": "olumsuz yönde",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "exclusively",
+    "tr": "yalnızca, münhasıran",
+    "b": "Zarflar",
+    "pos": "z"
+   },
+   {
+    "en": "bring about",
+    "tr": "meydana getirmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "give rise to",
+    "tr": "yol açmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "stem from",
+    "tr": "kaynaklanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "boil down to",
+    "tr": "özünde ... anlamına gelmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "hinge on",
+    "tr": "... bağlı olmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "bear on",
+    "tr": "ilgili olmak, etkilemek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "pave the way for",
+    "tr": "önünü açmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "lay the groundwork for",
+    "tr": "altyapısını hazırlamak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "set forth",
+    "tr": "ortaya koymak, açıklamak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "put forward",
+    "tr": "ileri sürmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "delve into",
+    "tr": "derinlemesine incelemek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "rule out",
+    "tr": "ihtimal dışı bırakmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "carry out",
+    "tr": "gerçekleştirmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "phase out",
+    "tr": "aşamalı olarak kaldırmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "wipe out",
+    "tr": "tamamen yok etmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "wear away",
+    "tr": "aşındırmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "wear off",
+    "tr": "etkisini yitirmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "offset",
+    "tr": "telafi etmek, dengelemek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "make up for",
+    "tr": "telafi etmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "draw on",
+    "tr": "yararlanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "build on",
+    "tr": "üzerine inşa etmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "follow through",
+    "tr": "sonuna kadar uygulamak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "narrow down",
+    "tr": "seçenekleri daraltmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "iron out",
+    "tr": "sorunları çözmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "fall short of",
+    "tr": "beklentiyi karşılayamamak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "live up to",
+    "tr": "beklentileri karşılamak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "set aside",
+    "tr": "bir kenara ayırmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "do away with",
+    "tr": "ortadan kaldırmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "come under",
+    "tr": "kapsamına girmek, maruz kalmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "hold back",
+    "tr": "engellemek, geri tutmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "bring forward",
+    "tr": "öne sürmek, öne almak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "put down to",
+    "tr": "... bağlamak, ... kaynaklı görmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "cut back on",
+    "tr": "azaltmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "crack down on",
+    "tr": "sert önlemler almak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "look down on",
+    "tr": "küçümsemek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "stand up for",
+    "tr": "savunmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "catch on",
+    "tr": "yaygınlaşmak, anlaşılmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "keep up with",
+    "tr": "ayak uydurmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "fall behind",
+    "tr": "geride kalmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "get around",
+    "tr": "bir engeli aşmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "come into effect",
+    "tr": "yürürlüğe girmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "turn out",
+    "tr": "sonuçlanmak, ortaya çıkmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "take over",
+    "tr": "devralmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "put up with",
+    "tr": "katlanmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "bring in",
+    "tr": "yürürlüğe koymak, uygulamaya sokmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "set out",
+    "tr": "açıklamak, ortaya koymak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "give off",
+    "tr": "yaymak, salmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "break down",
+    "tr": "çökmek, bozulmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "account for",
+    "tr": "açıklamak, oranını oluşturmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "make up",
+    "tr": "oluşturmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "take on",
+    "tr": "üstlenmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "run into",
+    "tr": "karşılaşmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "put aside",
+    "tr": "bir kenara bırakmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "come up against",
+    "tr": "bir engelle karşılaşmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "get over",
+    "tr": "üstesinden gelmek",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "phase in",
+    "tr": "aşamalı olarak uygulamak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   },
+   {
+    "en": "weed out",
+    "tr": "eleyerek ortadan kaldırmak",
+    "b": "Phrasal verb'ler",
+    "pos": "ph"
+   }
+  ]
+ }
+]
