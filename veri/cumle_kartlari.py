@@ -51,7 +51,7 @@ JS = r"""() => {
       let xs = KARTLAR.filter(x => x.t === k.t && uygun(k, x) && !ayniBaglac(x));
       xs.sort((a, b) => (havuzMu(b) - havuzMu(a)) || Math.abs(a.r - k.r) - Math.abs(b.r - k.r));
       xs = tekil(xs);
-      o.aday = xs.slice(0, k.t === 7 ? 24 : 16).map(kisa);
+      o.aday = xs.slice(0, k.t === 7 ? 80 : 16).map(kisa);
     }
     return o;
   });

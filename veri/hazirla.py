@@ -466,6 +466,7 @@ def main():
     print("listeden yeni kart (PDF'te yok):", len(yapay), "| PDF'ten listeyle eklenen:",
           sum(1 for x in ham if id(x) in zorla and x["tablo"] in (1, 2) and x["oturum_sayisi"] < 3))
 
+    print("Cümle içi: cümleli kart", cumleleri_ekle(KT))
     veri = {"kartlar": kartlar, "setler": setler, "listeler": liste_cikti}
     metin = json.dumps(veri, ensure_ascii=False, separators=(",", ":"))
     surum = hashlib.sha1(metin.encode()).hexdigest()[:8]
@@ -476,6 +477,29 @@ def main():
     for g in "kbp":
         grup = sorted([k for k in kartlar if k["g"] == g], key=lambda k: k["r"])
         print(g, len(grup), " · ".join(k["en"] for k in grup[:60]))
+
+
+def cumleleri_ekle(KT):
+    """Cümle içi: denetlenmiş cümle dosyaları (adları veri/cumle_denetlenen.txt'de) karta ex olarak eklenir.
+    ex = {o: [öğretme en, tr], s: [soru en (----), tr, cevap, [[şık, kart kimliği|null] ×4]], n: not}; {…} işaretli parça."""
+    liste = KOK / "cumle_denetlenen.txt"
+    if not liste.exists():
+        return 0
+    n = 0
+    for satir in liste.read_text(encoding="utf-8").splitlines():
+        ad = satir.split("#")[0].strip()
+        if not ad:
+            continue
+        for g in json.loads((KOK / "cumleler" / f"{ad}.json").read_text(encoding="utf-8")):
+            k = KT.get(g["id"])
+            if k is None:
+                raise SystemExit(f"cümle dosyasında olmayan kart: {g['id']} ({ad})")
+            ex = {"o": [g["o"]["en"], g["o"]["tr"]], "s": [g["s"]["en"], g["s"]["tr"], g["s"]["a"], g["s"]["d"]]}
+            if g.get("not"):
+                ex["n"] = g["not"]
+            k["ex"] = ex
+            n += 1
+    return n
 
 
 if __name__ == "__main__":

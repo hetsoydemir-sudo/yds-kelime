@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "2|utilise|",
+  "o": {
+   "en": "The villagers {utilise} rainwater to grow vegetables during the dry summer months.",
+   "tr": "Köylüler, kurak yaz aylarında sebze yetiştirmek için yağmur suyundan {yararlanıyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Faced with tight budgets, many rural schools now ---- buildings that already exist in their communities, such as village halls and public libraries, as extra classrooms for their pupils.",
+   "a": "utilise",
+   "d": [
+    [
+     "generate",
+     "2|generate|"
+    ],
+    [
+     "separate",
+     "2|separate|"
+    ],
+    [
+     "detect",
+     "2|detect|"
+    ],
+    [
+     "weaken",
+     "2|weaken|"
+    ]
+   ],
+   "tr": "Kısıtlı bütçelerle karşı karşıya kalan pek çok kırsal okul, köy konakları ve halk kütüphaneleri gibi çevrelerinde zaten var olan binaları artık öğrencileri için ek derslik olarak {kullanıyor}.",
+   "konu": "eğitim"
+  },
+  "not": "utilise İngiliz, utilize Amerikan yazımıdır; anlamları aynıdır: 'kullanmak, yararlanmak'."
+ },
+ {
+  "id": "2|use|",
+  "o": {
+   "en": "Students often {use} a dictionary to understand new words in English texts.",
+   "tr": "Öğrenciler İngilizce metinlerdeki yeni kelimeleri anlamak için çoğu zaman sözlük {kullanır}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "In many rural regions, farmers increasingly ---- mobile phones to check crop prices in nearby markets, which allows them to sell their produce at a fairer price than before.",
+   "a": "use",
+   "d": [
+    [
+     "make",
+     "2|make|"
+    ],
+    [
+     "develop",
+     "2|develop|"
+    ],
+    [
+     "give",
+     "2|give|"
+    ],
+    [
+     "find",
+     "2|find|"
+    ]
+   ],
+   "tr": "Pek çok kırsal bölgede çiftçiler, yakındaki pazarlardaki ürün fiyatlarını öğrenmek için giderek daha fazla cep telefonu {kullanıyor}; bu da ürünlerini eskisinden daha adil bir fiyata satmalarını sağlıyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|employ|",
+  "o": {
+   "en": "The teacher {employs} games and songs to make her maths lessons more fun.",
+   "tr": "Öğretmen, matematik derslerini daha eğlenceli hâle getirmek için oyunlar ve şarkılar {kullanıyor}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "To reconstruct the daily lives of ordinary people in medieval towns, historians have ---- a wide range of sources, including court records, tax lists and personal letters.",
+   "a": "employed",
+   "d": [
+    [
+     "predicted",
+     "2|predict|"
+    ],
+    [
+     "yielded",
+     "2|yield|"
+    ],
+    [
+     "fostered",
+     "2|foster|"
+    ],
+    [
+     "solved",
+     "2|solve|"
+    ]
+   ],
+   "tr": "Tarihçiler, Orta Çağ kentlerinde yaşayan sıradan insanların gündelik hayatını yeniden kurmak için mahkeme kayıtları, vergi listeleri ve kişisel mektuplar gibi çok çeşitli kaynaklar {kullanmıştır}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|harness|",
+  "o": {
+   "en": "Some villages {harness} the wind to produce their own electricity.",
+   "tr": "Bazı köyler kendi elektriklerini üretmek için rüzgârdan {yararlanıyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Development experts argue that poorer regions could ---- the skills and savings of returning migrants to create new local businesses, rather than relying entirely on financial support from the central government.",
+   "a": "harness",
+   "d": [
+    [
+     "purchase",
+     "2|purchase|"
+    ],
+    [
+     "prohibit",
+     "2|prohibit|"
+    ],
+    [
+     "eradicate",
+     "2|eradicate|"
+    ],
+    [
+     "emit",
+     "2|emit|"
+    ]
+   ],
+   "tr": "Kalkınma uzmanları, yoksul bölgelerin tamamen merkezî hükümetin mali desteğine bel bağlamak yerine geri dönen göçmenlerin becerilerinden ve birikimlerinden {yararlanarak} yeni yerel işletmeler kurabileceğini savunuyor.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|manage|",
+  "o": {
+   "en": "My aunt {manages} a team of twelve nurses at the city hospital.",
+   "tr": "Teyzem şehir hastanesinde on iki hemşireden oluşan bir ekibi {yönetiyor}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Under the new funding system, each school received its own budget and the freedom to ---- it independently, which meant that head teachers had to learn basic accounting and planning skills.",
+   "a": "manage",
+   "d": [
+    [
+     "abandon",
+     "2|abandon|"
+    ],
+    [
+     "test",
+     "2|test|"
+    ],
+    [
+     "combine",
+     "2|combine|"
+    ],
+    [
+     "destroy",
+     "2|destroy|"
+    ]
+   ],
+   "tr": "Yeni finansman sisteminde her okula kendi bütçesi ve bu bütçeyi bağımsız olarak {yönetme} özgürlüğü verildi; bu da okul müdürlerinin temel muhasebe ve planlama becerilerini öğrenmek zorunda kalması anlamına geliyordu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|direct|",
+  "o": {
+   "en": "The guide {directed} the tourists to the oldest part of the museum.",
+   "tr": "Rehber, turistleri müzenin en eski bölümüne {yönlendirdi}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Instead of spreading its limited budget across many small projects, the city council decided to ---- most of the money towards public transport, hoping to reduce traffic in the historic centre.",
+   "a": "direct",
+   "d": [
+    [
+     "afford",
+     "2|afford|"
+    ],
+    [
+     "reverse",
+     "2|reverse|"
+    ],
+    [
+     "isolate",
+     "2|isolate|"
+    ],
+    [
+     "deplete",
+     "2|deplete|"
+    ]
+   ],
+   "tr": "Belediye meclisi, kısıtlı bütçesini pek çok küçük projeye dağıtmak yerine tarihî merkezdeki trafiği azaltmayı umarak paranın büyük kısmını toplu taşımaya {yönlendirmeye} karar verdi.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|supervise|",
+  "o": {
+   "en": "Two teachers {supervise} the children while they play in the garden.",
+   "tr": "Çocuklar bahçede oynarken onları iki öğretmen {gözetiyor}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In many factories of the early industrial period, child workers were ---- by adult staff, who made sure that they kept working long hours with very few breaks.",
+   "a": "supervised",
+   "d": [
+    [
+     "empowered",
+     "2|empower|"
+    ],
+    [
+     "financed",
+     "2|finance|"
+    ],
+    [
+     "enlightened",
+     "2|enlighten|"
+    ],
+    [
+     "visualized",
+     "2|visualize|"
+    ]
+   ],
+   "tr": "Erken sanayi döneminin pek çok fabrikasında çocuk işçileri yetişkin çalışanlar {denetlerdi}; bu kişiler çocukların çok az molayla uzun saatler boyunca çalışmayı sürdürmesini sağlardı.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|administer|",
+  "o": {
+   "en": "A local committee {administers} the village's money and decides how to spend it.",
+   "tr": "Köyün parasını yerel bir kurul {idare ediyor} ve nasıl harcanacağına da o karar veriyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "The national scholarship programme is ---- by an independent foundation, which selects the students, distributes the money and publishes a detailed report on its results every year.",
+   "a": "administered",
+   "d": [
+    [
+     "classified",
+     "2|classify|"
+    ],
+    [
+     "dismissed",
+     "2|dismiss|"
+    ],
+    [
+     "depicted",
+     "2|depict|"
+    ],
+    [
+     "disregarded",
+     "2|disregard|"
+    ]
+   ],
+   "tr": "Ulusal burs programı, öğrencileri seçen, parayı dağıtan ve her yıl sonuçlarına ilişkin ayrıntılı bir rapor yayımlayan bağımsız bir vakıf tarafından {yönetiliyor}.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|govern|",
+  "o": {
+   "en": "In a democracy, the people choose who will {govern} the country.",
+   "tr": "Demokraside ülkeyi kimin {yöneteceğini} halk seçer.",
+   "konu": "siyaset"
+  },
+  "s": {
+   "en": "Political philosophers have long debated whether a country can be ---- fairly by a small elite, or whether ordinary citizens must share in the decisions that shape their lives.",
+   "a": "governed",
+   "d": [
+    [
+     "obeyed",
+     "2|obey|"
+    ],
+    [
+     "resisted",
+     "2|resist|"
+    ],
+    [
+     "inhabited",
+     "2|inhabit|"
+    ],
+    [
+     "symbolised",
+     "2|symbolise|"
+    ]
+   ],
+   "tr": "Siyaset felsefecileri, bir ülkenin küçük bir seçkin grup tarafından adil biçimde {yönetilip yönetilemeyeceğini}, yoksa sıradan yurttaşların da hayatlarını biçimlendiren kararlara katılması mı gerektiğini uzun zamandır tartışıyor.",
+   "konu": "felsefe"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|rule|",
+  "o": {
+   "en": "In the old story, a cruel queen {rules} the land and everyone fears her.",
+   "tr": "Eski hikâyede acımasız bir kraliçe ülkeye {hükmediyor} ve herkes ondan korkuyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Empires that ---- vast territories for centuries often depended less on military power than on local elites, who kept order and settled disputes on their behalf.",
+   "a": "ruled",
+   "d": [
+    [
+     "opposed",
+     "2|oppose|"
+    ],
+    [
+     "imagined",
+     "2|imagine|"
+    ],
+    [
+     "inspired",
+     "2|inspire|"
+    ],
+    [
+     "proposed",
+     "2|propose|"
+    ]
+   ],
+   "tr": "Geniş topraklara yüzyıllarca {hükmeden} imparatorluklar, çoğu zaman askerî güçten çok kendi adlarına düzeni sağlayan ve anlaşmazlıkları çözen yerel seçkinlere dayanıyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|run|",
+  "o": {
+   "en": "Her parents {run} a small café near the train station.",
+   "tr": "Annesiyle babası tren istasyonunun yakınında küçük bir kafe {işletiyor}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "In many villages, women's cooperatives that ---- small businesses such as bakeries and textile workshops have helped families earn extra income and given women a stronger voice in local decisions.",
+   "a": "run",
+   "d": [
+    [
+     "observe",
+     "2|observe|"
+    ],
+    [
+     "avoid",
+     "2|avoid|"
+    ],
+    [
+     "lose",
+     "2|lose|"
+    ],
+    [
+     "raise",
+     "2|raise|"
+    ]
+   ],
+   "tr": "Pek çok köyde fırın ve tekstil atölyesi gibi küçük işletmeler {işleten} kadın kooperatifleri, ailelerin ek gelir elde etmesine yardımcı olmuş ve kadınların yerel kararlardaki sesini güçlendirmiştir.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|build|",
+  "o": {
+   "en": "The villagers {built} a new school with their own money.",
+   "tr": "Köylüler kendi paralarıyla yeni bir okul {inşa etti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Archaeologists believe that many early farming communities in the Middle East ---- their houses from mud bricks, a material that was cheap, easy to produce and well suited to the hot climate.",
+   "a": "built",
+   "d": [
+    [
+     "moved",
+     "2|move|"
+    ],
+    [
+     "operated",
+     "2|operate|"
+    ],
+    [
+     "introduced",
+     "2|introduce|"
+    ],
+    [
+     "controlled",
+     "2|control|"
+    ]
+   ],
+   "tr": "Arkeologlar, Orta Doğu'daki pek çok erken tarım topluluğunun evlerini ucuz, üretimi kolay ve sıcak iklime çok uygun bir malzeme olan kerpiçten {inşa ettiğini} düşünüyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|construct|",
+  "o": {
+   "en": "Workers are {constructing} a new hospital next to the old one.",
+   "tr": "İşçiler eskisinin yanına yeni bir hastane {inşa ediyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Because the river flooded almost every spring, the villagers ---- a long stone wall along its banks, which protected their fields and homes for several generations.",
+   "a": "constructed",
+   "d": [
+    [
+     "operated",
+     "2|operate|"
+    ],
+    [
+     "controlled",
+     "2|control|"
+    ],
+    [
+     "introduced",
+     "2|introduce|"
+    ],
+    [
+     "held",
+     "2|hold|"
+    ]
+   ],
+   "tr": "Nehir neredeyse her ilkbaharda taştığı için köylüler kıyısı boyunca uzun bir taş duvar {inşa etti}; bu duvar tarlalarını ve evlerini birkaç kuşak boyunca korudu.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|found|",
+  "o": {
+   "en": "Two sisters {founded} the bakery thirty years ago, and it is still open.",
+   "tr": "İki kız kardeş fırını otuz yıl önce {kurdu} ve fırın hâlâ açık.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Several European universities have been teaching students for centuries, ever since they were ---- in the Middle Ages, which makes them some of the oldest educational institutions in the world.",
+   "a": "founded",
+   "d": [
+    [
+     "outlawed",
+     "2|outlaw|"
+    ],
+    [
+     "recruited",
+     "2|recruit|"
+    ],
+    [
+     "reversed",
+     "2|reverse|"
+    ],
+    [
+     "isolated",
+     "2|isolate|"
+    ]
+   ],
+   "tr": "Avrupa'daki bazı üniversiteler, Orta Çağ'da {kurulduklarından} beri yüzyıllardır öğrenci yetiştiriyor; bu da onları dünyanın en eski eğitim kurumları arasına sokuyor.",
+   "konu": "eğitim"
+  },
+  "not": "found (kurmak) düzenli fiildir: found, founded. find (bulmak) fiilinin geçmiş biçimi de found'dur; ikisini karıştırma."
+ },
+ {
+  "id": "2|erect|",
+  "o": {
+   "en": "Volunteers {erected} large tents for the families who had lost their homes.",
+   "tr": "Gönüllüler, evlerini kaybeden aileler için büyük çadırlar {dikti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "After the First World War, many communities across Europe ---- stone memorials in their village squares to honour local soldiers who had died, and these monuments remain important sites of collective memory.",
+   "a": "erected",
+   "d": [
+    [
+     "directed",
+     "2|direct|"
+    ],
+    [
+     "reversed",
+     "2|reverse|"
+    ],
+    [
+     "isolated",
+     "2|isolate|"
+    ],
+    [
+     "governed",
+     "2|govern|"
+    ]
+   ],
+   "tr": "Birinci Dünya Savaşı'ndan sonra Avrupa'nın dört bir yanındaki pek çok topluluk, hayatını kaybeden yerel askerleri onurlandırmak için köy meydanlarına taş anıtlar {dikti}; bu anıtlar bugün de toplumsal belleğin önemli mekânları olmayı sürdürüyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|hinder|",
+  "o": {
+   "en": "A poor internet connection {hindered} the online lessons in many village schools.",
+   "tr": "Zayıf internet bağlantısı birçok köy okulunda çevrim içi dersleri {aksattı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Researchers have found that a lack of affordable childcare can seriously ---- women's careers, since many mothers are forced to reduce their working hours or leave their jobs altogether.",
+   "a": "hinder",
+   "d": [
+    [
+     "inspire",
+     "2|inspire|"
+    ],
+    [
+     "alleviate",
+     "2|alleviate|"
+    ],
+    [
+     "appreciate",
+     "2|appreciate|"
+    ],
+    [
+     "imagine",
+     "2|imagine|"
+    ]
+   ],
+   "tr": "Araştırmacılar, uygun fiyatlı çocuk bakımı olanaklarının yetersizliğinin kadınların kariyerini ciddi biçimde {engelleyebileceğini} ortaya koymuştur; çünkü pek çok anne çalışma saatlerini azaltmak ya da işini tümüyle bırakmak zorunda kalmaktadır.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|hamper|",
+  "o": {
+   "en": "Language problems {hampered} his search for a job in the new country.",
+   "tr": "Dil sorunları, yeni ülkede iş aramasını {zorlaştırdı}.",
+   "konu": "göç"
+  },
+  "s": {
+   "en": "Historians note that poor roads and high tolls ---- overland trade between distant regions in the ancient world, which is why merchants often preferred to transport their goods by sea.",
+   "a": "hampered",
+   "d": [
+    [
+     "funded",
+     "2|fund|"
+    ],
+    [
+     "reformed",
+     "2|reform|"
+    ],
+    [
+     "labelled",
+     "2|label|"
+    ],
+    [
+     "neglected",
+     "2|neglect|"
+    ]
+   ],
+   "tr": "Tarihçilerin belirttiğine göre antik dünyada kötü yollar ve yüksek geçiş ücretleri uzak bölgeler arasındaki kara ticaretini {zorlaştırıyordu}; tüccarların mallarını çoğunlukla deniz yoluyla taşımayı tercih etmesinin nedeni de buydu.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|obstruct|",
+  "o": {
+   "en": "A fallen tree {obstructed} the road, so the bus could not pass.",
+   "tr": "Devrilen bir ağaç yolu {engelledi}, bu yüzden otobüs geçemedi.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Under the new law, officials who deliberately ---- an investigation by hiding documents or giving false information can be removed from their posts and fined.",
+   "a": "obstruct",
+   "d": [
+    [
+     "verify",
+     "2|verify|"
+    ],
+    [
+     "debate",
+     "2|debate|"
+    ],
+    [
+     "impress",
+     "2|impress|"
+    ],
+    [
+     "cultivate",
+     "2|cultivate|"
+    ]
+   ],
+   "tr": "Yeni yasaya göre belge saklayarak ya da yanlış bilgi vererek bir soruşturmayı kasıtlı olarak {engelleyen} görevliler görevden alınabilir ve para cezasına çarptırılabilir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|block|",
+  "o": {
+   "en": "The parents {blocked} some websites on their children's computer.",
+   "tr": "Anne babalar, çocuklarının bilgisayarında bazı internet sitelerini {engelledi}.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Opposition members in some parliaments have used extremely long speeches to ---- bills that they considered harmful, thereby preventing them from coming to a vote.",
+   "a": "block",
+   "d": [
+    [
+     "permit",
+     "2|permit|"
+    ],
+    [
+     "provoke",
+     "2|provoke|"
+    ],
+    [
+     "transcend",
+     "2|transcend|"
+    ],
+    [
+     "presume",
+     "2|presume|"
+    ]
+   ],
+   "tr": "Bazı parlamentolarda muhalefet üyeleri, zararlı buldukları yasa tasarılarını {engellemek} için son derece uzun konuşmalar yapmış ve böylece bu tasarıların oylamaya sunulmasının önüne geçmiştir.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|spend|",
+  "o": {
+   "en": "She {spends} most of her money on books and concert tickets.",
+   "tr": "Parasının çoğunu kitaplara ve konser biletlerine {harcıyor}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Surveys suggest that in many large cities young adults now ---- a larger share of their income on housing than their parents did at the same age, which leaves them less money for saving.",
+   "a": "spend",
+   "d": [
+    [
+     "receive",
+     "2|receive|"
+    ],
+    [
+     "estimate",
+     "2|estimate|"
+    ],
+    [
+     "predict",
+     "2|predict|"
+    ],
+    [
+     "overlook",
+     "2|overlook|"
+    ]
+   ],
+   "tr": "Anketlere göre pek çok büyük kentte gençler artık gelirlerinin, anne babalarının aynı yaştayken ayırdığından daha büyük bir kısmını konuta {harcıyor}; bu da onlara birikim için daha az para bırakıyor.",
+   "konu": "ekonomi"
+  },
+  "not": "spend + para/zaman + on sth: '-e harcamak'. 'Ödemek' anlamındaki pay ise for alır: pay for housing."
+ },
+ {
+  "id": "2|consume|",
+  "o": {
+   "en": "Our old fridge {consumes} too much electricity, so we want a new one.",
+   "tr": "Eski buzdolabımız çok fazla elektrik {tüketiyor}, bu yüzden yenisini almak istiyoruz.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Studies of household spending show that as incomes rise, families tend to ---- more meat and dairy products, a shift in diet that has important consequences for both public health and the environment.",
+   "a": "consume",
+   "d": [
+    [
+     "reduce",
+     "2|reduce|"
+    ],
+    [
+     "discover",
+     "2|discover|"
+    ],
+    [
+     "gain",
+     "2|gain|"
+    ],
+    [
+     "reveal",
+     "2|reveal|"
+    ]
+   ],
+   "tr": "Hane harcamalarına ilişkin araştırmalar, gelir arttıkça ailelerin daha çok et ve süt ürünü {tüketme} eğiliminde olduğunu gösteriyor; beslenmedeki bu değişimin hem halk sağlığı hem de çevre açısından önemli sonuçları var.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|exploit|",
+  "o": {
+   "en": "The factory owner {exploited} the workers by paying them very little.",
+   "tr": "Fabrika sahibi işçilere çok az para ödeyerek onları {sömürdü}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "During the colonial era, European powers ---- the natural resources of many African and Asian territories, shipping raw materials such as rubber and cotton back home to supply their growing industries.",
+   "a": "exploited",
+   "d": [
+    [
+     "ignored",
+     "2|ignore|"
+    ],
+    [
+     "boosted",
+     "2|boost|"
+    ],
+    [
+     "opposed",
+     "2|oppose|"
+    ],
+    [
+     "attracted",
+     "2|attract|"
+    ]
+   ],
+   "tr": "Sömürge döneminde Avrupalı güçler birçok Afrika ve Asya toprağının doğal kaynaklarını {sömürdü}; kauçuk ve pamuk gibi hammaddeleri büyüyen sanayilerini beslemek için kendi ülkelerine taşıdı.",
+   "konu": "tarih"
+  },
+  "not": "exploit çoğunlukla olumsuzdur: 'sömürmek'. exploit an opportunity gibi kullanımlarda ise 'yararlanmak' demektir."
+ },
+ {
+  "id": "2|waste|",
+  "o": {
+   "en": "Don't {waste} your time on games; your exam is tomorrow.",
+   "tr": "Zamanını oyunlarla {boşa harcama}; sınavın yarın.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Critics argue that by building a new airport that few passengers now use, the government has ---- public money that could have improved hospitals and schools in the region.",
+   "a": "wasted",
+   "d": [
+    [
+     "financed",
+     "2|finance|"
+    ],
+    [
+     "subsidized",
+     "2|subsidize|"
+    ],
+    [
+     "postponed",
+     "2|postpone|"
+    ],
+    [
+     "empowered",
+     "2|empower|"
+    ]
+   ],
+   "tr": "Eleştirmenlere göre hükümet, artık çok az yolcunun kullandığı yeni bir havalimanı yaparak bölgedeki hastaneleri ve okulları iyileştirebilecek kamu parasını {israf etti}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|shoulder|",
+  "o": {
+   "en": "When her mother got sick, she {shouldered} all the housework alone.",
+   "tr": "Annesi hastalanınca bütün ev işlerini tek başına {üstlendi}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "During economic crises, ordinary taxpayers have often been forced to ---- the cost of rescuing failing banks, which has led to widespread public anger in several countries.",
+   "a": "shoulder",
+   "d": [
+    [
+     "recall",
+     "2|recall|"
+    ],
+    [
+     "visualize",
+     "2|visualize|"
+    ],
+    [
+     "empower",
+     "2|empower|"
+    ],
+    [
+     "supervise",
+     "2|supervise|"
+    ]
+   ],
+   "tr": "Ekonomik kriz dönemlerinde sıradan vergi mükellefleri, batmakta olan bankaları kurtarmanın maliyetini çoğu zaman {yüklenmek} zorunda kalmış; bu da birçok ülkede kamuoyunda yaygın bir öfkeye yol açmıştır.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|get|",
+  "o": {
+   "en": "I {got} a lovely present from my sister on my birthday.",
+   "tr": "Doğum günümde kız kardeşimden çok güzel bir hediye {aldım}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Research suggests that students from low-income families are less likely to ---- a university degree, partly because many of them must work long hours while they study.",
+   "a": "get",
+   "d": [
+    [
+     "give",
+     "2|give|"
+    ],
+    [
+     "provide",
+     "2|provide|"
+    ],
+    [
+     "keep",
+     "2|keep|"
+    ],
+    [
+     "produce",
+     "2|produce|"
+    ]
+   ],
+   "tr": "Araştırmalar, düşük gelirli ailelerden gelen öğrencilerin üniversite diploması {alma} olasılığının daha düşük olduğunu gösteriyor; bunun bir nedeni de pek çoğunun okurken uzun saatler çalışmak zorunda olması.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|buy|",
+  "o": {
+   "en": "We {bought} fresh bread and cheese at the market this morning.",
+   "tr": "Bu sabah pazardan taze ekmek ve peynir {satın aldık}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "As incomes rose after the Second World War, a growing number of working-class families in Western Europe were able to ---- their own cars and household appliances for the first time.",
+   "a": "buy",
+   "d": [
+    [
+     "allocate",
+     "2|allocate|"
+    ],
+    [
+     "justify",
+     "2|justify|"
+    ],
+    [
+     "regulate",
+     "2|regulate|"
+    ],
+    [
+     "ban",
+     "2|ban|"
+    ]
+   ],
+   "tr": "İkinci Dünya Savaşı'ndan sonra gelirler arttıkça Batı Avrupa'da giderek daha fazla işçi ailesi ilk kez kendi otomobilini ve ev aletlerini {satın alabildi}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|purchase|",
+  "o": {
+   "en": "The library {purchased} two hundred new books with the money from the festival.",
+   "tr": "Kütüphane, festivalden gelen parayla iki yüz yeni kitap {satın aldı}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In 1867, the United States ---- the vast territory of Alaska from the Russian Empire, a decision that some critics at the time mocked as a waste of money.",
+   "a": "purchased",
+   "d": [
+    [
+     "retained",
+     "2|retain|"
+    ],
+    [
+     "populated",
+     "2|populate|"
+    ],
+    [
+     "launched",
+     "2|launch|"
+    ],
+    [
+     "accumulated",
+     "2|accumulate|"
+    ]
+   ],
+   "tr": "Amerika Birleşik Devletleri 1867'de geniş Alaska topraklarını Rus İmparatorluğu'ndan {satın aldı}; o dönemde bazı eleştirmenler bu kararı para israfı diye alaya almıştı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|tackle|",
+  "o": {
+   "en": "The city needs to {tackle} its traffic problem before it gets worse.",
+   "tr": "Şehrin, trafik sorununu daha da kötüleşmeden {ele alması} gerekiyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "To ---- youth unemployment, several governments have introduced programmes that combine classroom learning with paid work experience, helping young people develop the practical skills employers look for.",
+   "a": "tackle",
+   "d": [
+    [
+     "tolerate",
+     "2|tolerate|"
+    ],
+    [
+     "diagnose",
+     "2|diagnose|"
+    ],
+    [
+     "recommend",
+     "2|recommend|"
+    ],
+    [
+     "label",
+     "2|label|"
+    ]
+   ],
+   "tr": "Bazı hükümetler genç işsizliğini {çözmek} için sınıf içi eğitimi ücretli iş deneyimiyle birleştiren programlar başlatarak gençlerin işverenlerin aradığı pratik becerileri geliştirmesine yardımcı oluyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|handle|",
+  "o": {
+   "en": "The new manager {handles} difficult customers calmly and politely.",
+   "tr": "Yeni müdür zor müşterilerle sakin ve kibar bir şekilde {başa çıkıyor}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Many family courts now ask trained mediators to ---- disputes over divorce and child custody, since such cases can often be resolved without a long and costly trial.",
+   "a": "handle",
+   "d": [
+    [
+     "confirm",
+     "2|confirm|"
+    ],
+    [
+     "justify",
+     "2|justify|"
+    ],
+    [
+     "portray",
+     "2|portray|"
+    ],
+    [
+     "detect",
+     "2|detect|"
+    ]
+   ],
+   "tr": "Birçok aile mahkemesi artık boşanma ve velayetle ilgili anlaşmazlıkları {ele almaları} için eğitimli arabuluculara başvuruyor; çünkü bu tür davalar çoğu zaman uzun ve masraflı bir yargılamaya gerek kalmadan çözülebiliyor.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|seek|",
+  "o": {
+   "en": "Many young people move to big cities to {seek} better jobs.",
+   "tr": "Pek çok genç daha iyi işler {aramak} için büyük şehirlere taşınıyor.",
+   "konu": "göç"
+  },
+  "s": {
+   "en": "Some psychologists suggest that lonely teenagers often ---- comfort and approval on social media, which may make them even more sensitive to criticism from strangers.",
+   "a": "seek",
+   "d": [
+    [
+     "raise",
+     "2|raise|"
+    ],
+    [
+     "include",
+     "2|include|"
+    ],
+    [
+     "protect",
+     "2|protect|"
+    ],
+    [
+     "enable",
+     "2|enable|"
+    ]
+   ],
+   "tr": "Bazı psikologlara göre yalnızlık çeken gençler teselliyi ve onayı çoğu zaman sosyal medyada {arıyor}; bu da onları yabancıların eleştirilerine karşı daha da hassas hâle getirebiliyor.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|hunt|",
+  "o": {
+   "en": "When he was young, my grandfather {hunted} rabbits in the hills.",
+   "tr": "Dedem gençken tepelerde tavşan {avlardı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Before the development of farming, small human groups moved from place to place as the seasons changed, ---- wild animals and gathering fruits, nuts and roots.",
+   "a": "hunting",
+   "d": [
+    [
+     "buying",
+     "2|buy|"
+    ],
+    [
+     "banning",
+     "2|ban|"
+    ],
+    [
+     "allocating",
+     "2|allocate|"
+    ],
+    [
+     "confirming",
+     "2|confirm|"
+    ]
+   ],
+   "tr": "Tarımın ortaya çıkmasından önce küçük insan toplulukları yabani hayvanları {avlayarak} ve meyve, kabuklu yemiş ve kök toplayarak mevsimler değiştikçe bir yerden bir yere göç ederdi.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|explore|",
+  "o": {
+   "en": "In this book, the writer {explores} why some children learn languages faster than others.",
+   "tr": "Yazar bu kitapta bazı çocukların dilleri neden başkalarından daha hızlı öğrendiğini {araştırıyor}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "A recent anthropological study ---- how migrant families keep their traditions alive across generations through long interviews with grandparents, parents and children in the same households.",
+   "a": "explores",
+   "d": [
+    [
+     "abandons",
+     "2|abandon|"
+    ],
+    [
+     "trains",
+     "2|train|"
+    ],
+    [
+     "fulfils",
+     "2|fulfil|"
+    ],
+    [
+     "interests",
+     "2|interest|"
+    ]
+   ],
+   "tr": "Yakın tarihli bir antropolojik çalışma, aynı hanedeki büyükanne ve büyükbabalarla, anne babalarla ve çocuklarla yapılan uzun görüşmeler aracılığıyla göçmen ailelerin geleneklerini kuşaktan kuşağa nasıl yaşattığını {araştırıyor}.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|recollect|",
+  "o": {
+   "en": "My grandmother can still {recollect} the day she first went to school.",
+   "tr": "Büyükannem okula ilk gittiği günü hâlâ {hatırlayabiliyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In oral history projects, elderly participants are asked to ---- events from their childhood, although researchers know that memories can change over time and must be checked against written records.",
+   "a": "recollect",
+   "d": [
+    [
+     "postpone",
+     "2|postpone|"
+    ],
+    [
+     "finance",
+     "2|finance|"
+    ],
+    [
+     "supervise",
+     "2|supervise|"
+    ],
+    [
+     "authorize",
+     "2|authorize|"
+    ]
+   ],
+   "tr": "Sözlü tarih projelerinde yaşlı katılımcılardan çocukluklarında yaşanan olayları {hatırlamaları} istenir; ancak araştırmacılar anıların zamanla değişebileceğini ve yazılı kayıtlarla karşılaştırılması gerektiğini bilir.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|recall|",
+  "o": {
+   "en": "I can't {recall} her name, but I know her face.",
+   "tr": "Adını {hatırlayamıyorum} ama yüzünü tanıyorum.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Psychological research has shown that eyewitnesses often ---- events inaccurately, particularly when those events took place under great stress, which is why courts are increasingly cautious about relying on their testimony alone.",
+   "a": "recall",
+   "d": [
+    [
+     "omit",
+     "2|omit|"
+    ],
+    [
+     "shift",
+     "2|shift|"
+    ],
+    [
+     "postpone",
+     "2|postpone|"
+    ],
+    [
+     "supervise",
+     "2|supervise|"
+    ]
+   ],
+   "tr": "Psikoloji araştırmaları, görgü tanıklarının özellikle büyük bir stres altında yaşanan olayları çoğu zaman yanlış {hatırladığını} göstermiştir; bu yüzden mahkemeler yalnızca tanık ifadesine dayanma konusunda giderek daha temkinli davranıyor.",
+   "konu": "hukuk"
+  },
+  "not": "recall ve remember: 'hatırlamak'. 'Hatırlatmak' ise remind'dır: remind sb of sth."
+ },
+ {
+  "id": "3|focus on|",
+  "o": {
+   "en": "During the exam, try to {focus on} the questions and ignore the noise.",
+   "tr": "Sınav sırasında sorulara {odaklanmaya} çalış ve gürültüye aldırma.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Unlike earlier historians, who wrote mainly about kings and battles, many modern historians ---- the everyday lives of ordinary people, such as farmers, servants and factory workers.",
+   "a": "focus on",
+   "d": [
+    [
+     "contribute to",
+     "3|contribute to|"
+    ],
+    [
+     "interfere with",
+     "3|interfere with|"
+    ],
+    [
+     "lead to",
+     "3|lead to|"
+    ],
+    [
+     "result in",
+     "3|result in|"
+    ]
+   ],
+   "tr": "Çoğunlukla krallar ve savaşlar hakkında yazan önceki tarihçilerin aksine günümüz tarihçilerinin pek çoğu çiftçiler, hizmetkârlar ve fabrika işçileri gibi sıradan insanların gündelik yaşamına {odaklanıyor}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|account for|",
+  "o": {
+   "en": "The cold weather may {account for} the small number of visitors at the festival.",
+   "tr": "Festivaldeki ziyaretçi sayısının az olmasını soğuk hava {açıklayabilir}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Economists argue that differences in access to education largely ---- the wide gap in earnings between urban and rural workers, although other factors also play a role.",
+   "a": "account for",
+   "d": [
+    [
+     "draw on",
+     "3|draw on|"
+    ],
+    [
+     "cope with",
+     "3|cope with|"
+    ],
+    [
+     "conform to",
+     "3|conform to|"
+    ],
+    [
+     "look for",
+     "3|look for|"
+    ]
+   ],
+   "tr": "Ekonomistler, kentli ve kırsal kesimdeki işçiler arasındaki büyük kazanç farkını büyük ölçüde eğitime erişimdeki eşitsizliklerin {açıkladığını}, ancak başka etkenlerin de rol oynadığını savunuyor.",
+   "konu": "ekonomi"
+  },
+  "not": "account for iki anlamda sık çıkar: 'açıklamak' ve 'oranını oluşturmak' (account for half of the staff: personelin yarısını oluşturmak)."
+ },
+ {
+  "id": "3|call for|",
+  "o": {
+   "en": "Parents {called for} more teachers at the crowded village school.",
+   "tr": "Veliler, kalabalık köy okuluna daha fazla öğretmen atanması {çağrısında bulundu}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Several international organisations have ---- stronger legal protection of domestic workers, many of whom work long hours without contracts, health insurance or the right to a weekly day off.",
+   "a": "called for",
+   "d": [
+    [
+     "drawn on",
+     "3|draw on|"
+    ],
+    [
+     "conformed to",
+     "3|conform to|"
+    ],
+    [
+     "coped with",
+     "3|cope with|"
+    ],
+    [
+     "derived from",
+     "3|derive from|"
+    ]
+   ],
+   "tr": "Birçok uluslararası kuruluş, ev işçilerine daha güçlü yasal koruma sağlanması {çağrısında bulunmuştur}; bu işçilerin pek çoğu sözleşme, sağlık sigortası ya da haftalık izin hakkı olmadan uzun saatler çalışmaktadır.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|come about|",
+  "o": {
+   "en": "The manager wanted to know how the mistake in the report {came about}.",
+   "tr": "Müdür, rapordaki hatanın nasıl {meydana geldiğini} öğrenmek istedi.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Historians emphasise that the shift from rural to urban life in Europe did not ---- suddenly, but developed slowly over several centuries as trade and industry expanded.",
+   "a": "come about",
+   "d": [
+    [
+     "step in",
+     "3|step in|"
+    ],
+    [
+     "evolve into",
+     "3|evolve into|"
+    ],
+    [
+     "end in",
+     "3|end in|"
+    ],
+    [
+     "date to",
+     "3|date to|"
+    ]
+   ],
+   "tr": "Tarihçiler, Avrupa'da kırsal yaşamdan kentsel yaşama geçişin birdenbire {meydana gelmediğini}, ticaret ve sanayi büyüdükçe birkaç yüzyıl boyunca yavaş yavaş geliştiğini vurgular.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|consist of|",
+  "o": {
+   "en": "The team {consists of} four teachers and two students.",
+   "tr": "Ekip dört öğretmen ve iki öğrenciden {oluşuyor}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In many traditional societies, the household ---- not only parents and their children but also grandparents, unmarried relatives and sometimes even servants, all living under the same roof.",
+   "a": "consists of",
+   "d": [
+    [
+     "results from",
+     "3|result from|"
+    ],
+    [
+     "suffers from",
+     "3|suffer from|"
+    ],
+    [
+     "turns into",
+     "3|turn into|"
+    ],
+    [
+     "serves as",
+     "3|serve as|"
+    ]
+   ],
+   "tr": "Pek çok geleneksel toplumda hane yalnızca anne baba ve çocuklardan değil, büyükanne ve büyükbabalardan, bekâr akrabalardan ve hatta kimi zaman hizmetkârlardan da {oluşur}; bunların hepsi aynı çatı altında yaşar.",
+   "konu": "antropoloji"
+  },
+  "not": "consist of edilgen yapılmaz: 'is consisted of' yanlıştır. Edilgen anlam için be made up of ya da be composed of kullanılır."
+ },
+ {
+  "id": "3|deal with|",
+  "o": {
+   "en": "Firefighters are trained to {deal with} dangerous situations calmly.",
+   "tr": "İtfaiyeciler tehlikeli durumlarla sakin bir şekilde {başa çıkmak} üzere eğitilir.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Many schools now have trained counsellors who help pupils ---- problems such as bullying, family conflict and loneliness, which can otherwise harm both their wellbeing and their academic performance.",
+   "a": "deal with",
+   "d": [
+    [
+     "contribute to",
+     "3|contribute to|"
+    ],
+    [
+     "interfere with",
+     "3|interfere with|"
+    ],
+    [
+     "rely on",
+     "3|rely on/upon|"
+    ],
+    [
+     "refer to",
+     "3|refer to|"
+    ]
+   ],
+   "tr": "Pek çok okulda artık öğrencilerin zorbalık, aile içi çatışma ve yalnızlık gibi sorunlarla {başa çıkmasına} yardım eden eğitimli rehber öğretmenler bulunuyor; aksi hâlde bu sorunlar hem öğrencilerin esenliğine hem de akademik başarısına zarar verebilir.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|depend on/upon|",
+  "o": {
+   "en": "Whether we go to the beach {depends on} the weather tomorrow.",
+   "tr": "Plaja gidip gitmememiz yarınki havaya {bağlı}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Small island nations whose economies ---- tourism are particularly vulnerable to global crises, since a sudden fall in visitor numbers can leave many local people without work.",
+   "a": "depend on",
+   "d": [
+    [
+     "contribute to",
+     "3|contribute to|"
+    ],
+    [
+     "interfere with",
+     "3|interfere with|"
+    ],
+    [
+     "refer to",
+     "3|refer to|"
+    ],
+    [
+     "think about",
+     "3|think about|"
+    ]
+   ],
+   "tr": "Ekonomileri turizme {bağlı} olan küçük ada ülkeleri küresel krizlere karşı özellikle savunmasızdır; çünkü ziyaretçi sayısındaki ani bir düşüş pek çok yerel insanı işsiz bırakabilir.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|draw on|",
+  "o": {
+   "en": "The writer {drew on} her childhood memories to write the novel.",
+   "tr": "Yazar, romanı yazarken çocukluk anılarından {yararlandı}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "In designing the new curriculum, the committee ---- research from several countries, bringing together successful methods from different education systems rather than copying any single model.",
+   "a": "drew on",
+   "d": [
+    [
+     "coped with",
+     "3|cope with|"
+    ],
+    [
+     "fed on",
+     "3|feed on|"
+    ],
+    [
+     "functioned as",
+     "3|function as|"
+    ],
+    [
+     "originated in",
+     "3|originate in/from|"
+    ]
+   ],
+   "tr": "Komisyon, yeni müfredatı hazırlarken tek bir modeli kopyalamak yerine birçok ülkede yapılan araştırmalardan {yararlandı} ve farklı eğitim sistemlerinin başarılı yöntemlerini bir araya getirdi.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|go through|",
+  "o": {
+   "en": "Our family {went through} a difficult time after my father lost his job.",
+   "tr": "Babam işini kaybettikten sonra ailemiz zor bir dönem {geçirdi}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many European cities ---- a period of rapid and often painful change in the late twentieth century, as factories closed and former industrial areas were turned into offices and housing.",
+   "a": "went through",
+   "d": [
+    [
+     "worked on",
+     "3|work on|"
+    ],
+    [
+     "knew about",
+     "3|know about|"
+    ],
+    [
+     "differed from",
+     "3|differ from|"
+    ],
+    [
+     "engaged in",
+     "3|engage in|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın sonlarında fabrikalar kapanıp eski sanayi bölgeleri ofislere ve konutlara dönüştürülürken pek çok Avrupa kenti hızlı ve çoğu zaman sancılı bir değişim dönemi {geçirdi}.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|lead to|",
+  "o": {
+   "en": "Eating too much sugar can {lead to} serious health problems.",
+   "tr": "Çok fazla şeker yemek ciddi sağlık sorunlarına {yol açabilir}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Demographers warn that a sharp rise in housing costs could ---- a decline in the birth rate, as many young couples may decide to delay having children until they can afford a larger home.",
+   "a": "lead to",
+   "d": [
+    [
+     "refer to",
+     "3|refer to|"
+    ],
+    [
+     "focus on",
+     "3|focus on|"
+    ],
+    [
+     "suffer from",
+     "3|suffer from|"
+    ],
+    [
+     "consist of",
+     "3|consist of|"
+    ]
+   ],
+   "tr": "Demograflar, konut maliyetlerindeki keskin bir artışın doğum oranında düşüşe {yol açabileceği} uyarısında bulunuyor; çünkü pek çok genç çift, daha büyük bir eve gücü yetene kadar çocuk sahibi olmayı erteleyebilir.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|look into|",
+  "o": {
+   "en": "The police are {looking into} the cause of the fire at the old factory.",
+   "tr": "Polis, eski fabrikadaki yangının nedenini {araştırıyor}.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "The city council has appointed an independent team to ---- complaints that some private care homes have been cutting costs by hiring too few qualified staff.",
+   "a": "look into",
+   "d": [
+    [
+     "comply with",
+     "3|comply with|"
+    ],
+    [
+     "count on",
+     "3|count on|"
+    ],
+    [
+     "stand for",
+     "3|stand for|"
+    ],
+    [
+     "trust in",
+     "3|trust in|"
+    ]
+   ],
+   "tr": "Belediye meclisi, bazı özel bakımevlerinin çok az sayıda nitelikli personel çalıştırarak maliyetleri düşürdüğüne ilişkin şikâyetleri {incelemek} için bağımsız bir ekip görevlendirdi.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|rely on/upon|",
+  "o": {
+   "en": "Many old people {rely on} their children for help with shopping.",
+   "tr": "Pek çok yaşlı insan alışveriş için çocuklarının yardımına {güveniyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Because they cannot afford private cars, low-income workers in large cities often ---- public transport to reach their jobs, which makes cheap and frequent bus services essential.",
+   "a": "rely on",
+   "d": [
+    [
+     "contribute to",
+     "3|contribute to|"
+    ],
+    [
+     "interfere with",
+     "3|interfere with|"
+    ],
+    [
+     "refer to",
+     "3|refer to|"
+    ],
+    [
+     "think about",
+     "3|think about|"
+    ]
+   ],
+   "tr": "Özel araba alacak güçleri olmadığından büyük kentlerdeki düşük gelirli çalışanlar, işlerine ulaşmak için çoğu zaman toplu taşımaya {bel bağlar}; bu da ucuz ve sık otobüs seferlerini vazgeçilmez kılar.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|result from|",
+  "o": {
+   "en": "Many of his health problems {result from} stress at work.",
+   "tr": "Sağlık sorunlarının birçoğu iş yerindeki stresten {kaynaklanıyor}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Some sociologists argue that the low level of public trust in institutions observed in certain societies ---- long experience of corruption and broken promises and is not a fixed cultural trait.",
+   "a": "results from",
+   "d": [
+    [
+     "consists of",
+     "3|consist of|"
+    ],
+    [
+     "turns into",
+     "3|turn into|"
+    ],
+    [
+     "serves as",
+     "3|serve as|"
+    ],
+    [
+     "reacts to",
+     "3|react to|"
+    ]
+   ],
+   "tr": "Bazı sosyologlara göre kimi toplumlarda kurumlara duyulan güvenin düşük olması değişmez bir kültürel özellik değildir; uzun süre yaşanan yolsuzluklardan ve tutulmayan sözlerden {kaynaklanır}.",
+   "konu": "siyaset"
+  },
+  "not": "result from: '-den kaynaklanmak' (from'dan sonra sebep gelir). result in ise 'ile sonuçlanmak, yol açmak'tır (in'den sonra sonuç gelir)."
+ },
+ {
+  "id": "3|result in|",
+  "o": {
+   "en": "The heavy rain {resulted in} floods in many villages.",
+   "tr": "Şiddetli yağmur birçok köyde sellere {yol açtı}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The closure of the region's largest coal mine ---- widespread unemployment, and many young people were forced to move to other cities to find work.",
+   "a": "resulted in",
+   "d": [
+    [
+     "dealt with",
+     "3|deal with|"
+    ],
+    [
+     "depended on",
+     "3|depend on/upon|"
+    ],
+    [
+     "focused on",
+     "3|focus on|"
+    ],
+    [
+     "referred to",
+     "3|refer to|"
+    ]
+   ],
+   "tr": "Bölgedeki en büyük kömür madeninin kapanması yaygın bir işsizlikle {sonuçlandı} ve pek çok genç iş bulmak için başka kentlere taşınmak zorunda kaldı.",
+   "konu": "çalışma"
+  },
+  "not": "result in: 'ile sonuçlanmak' (in'den sonra sonuç gelir). result from ise '-den kaynaklanmak'tır (from'dan sonra sebep gelir)."
+ },
+ {
+  "id": "3|base on|",
+  "o": {
+   "en": "The film {is based on} a true story from the war.",
+   "tr": "Film, savaş döneminden gerçek bir öyküye {dayanıyor}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Our understanding of daily life in ancient Egypt ---- the careful study of tomb paintings and written records left by scribes, which describe farming, trade and family relations.",
+   "a": "is based on",
+   "d": [
+    [
+     "is known as",
+     "3|know as|"
+    ],
+    [
+     "is seen as",
+     "3|see as|"
+    ],
+    [
+     "is exposed to",
+     "3|expose to|"
+    ],
+    [
+     "is involved in",
+     "3|involve in|"
+    ]
+   ],
+   "tr": "Eski Mısır'daki gündelik yaşama ilişkin bilgimiz, mezar resimlerinin ve kâtiplerin bıraktığı, tarımı, ticareti ve aile ilişkilerini anlatan yazılı kayıtların dikkatle incelenmesine {dayanıyor}.",
+   "konu": "tarih"
+  },
+  "not": "Çoğunlukla edilgen kullanılır: be based on ('-e dayanmak'). Etken kullanımda nesne alır: They based the film on a novel."
+ },
+ {
+  "id": "3|stem from|",
+  "o": {
+   "en": "Her fear of dogs {stems from} a bad experience in her childhood.",
+   "tr": "Köpek korkusu, çocukluğunda yaşadığı kötü bir deneyimden {kaynaklanıyor}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Many disputes between farming villages in dry regions ---- competition over scarce resources such as water and grazing land, which tends to become more intense during long droughts.",
+   "a": "stem from",
+   "d": [
+    [
+     "benefit from",
+     "3|benefit from|"
+    ],
+    [
+     "suffer from",
+     "3|suffer from|"
+    ],
+    [
+     "apply to",
+     "3|apply to|"
+    ],
+    [
+     "interact with",
+     "3|interact with|"
+    ]
+   ],
+   "tr": "Kurak bölgelerdeki tarım köyleri arasındaki anlaşmazlıkların pek çoğu su ve mera gibi kıt kaynaklar üzerindeki rekabetten {kaynaklanır}; bu rekabet uzun kuraklık dönemlerinde daha da şiddetlenme eğilimindedir.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ }
+]

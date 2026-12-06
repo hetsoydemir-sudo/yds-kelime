@@ -105,7 +105,8 @@ with sync_playwright() as pw:
     # 4) Modlar ekranı ve alıştırmalar
     p.click("[data-modlar]"); p.wait_for_selector(".modlar"); foto(p, "09-modlar")
     print("modlar:", p.inner_text(".modlar").replace("\n", " | ")[:500])
-    assert p.locator("[data-mod='cumle']").is_disabled(), "cümleler yokken Cümle içi seçilebiliyor"
+    cumle_say = p.evaluate("CUMLE_SAY"); print("cümleli kart:", cumle_say)
+    assert p.locator("[data-mod='cumle']").is_disabled() == (cumle_say == 0), "Cümle içi seçilebilirliği cümle sayısına uymuyor"
     p.click("[data-alis='usta']"); p.wait_for_selector(".calis"); foto(p, "10-usta")
     t2 = cevapla(p, limit=80); print("usta tipleri:", t2); foto(p, "10b-usta-ozet")
     p.click("[data-ana]"); p.wait_for_selector(".modlar")
@@ -147,7 +148,8 @@ with sync_playwright() as pw:
     # Yıldız: çalışma ekranının üst çubuğundan aç/kapa/aç
     p.evaluate("goster('calis', {ekstra: 3})"); p.wait_for_selector("[data-yildiz]")
     kid = p.evaluate("OT.q[0].id")
-    for beklenen in [True, False, True]:
+    bas = p.evaluate("(id) => yildizli(id)", kid)  # takıldıklarından yıldızlanmış olabilir
+    for beklenen in [not bas, bas, not bas]:
         p.click(".calis-ust [data-yildiz]"); p.wait_for_timeout(80)
         assert p.evaluate("(id) => yildizli(id)", kid) == beklenen
     foto(p, "26-yildiz")
@@ -202,15 +204,23 @@ with sync_playwright() as pw:
         p.evaluate("OT=null; goster('ana')")
 
     # 6a) Ayrı hafıza: Cümle içi kendi kartlarıyla çalışır, Klasik'e dokunmaz; fren iki modun toplamına bakar
+    # Veride cümle yoksa (yayından önce) 40 karta sahte cümle konur
     p.evaluate("""() => {
+      window._ornek = [];
+      if (CUMLE_SAY) return;
       const ornek = KARTLAR.filter(k => cekirdekMi(k) && !S.cards[k.id]).slice(0, 40);
-      ornek.forEach(k => { k.ex = 1; }); CUMLE_SAY = ornek.length; window._ornek = ornek.map(k => k.id);
+      ornek.forEach(k => { k.ex = { o: [`We saw the {${k.en}} there.`, 'Orada {onu} gördük.'], s: ['In many towns, people ---- it every day before work.', 'Pek çok kasabada insanlar bunu her gün {yapar}.', k.en, [['alpha', null], ['beta', null], ['gamma', null], ['delta', null]]] }; });
+      CUMLE_SAY = ornek.length; window._ornek = ornek.map(k => k.id);
     }""")
     klasik_once = p.evaluate("JSON.stringify(S.cards)")
     p.evaluate("goster('modlar')"); p.wait_for_selector(".modlar")
     p.click("[data-mod='cumle']"); p.wait_for_selector(".ana"); foto(p, "29-ana-cumle-ici")
     assert p.evaluate("document.querySelector('.mod-etiket').textContent") == "Cümle içi"
-    p.click("[data-calis]"); p.wait_for_selector(".calis"); cevapla(p, limit=30)
+    p.click("[data-calis]"); p.wait_for_selector(".calis")
+    assert p.locator(".cumle mark.vurgu").count() >= 1, "Cümle içi tanışma cümleyle başlamadı"
+    foto(p, "31-cumle-tanis")
+    tc = cevapla(p, limit=30); print("Cümle içi soru tipleri:", tc)
+    assert "işaretli kelimenin anlamı?" in tc, "cümlede anlam sorusu gelmedi"
     r = p.evaluate("""(once) => ({ klasikAyni: JSON.stringify(S.cards) === once, cm: Object.keys(S.cm).length,
       hepsiCumleli: Object.keys(S.cm).every(id => KART.get(id).ex), cn: bugun().cn, n: bugun().n })""", klasik_once)
     print("hafıza ayrımı:", r); assert r["klasikAyni"] and r["cm"] > 0 and r["hepsiCumleli"] and r["cn"] > 0
@@ -223,10 +233,73 @@ with sync_playwright() as pw:
       return { once, sonra, mod: modAd() };
     }""")
     print("ortak fren (Cümle içi yeni sınırı, Klasik'te 80 tekrar birikince):", r); assert r["sonra"] < r["once"]
+    # 6b) Cümle içi ekranları: cümlede anlam, YDS biçiminde boşluk (doğru/yanlış), cümleli çevir
+    kid = p.evaluate("KARTLAR.find(k => k.ex && k.ex.n && k.t === 1)?.id || KARTLAR.find(k => k.ex).id")
+    kur = """([id, tip]) => { clearTimeout(OT?.zaman); const k = KART.get(id);
+      OT = { mod: 'normal', q: [{ id, tur: 'soru' }, { id, tur: 'soru' }], cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0, takilan: [] };
+      ekran = 'calis'; soruEkran(k, tip); }"""
+    for tip in ("canlam", "cbosluk"):
+        for durum in ("dogru", "yanlis"):
+            p.evaluate(kur, [kid, tip]); p.wait_for_timeout(150)
+            if tip == "cbosluk":
+                assert p.locator(".c-bosluk").count() >= 1 and p.locator(".secenek").count() == 5, "boşluk sorusu eksik"
+                assert p.locator(".secenek .harf").first.inner_text() == "A"
+            # Doğru şık: veriden
+            dogru_metin = p.evaluate("(tip) => { const k = KART.get(OT.q[0].id); return tip === 'cbosluk' ? k.ex.s[2] : anlam(k); }", tip)
+            metinler = p.locator(".secenek .sec-metin").evaluate_all("es => es.map(e => e.firstChild.textContent)")
+            j = metinler.index(dogru_metin)
+            p.locator(".secenek").nth(j if durum == "dogru" else (j + 1) % len(metinler)).click(); p.wait_for_timeout(250)
+            zaman = p.evaluate("OT.zaman ?? null"); p.evaluate("clearTimeout(OT.zaman)")
+            assert p.locator(".c-bilgi .cumle-tr mark.vurgu").count() >= 1, f"{tip} {durum}: çeviri yok"
+            if tip == "cbosluk":
+                assert p.locator(".c-bosluk").count() == 0 and not p.locator(".cumle-blok .ses.bekle").count(), "boşluk dolmadı"
+                dolu = p.locator("[data-cumle] mark.vurgu").all_inner_texts()
+                cevap = p.evaluate("(id) => KART.get(id).ex.s[2]", kid)
+                assert dolu == cevap.split(" / "), f"boşluk cevapla dolmadı: {dolu} / {cevap}"
+                assert p.locator(".c-not").count() == 1, "not görünmedi"
+                if durum == "dogru":
+                    assert zaman is None, "boşluk sorusunda kendiliğinden geçiş kuruldu"
+            foto(p, f"32-{tip}-{durum}")
+    # Çift boşluklu bağlaç (whether … or gibi) varsa: iki boşluk iki parçayla dolar
+    cift = p.evaluate("KARTLAR.find(k => k.ex && k.ex.s[2].includes(' / '))?.id || null")
+    if cift:
+        p.evaluate(kur, [cift, "cbosluk"]); p.wait_for_timeout(150)
+        assert p.locator(".c-bosluk").count() == 2, "çift bağlaçta iki boşluk yok"
+        cevap = p.evaluate("(id) => KART.get(id).ex.s[2]", cift)
+        metinler = p.locator(".secenek .sec-metin").evaluate_all("es => es.map(e => e.firstChild.textContent)")
+        p.locator(".secenek").nth(metinler.index(cevap)).click(); p.wait_for_timeout(200); p.evaluate("clearTimeout(OT.zaman)")
+        assert p.locator("[data-cumle] mark.vurgu").all_inner_texts() == cevap.split(" / "), "çift boşluk dolmadı"
+        foto(p, "32b-cift-baglac")
+    # Yanlışta seçilen şık ve anlamı bilgi kutusunda; harfle (A–E) cevap
+    p.evaluate(kur, [kid, "cbosluk"]); p.wait_for_timeout(150)
+    yanlis_harf = p.evaluate("'abcde'[[...document.querySelectorAll('.secenek .sec-metin')].findIndex(e => e.firstChild.textContent !== KART.get(OT.q[0].id).ex.s[2])]")
+    p.keyboard.press(yanlis_harf); p.wait_for_timeout(200); p.evaluate("clearTimeout(OT.zaman)")
+    assert p.locator(".secenek.yanlis").count() == 1 and "Senin seçtiğin" in p.inner_text(".c-bilgi"), "harfle cevap ya da seçilen şık bilgisi yok"
+    # Yoklama (elenmiş kart) Cümle içi'nde cümlede anlam sorusuyla gelir
+    p.evaluate("""(id) => { clearTimeout(OT?.zaman); S.cm[id] = { st: 'k', due: Date.now() - 1000, u: Date.now() };
+      OT = { mod: 'normal', q: [{ id, tur: 'soru' }, { id, tur: 'soru' }], cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0, takilan: [] }; ekran = 'calis'; siradaki(); }""", kid)
+    p.wait_for_timeout(150)
+    ust = p.inner_text(".soru-tipi"); print("Cümle içi yoklama:", ust)
+    assert ust.startswith("yoklama") and p.locator(".cumle").count() == 1, "yoklama cümleyle gelmedi"
+    p.evaluate("(id) => { delete S.cm[id]; }", kid)
+    p.evaluate(kur, [kid, "ccevir"]); p.wait_for_timeout(150)
+    p.click("[data-goster]"); p.wait_for_timeout(150)
+    assert p.locator(".cumle-tr").count() == 1 and p.locator("[data-g]").count() == 4, "cümleli çevir eksik"
+    foto(p, "33-ccevir")
+    p.evaluate("OT = null; goster('ana')"); p.wait_for_selector(".ana")
     p.evaluate("goster('modlar')"); p.wait_for_selector(".modlar"); foto(p, "30-modlar-cumle-secili")
     p.click("[data-mod='klasik']"); p.wait_for_selector(".ana")
     assert p.evaluate("document.querySelector('.mod-etiket').textContent") == "Klasik"
-    p.evaluate("_ornek.forEach(id => delete KART.get(id).ex); CUMLE_SAY = 0; goster('ana')")
+    # Klasik modda cümle görünmez (cümleli kartlarda: tanışma, soru tipleri, soru ekranı)
+    r = p.evaluate("""() => { const ks = KARTLAR.filter(x => x.ex).slice(0, 40); let tip = 0, ekr = 0;
+      const durumlar = [undefined, { st: 'l', reps: 1, ok: 1 }, { st: 'r', reps: 5, ok: 4, s: 12 }, { st: 'k' }];
+      for (const k of ks) for (const c of durumlar) for (let i = 0; i < 4; i++) if (CUMLE_TIP.has(soruTipiSec(k, c, 'normal'))) tip++;
+      for (const k of ks.slice(0, 10)) for (const tur of ['tanis', 'soru']) {
+        OT = { mod: 'normal', q: [{ id: k.id, tur }, { id: k.id, tur: 'soru' }], cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0, takilan: [] };
+        ekran = 'calis'; siradaki(); clearTimeout(OT.zaman); if (document.querySelector('.cumle, .cumle-tr')) ekr++; }
+      OT = null; return { kart: ks.length, tip, ekr }; }""")
+    print("Klasik modda cümle:", r); assert r["kart"] > 0 and r["tip"] == 0 and r["ekr"] == 0, "Klasik modda cümle göründü"
+    p.evaluate("if (_ornek.length) { _ornek.forEach(id => delete KART.get(id).ex); CUMLE_SAY = 0; } goster('ana')")
 
     # 6) FSRS ve yedek birleştirme kontrolleri
     r = p.evaluate("""() => {

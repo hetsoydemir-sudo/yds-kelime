@@ -1,0 +1,992 @@
+[
+ {
+  "id": "1|progress|isim",
+  "o": {
+   "en": "After six months of lessons, my sister made good {progress} in English.",
+   "tr": "Altı aylık dersin ardından kız kardeşim İngilizcede iyi bir {ilerleme} kaydetti.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Despite several decades of international aid and economic growth, ---- in reducing extreme poverty has been uneven, with some regions improving rapidly while others have hardly changed at all.",
+   "a": "progress",
+   "d": [
+    [
+     "property",
+     "1|property|isim"
+    ],
+    [
+     "detail",
+     "1|detail|isim"
+    ],
+    [
+     "habit",
+     "1|habit|isim"
+    ],
+    [
+     "industry",
+     "1|industry|isim"
+    ]
+   ],
+   "tr": "Onlarca yıllık uluslararası yardıma ve ekonomik büyümeye rağmen aşırı yoksulluğu azaltma yolundaki {ilerleme} eşitsiz oldu: bazı bölgeler hızla iyileşirken bazılarında durum neredeyse hiç değişmedi.",
+   "konu": "ekonomi"
+  },
+  "not": "progress (isim) sayılamaz: 'a progress' ya da 'progresses' denmez. 'make progress' (ilerleme kaydetmek) kalıbı sık geçer."
+ },
+ {
+  "id": "1|building|isim",
+  "o": {
+   "en": "The old {building} in the city centre is now a museum.",
+   "tr": "Şehir merkezindeki eski {bina} bugün bir müze.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Historians often study a town's oldest public ----, such as libraries and town halls, to learn how local government developed.",
+   "a": "buildings",
+   "d": [
+    [
+     "characters",
+     "1|character|isim"
+    ],
+    [
+     "users",
+     "1|user|isim"
+    ],
+    [
+     "stories",
+     "1|story|isim"
+    ],
+    [
+     "weights",
+     "1|weight|isim"
+    ]
+   ],
+   "tr": "Tarihçiler, yerel yönetimin nasıl geliştiğini anlamak için çoğu zaman bir kasabanın kütüphaneler ve belediye sarayları gibi en eski kamu {binalarını} inceler.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|adult|isim",
+  "o": {
+   "en": "Children cannot watch this film without an {adult}.",
+   "tr": "Çocuklar bu filmi bir {yetişkin} olmadan izleyemez.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "As life expectancy has risen, many ---- now spend several years caring for their elderly parents while also supporting their own children, a situation often described as being 'sandwiched' between generations.",
+   "a": "adults",
+   "d": [
+    [
+     "sectors",
+     "1|sector|isim"
+    ],
+    [
+     "opportunities",
+     "1|opportunity|isim"
+    ],
+    [
+     "actions",
+     "1|action|isim"
+    ],
+    [
+     "observations",
+     "1|observation|isim"
+    ]
+   ],
+   "tr": "Yaşam süresi uzadıkça pek çok {yetişkin}, bir yandan kendi çocuklarına destek olurken bir yandan da yaşlı anne babasına bakarak birkaç yıl geçiriyor; bu durum çoğu zaman iki kuşak arasında 'sıkışıp kalmak' diye tanımlanıyor.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|small|sıfat",
+  "o": {
+   "en": "We live in a {small} village with only two shops.",
+   "tr": "Yalnızca iki dükkânı olan {küçük} bir köyde yaşıyoruz.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The researchers divided the firms in their survey into large and ---- ones according to the number of people they employed.",
+   "a": "small",
+   "d": [
+    [
+     "old",
+     "1|old|sıfat"
+    ],
+    [
+     "modern",
+     "1|modern|sıfat"
+    ],
+    [
+     "potential",
+     "1|potential|sıfat"
+    ],
+    [
+     "healthy",
+     "1|healthy|sıfat"
+    ]
+   ],
+   "tr": "Araştırmacılar, anketlerine katılan şirketleri çalıştırdıkları kişi sayısına göre büyük ve {küçük} işletmeler olarak ikiye ayırdı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|equivalent|sıfat",
+  "o": {
+   "en": "At the old village market, one goat was {equivalent} to five chickens in value.",
+   "tr": "Eski köy pazarında bir keçi, değer olarak beş tavuğa {eşdeğerdi}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Under the new law, a vocational diploma is ---- to a high school diploma, so its holders can also apply to university.",
+   "a": "equivalent",
+   "d": [
+    [
+     "indispensable",
+     "1|indispensable|sıfat"
+    ],
+    [
+     "intensive",
+     "1|intensive|sıfat"
+    ],
+    [
+     "pervasive",
+     "1|pervasive|sıfat"
+    ],
+    [
+     "mutual",
+     "1|mutual|sıfat"
+    ]
+   ],
+   "tr": "Yeni yasaya göre mesleki eğitim diploması lise diplomasına {eşdeğer} sayılıyor; bu yüzden bu diplomayı alanlar da üniversiteye başvurabiliyor.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|extensively|zarf",
+  "o": {
+   "en": "Before writing her history book, the author read old letters and diaries {extensively}.",
+   "tr": "Yazar, tarih kitabını yazmadan önce eski mektupları ve günlükleri {kapsamlı biçimde} okudu.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Because the language was ---- documented by early travellers and scholars, linguists today know a great deal about its grammar.",
+   "a": "extensively",
+   "d": [
+    [
+     "relatively",
+     "1|relatively|zarf"
+    ],
+    [
+     "approximately",
+     "1|approximately|zarf"
+    ],
+    [
+     "potentially",
+     "1|potentially|zarf"
+    ],
+    [
+     "rarely",
+     "1|rarely|zarf"
+    ]
+   ],
+   "tr": "Bu dil, ilk gezginler ve bilginler tarafından {kapsamlı biçimde} belgelendiği için dilbilimciler bugün onun dilbilgisi hakkında pek çok şey biliyor.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|exactly|zarf",
+  "o": {
+   "en": "The film started at {exactly} eight o'clock, not one minute later.",
+   "tr": "Film saat {tam} sekizde başladı, bir dakika bile gecikmedi.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "While most people know roughly what their grandparents did for a living, few can say ---- where their families lived three or four generations ago, especially if they moved frequently.",
+   "a": "exactly",
+   "d": [
+    [
+     "away",
+     "1|away|zarf"
+    ],
+    [
+     "ever",
+     "1|ever|zarf"
+    ],
+    [
+     "extremely",
+     "1|extremely|zarf"
+    ],
+    [
+     "largely",
+     "1|largely|zarf"
+    ]
+   ],
+   "tr": "Çoğu insan büyükanne ve büyükbabasının ne iş yaptığını aşağı yukarı bilir; ama ailesinin üç dört kuşak önce {tam olarak} nerede yaşadığını söyleyebilen çok az kişi vardır, hele aile sık sık taşınmışsa.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|choose|",
+  "o": {
+   "en": "At the library, each child can {choose} three books to take home.",
+   "tr": "Kütüphanede her çocuk eve götürmek için üç kitap {seçebilir}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "When participants in a decision-making study were offered a small sum of money immediately or a larger sum a month later, many of them ---- to take the smaller amount rather than wait.",
+   "a": "chose",
+   "d": [
+    [
+     "enjoyed",
+     "2|enjoy|"
+    ],
+    [
+     "stimulated",
+     "2|stimulate|"
+    ],
+    [
+     "induced",
+     "2|induce|"
+    ],
+    [
+     "reacted",
+     "2|react|"
+    ]
+   ],
+   "tr": "Bir karar verme araştırmasında katılımcılara hemen küçük bir miktar para ya da bir ay sonra daha büyük bir miktar önerildiğinde, birçoğu beklemek yerine küçük miktarı almayı {seçti}.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|realise|",
+  "o": {
+   "en": "Many people do not {realise} how much time they spend online.",
+   "tr": "Pek çok insan internette ne kadar zaman geçirdiğinin {farkına varmıyor}.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "It was only after the largest factory closed that local leaders ---- the town's heavy dependence on a single employer.",
+   "a": "realised",
+   "d": [
+    [
+     "overlooked",
+     "2|overlook|"
+    ],
+    [
+     "predicted",
+     "2|predict|"
+    ],
+    [
+     "spent",
+     "2|spend|"
+    ],
+    [
+     "received",
+     "2|receive|"
+    ]
+   ],
+   "tr": "Yerel yöneticiler, kasabanın tek bir işverene ne kadar bağımlı olduğunun ancak en büyük fabrika kapandıktan sonra {farkına vardı}.",
+   "konu": "ekonomi"
+  },
+  "not": "realise iki anlamlıdır: 'farkına varmak' (realise a mistake) ve 'gerçekleştirmek' (realise a dream). Bu cümlelerde ilki kullanılıyor."
+ },
+ {
+  "id": "2|boost|",
+  "o": {
+   "en": "A short walk at lunchtime can {boost} your energy for the afternoon.",
+   "tr": "Öğle arasında yapılan kısa bir yürüyüş, öğleden sonrası için enerjinizi {artırabilir}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Hosting an international festival can ---- a small town's economy by bringing thousands of visitors to local shops and hotels.",
+   "a": "boost",
+   "d": [
+    [
+     "obtain",
+     "2|obtain|"
+    ],
+    [
+     "plant",
+     "2|plant|"
+    ],
+    [
+     "eliminate",
+     "2|eliminate|"
+    ],
+    [
+     "clarify",
+     "2|clarify|"
+    ]
+   ],
+   "tr": "Uluslararası bir festivale ev sahipliği yapmak, yerel dükkânlara ve otellere binlerce ziyaretçi çekerek küçük bir kasabanın ekonomisini {destekleyebilir}.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|comprehend|",
+  "o": {
+   "en": "The instructions were in Chinese, so I could not {comprehend} them.",
+   "tr": "Talimatlar Çince olduğu için onları {anlayamadım}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Because legal contracts are often written in long sentences full of technical terms, many ordinary citizens are unable to ---- what they are signing without the help of a lawyer.",
+   "a": "comprehend",
+   "d": [
+    [
+     "admire",
+     "2|admire|"
+    ],
+    [
+     "prohibit",
+     "2|prohibit|"
+    ],
+    [
+     "sustain",
+     "2|sustain|"
+    ],
+    [
+     "emit",
+     "2|emit|"
+    ]
+   ],
+   "tr": "Hukuki sözleşmeler çoğu zaman teknik terimlerle dolu uzun cümlelerle yazıldığından pek çok sıradan vatandaş, bir avukatın yardımı olmadan neyi imzaladığını {kavrayamıyor}.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|ruin|",
+  "o": {
+   "en": "One bad review can {ruin} a small restaurant's reputation.",
+   "tr": "Tek bir kötü yorum, küçük bir restoranın itibarını {mahvedebilir}.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "In the nineteenth century, a series of poor harvests ---- thousands of farming families, forcing many of them to emigrate.",
+   "a": "ruined",
+   "d": [
+    [
+     "cooperated",
+     "2|cooperate|"
+    ],
+    [
+     "refused",
+     "2|refuse|"
+    ],
+    [
+     "discerned",
+     "2|discern|"
+    ],
+    [
+     "advised",
+     "2|advise|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda art arda gelen kötü hasatlar binlerce çiftçi aileyi {mahvetti} ve birçoğunu göç etmek zorunda bıraktı.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|apply to|",
+  "o": {
+   "en": "At the art museum, free entry {applies to} children under twelve and students.",
+   "tr": "Sanat müzesinde ücretsiz giriş, on iki yaşından küçük çocuklar ve öğrenciler {için geçerli}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "In English, the rule of adding '-ed' to form the past tense ---- most verbs, but many of the most frequently used ones, such as 'go' and 'take', are irregular.",
+   "a": "applies to",
+   "d": [
+    [
+     "listens to",
+     "3|listen to|"
+    ],
+    [
+     "engages in",
+     "3|engage in|"
+    ],
+    [
+     "thinks of",
+     "3|think of|"
+    ],
+    [
+     "knows about",
+     "3|know about|"
+    ]
+   ],
+   "tr": "İngilizcede geçmiş zaman oluşturmak için fiile '-ed' ekleme kuralı fiillerin çoğu {için geçerlidir}; ancak 'go' ve 'take' gibi en sık kullanılan fiillerin birçoğu düzensizdir.",
+   "konu": "dil"
+  },
+  "not": "apply to: 'için geçerli olmak'. 'Başvurmak' anlamında istenen şey for, kurum to alır: apply for a job, apply to a university."
+ },
+ {
+  "id": "3|appeal to|",
+  "o": {
+   "en": "Bright colours and simple songs {appeal to} young children.",
+   "tr": "Parlak renkler ve basit şarkılar küçük çocuklara {hitap eder}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Facing a steady decline in visitor numbers, many museums have introduced interactive exhibitions and late-night events specifically designed to ---- young people who rarely visit cultural institutions.",
+   "a": "appeal to",
+   "d": [
+    [
+     "approve of",
+     "3|approve of|"
+    ],
+    [
+     "hinge on",
+     "3|hinge on|"
+    ],
+    [
+     "bear on",
+     "3|bear on|"
+    ],
+    [
+     "delve into",
+     "3|delve into|"
+    ]
+   ],
+   "tr": "Ziyaretçi sayısındaki sürekli düşüşle karşı karşıya kalan pek çok müze, kültür kurumlarını nadiren ziyaret eden gençlere {hitap etmek} için özel olarak tasarlanmış etkileşimli sergiler ve gece etkinlikleri başlattı.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|build on|",
+  "o": {
+   "en": "In this course, each lesson {builds on} the one before it.",
+   "tr": "Bu kursta her ders bir öncekinin {üzerine inşa edilir}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Instead of abandoning the projects started by its predecessors, the new city council ---- their early success, extending the free bus service to neighbourhoods that had previously been poorly connected.",
+   "a": "built on",
+   "d": [
+    [
+     "bore on",
+     "3|bear on|"
+    ],
+    [
+     "came under",
+     "3|come under|"
+    ],
+    [
+     "hinged on",
+     "3|hinge on|"
+    ],
+    [
+     "kept on",
+     "3|keep on|"
+    ]
+   ],
+   "tr": "Yeni belediye meclisi, kendinden öncekilerin başlattığı projeleri bir kenara bırakmak yerine çalışmalarını bu projelerin ilk başarıları {üzerine inşa etti} ve ücretsiz otobüs hizmetini daha önce ulaşım bağlantısı zayıf olan mahallelere kadar genişletti.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|get around|",
+  "o": {
+   "en": "When the main road closed, drivers {got around} the problem by using side streets.",
+   "tr": "Ana yol kapanınca sürücüler ara sokakları kullanarak bu sorunu {aştı}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Anthropologists working in remote villages where few people spoke the national language often managed to ---- this barrier by training local assistants to conduct interviews in the residents' own dialect.",
+   "a": "get around",
+   "d": [
+    [
+     "give off",
+     "4|give off|"
+    ],
+    [
+     "come up against",
+     "4|come up against|"
+    ],
+    [
+     "cut back on",
+     "4|cut back on|"
+    ],
+    [
+     "put down to",
+     "4|put down to|"
+    ]
+   ],
+   "tr": "Ulusal dili pek az kişinin konuştuğu ücra köylerde çalışan antropologlar, görüşmeleri yöre halkının kendi lehçesiyle yapacak yerel yardımcılar yetiştirerek bu engeli çoğu zaman {aşmayı} başardı.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|get rid of|",
+  "o": {
+   "en": "She {got rid of} her bad habits and started going to bed earlier.",
+   "tr": "Kötü alışkanlıklarından {kurtuldu} ve daha erken yatmaya başladı.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "In an attempt to simplify public services, the government decided to ---- many of the unnecessary forms that citizens previously had to complete before receiving social benefits, saving both time and money.",
+   "a": "get rid of",
+   "d": [
+    [
+     "date back to",
+     "4|date back to|"
+    ],
+    [
+     "take up",
+     "4|take up|"
+    ],
+    [
+     "come up with",
+     "4|come up with|"
+    ],
+    [
+     "make up for",
+     "4|make up for|"
+    ]
+   ],
+   "tr": "Kamu hizmetlerini sadeleştirmek isteyen hükümet, vatandaşların eskiden sosyal yardım almadan önce doldurmak zorunda olduğu gereksiz formların birçoğunu {ortadan kaldırmaya} karar verdi; bu da hem zamandan hem paradan tasarruf sağladı.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|take on|",
+  "o": {
+   "en": "After her father became ill, she {took on} the job of running the family shop.",
+   "tr": "Babası hastalanınca aile dükkânını işletme görevini {üstlendi}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "During the Second World War, as millions of men joined the armed forces, women in many countries ---- new roles in factories and transport that had previously been reserved for men.",
+   "a": "took on",
+   "d": [
+    [
+     "found out",
+     "4|find out|"
+    ],
+    [
+     "turned out",
+     "4|turn out|"
+    ],
+    [
+     "gave up",
+     "4|give up|"
+    ],
+    [
+     "pointed out",
+     "4|point out|"
+    ]
+   ],
+   "tr": "İkinci Dünya Savaşı sırasında milyonlarca erkek orduya katılınca birçok ülkede kadınlar, fabrikalarda ve ulaşımda daha önce erkeklere ayrılmış yeni görevler {üstlendi}.",
+   "konu": "tarih"
+  },
+  "not": "take on: 'üstlenmek'. take over ise 'devralmak, kontrolü ele geçirmek'tir; ikisi sık karıştırılır."
+ },
+ {
+  "id": "5|attitude towards/toward/to|",
+  "o": {
+   "en": "Our grandparents had a different {attitude towards} money: they saved everything.",
+   "tr": "Büyükanne ve büyükbabalarımızın paraya {karşı tutumu} farklıydı: her kuruşu biriktirirlerdi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Studies suggest that public ---- immigrants often becomes more positive when people have regular contact with them in daily life.",
+   "a": "attitude towards",
+   "d": [
+    [
+     "opportunity for",
+     "5|opportunity for|"
+    ],
+    [
+     "research into",
+     "5|research into/on|"
+    ],
+    [
+     "sign of",
+     "5|sign of|"
+    ],
+    [
+     "decline in",
+     "5|decline in|"
+    ]
+   ],
+   "tr": "Araştırmalar, kamuoyunun göçmenlere {karşı tutumunun}, insanlar onlarla günlük yaşamda düzenli temas kurduğunda çoğu zaman daha olumlu hâle geldiğini gösteriyor.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|focus on|",
+  "o": {
+   "en": "The restaurant's {focus on} local food, not foreign dishes, attracts many tourists.",
+   "tr": "Restoranın yabancı yemekler yerine yerel yemeklere {odaklanması} pek çok turisti çekiyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Many economists now argue that the traditional ---- economic growth ignores important factors such as health, education and environmental quality.",
+   "a": "focus on",
+   "d": [
+    [
+     "effect on",
+     "5|effect on|"
+    ],
+    [
+     "role in",
+     "5|role in|"
+    ],
+    [
+     "source of",
+     "5|source of|"
+    ],
+    [
+     "consequence of",
+     "5|consequence of|"
+    ]
+   ],
+   "tr": "Pek çok iktisatçı artık ekonomik büyümeye yönelik geleneksel {odaklanmanın}, sağlık, eğitim ve çevre kalitesi gibi önemli etkenleri göz ardı ettiğini savunuyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|to|",
+  "o": {
+   "en": "Every Sunday, we drive {to} my grandmother's village.",
+   "tr": "Her pazar arabayla büyükannemin {köyüne} gidiyoruz.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "As international exchange programmes expanded in the late twentieth century, more and more students went ---- universities abroad, often bringing back new ideas about teaching and research when they returned home.",
+   "a": "to",
+   "d": [
+    [
+     "of",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "on",
+     null
+    ],
+    [
+     "by",
+     null
+    ]
+   ],
+   "tr": "Uluslararası değişim programları yirminci yüzyılın sonlarında yaygınlaştıkça giderek daha fazla öğrenci yurt dışındaki {üniversitelere} gitti ve döndüklerinde öğretim ve araştırma konusunda çoğu zaman yeni fikirler getirdi.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|out of|",
+  "o": {
+   "en": "When the bell rang, the students ran {out of} the classroom.",
+   "tr": "Zil çalınca öğrenciler {sınıftan} koşarak çıktı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "As the capital's rents rose sharply, many young artists moved ---- the city and found cheaper homes along the coast.",
+   "a": "out of",
+   "d": [
+    [
+     "in",
+     null
+    ],
+    [
+     "to",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Başkentteki kiralar hızla yükselince pek çok genç sanatçı {şehirden} taşındı ve kıyıda daha ucuz evler buldu.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "7|in addition|ekleme",
+  "o": {
+   "en": "The new library has thousands of books. {In addition}, it offers free English classes.",
+   "tr": "Yeni kütüphanede binlerce kitap var. {Ek olarak} ücretsiz İngilizce dersleri veriyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Learning a second language can improve job prospects. ----, it has been linked to better memory and problem-solving skills in older adults.",
+   "a": "In addition",
+   "d": [
+    [
+     "Since",
+     "7|since|zaman"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "Consequently",
+     "7|consequently|sonuç"
+    ],
+    [
+     "Nevertheless",
+     "7|nevertheless|karşıtlık (rağmen)"
+    ]
+   ],
+   "tr": "İkinci bir dil öğrenmek iş olanaklarını artırabilir. {Ek olarak}, ileri yaştaki yetişkinlerde daha güçlü bellek ve problem çözme becerileriyle ilişkilendirilmiştir.",
+   "konu": "dil"
+  },
+  "not": "in addition: 'ek olarak, ayrıca'; noktadan sonra virgülle yeni bilgi ekler. Consequently olmaz: ikinci cümle ilkinin sonucu değil."
+ },
+ {
+  "id": "7|thus|sonuç",
+  "o": {
+   "en": "It rained all week; {thus}, the music festival was cancelled.",
+   "tr": "Bütün hafta yağmur yağdı; {bu nedenle} müzik festivali iptal edildi.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Many small shops in the old town closed after the new shopping centre opened; ----, residents had to drive further for basic goods.",
+   "a": "thus",
+   "d": [
+    [
+     "though",
+     "7|though|karşıtlık (zıtlık)"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ],
+    [
+     "as well as",
+     "7|as well as|ekleme"
+    ],
+    [
+     "unless",
+     "7|unless|koşul (olumsuz)"
+    ]
+   ],
+   "tr": "Yeni alışveriş merkezi açıldıktan sonra eski kent merkezindeki pek çok küçük dükkân kapandı; {bu nedenle} bölge sakinleri temel ihtiyaçları için daha uzağa gitmek zorunda kaldı.",
+   "konu": "kent"
+  },
+  "not": "thus: 'bu nedenle'; noktalı virgülden sonra virgülle sonucu bildirir. so that (amaç) ve unless (koşul) ise virgül değil, tam bir yan cümle ister."
+ },
+ {
+  "id": "7|moreover|ekleme",
+  "o": {
+   "en": "The job pays well. {Moreover}, it gives you a lot of free time.",
+   "tr": "Bu iş iyi para kazandırıyor. {Üstelik} size bolca boş zaman da bırakıyor.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Local newspapers keep residents informed about the decisions taken by their town councils. ----, they provide a space where ordinary people can share their views, which helps strengthen public debate in small communities.",
+   "a": "Moreover",
+   "d": [
+    [
+     "In order to",
+     "7|in order to|amaç"
+    ],
+    [
+     "As long as",
+     "7|as long as|koşul"
+    ],
+    [
+     "As a result",
+     "7|as a result|sonuç"
+    ],
+    [
+     "For example",
+     "7|for example|örnekleme"
+    ]
+   ],
+   "tr": "Yerel gazeteler, yöre halkını belediye meclislerinin aldığı kararlar hakkında bilgilendirir. {Üstelik} sıradan insanlara görüşlerini paylaşabilecekleri bir alan sunarlar; bu da küçük topluluklarda kamusal tartışmanın güçlenmesine yardımcı olur.",
+   "konu": "medya"
+  },
+  "not": "moreover: 'üstelik'; noktadan sonra aynı yönde yeni bilgi ekler. As a result ve for example olmaz: ikinci cümle ilkinin ne sonucu ne de örneği."
+ },
+ {
+  "id": "7|whether ... or|seçenek/koşul",
+  "o": {
+   "en": "{Whether} you are rich {or} poor, the law should treat you the same.",
+   "tr": "Zengin {olsun} yoksul {olsun}, yasa herkese eşit davranmalı.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "---- they are paid by the hour ---- receive a fixed monthly salary, employees in many countries are legally entitled to a minimum number of paid holidays each year.",
+   "a": "Whether / or",
+   "d": [
+    [
+     "Not only / but also",
+     "7|not only ... but also|ekleme"
+    ],
+    [
+     "As / as",
+     "7|as ... as|karşılaştırma"
+    ],
+    [
+     "Both / and",
+     null
+    ],
+    [
+     "Neither / nor",
+     null
+    ]
+   ],
+   "tr": "Saat ücretiyle {olsun} sabit aylık maaşla {olsun}, pek çok ülkede çalışanlar yasal olarak her yıl en az belirli sayıda gün ücretli izin hakkına sahiptir.",
+   "konu": "çalışma"
+  },
+  "not": "whether X or Y: 'X olsun Y olsun'; ardından özne + fiil gelebilir. Both ... and 'hem ... hem de' demektir; 'Both they are paid' gibi bir yapı kurulmaz."
+ },
+ {
+  "id": "8|take place|",
+  "o": {
+   "en": "The wedding will {take place} in the village square next Saturday.",
+   "tr": "Düğün önümüzdeki cumartesi köy meydanında {gerçekleşecek}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Several of the open-air theatres that the ancient Greeks and Romans built around the Mediterranean are in use again today, and concerts and operas ---- place in them every summer.",
+   "a": "take",
+   "d": [
+    [
+     "play",
+     null
+    ],
+    [
+     "learn",
+     null
+    ],
+    [
+     "solve",
+     null
+    ],
+    [
+     "serve",
+     null
+    ]
+   ],
+   "tr": "Antik Yunanlıların ve Romalıların Akdeniz çevresinde inşa ettiği açık hava tiyatrolarından birkaçı bugün yeniden kullanılıyor; her yaz bu tiyatrolarda konserler ve opera gösterileri {gerçekleşiyor}.",
+   "konu": "sanat"
+  },
+  "not": "take place: 'gerçekleşmek'. take part (in) ise 'katılmak'tır; ikisi sık karıştırılır."
+ },
+ {
+  "id": "8|artificial intelligence|",
+  "o": {
+   "en": "Some factories now use robots with {artificial intelligence} instead of human workers.",
+   "tr": "Bazı fabrikalar artık insan işçiler yerine {yapay zekâlı} robotlar kullanıyor.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Teachers are increasingly concerned that some students rely on ---- to write their essays rather than developing their own arguments.",
+   "a": "artificial intelligence",
+   "d": [
+    [
+     "climate change",
+     "8|climate change|"
+    ],
+    [
+     "human being",
+     "8|human being|"
+    ],
+    [
+     "developed country",
+     "8|developed country|"
+    ],
+    [
+     "mental disorder",
+     "8|mental disorder|"
+    ]
+   ],
+   "tr": "Öğretmenler, bazı öğrencilerin kendi görüşlerini geliştirmek yerine ödevlerini yazmak için {yapay zekâya} başvurmasından giderek daha çok kaygı duyuyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|say that|",
+  "o": {
+   "en": "My grandmother {said that} life in the village was harder in her childhood.",
+   "tr": "Büyükannem, kendi çocukluğunda köy hayatının daha zor {olduğunu söyledi}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "When asked about their future plans, most of the young people interviewed ---- that they would rather move abroad than stay in their hometown.",
+   "a": "said",
+   "d": [
+    [
+     "ensured",
+     "9|ensure that|"
+    ],
+    [
+     "forced",
+     "9|force sb to do|"
+    ],
+    [
+     "heard",
+     "9|hear that|"
+    ],
+    [
+     "kept",
+     "9|keep doing|"
+    ]
+   ],
+   "tr": "Gelecek planları sorulduğunda görüşülen gençlerin çoğu, memleketlerinde kalmaktansa yurt dışına taşınmayı tercih edeceklerini {söyledi}.",
+   "konu": "göç"
+  },
+  "not": "say (that) + cümle; kişi belirtilecekse tell kullanılır: 'told us that' doğru, 'said us that' yanlış."
+ },
+ {
+  "id": "9|seem to do|",
+  "o": {
+   "en": "The children are laughing and running; they {seem to} love the new park.",
+   "tr": "Çocuklar gülüp koşuyor; yeni parkı çok sevmiş {gibi görünüyorlar}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "At first glance, the two languages ---- to be closely related, but closer study shows that they belong to different families.",
+   "a": "seem",
+   "d": [
+    [
+     "want",
+     "9|want to do|"
+    ],
+    [
+     "allow",
+     "9|allow sb to do|"
+    ],
+    [
+     "try",
+     "9|try to do|"
+    ],
+    [
+     "fail",
+     "9|fail to do|"
+    ]
+   ],
+   "tr": "İlk bakışta bu iki dil birbiriyle yakından akraba {gibi görünüyor}, ancak daha ayrıntılı bir inceleme farklı dil ailelerine ait olduklarını gösteriyor.",
+   "konu": "dil"
+  },
+  "not": ""
+ }
+]

@@ -1,0 +1,11 @@
+pilot  # 30 kart, denetlendi (6 Ara); 15 soru cümlesi 20–35 kelimeye uzatıldı, yeniden denetlendi
+dalga1-03  # 50 kart, denetlendi (6 Ara): 9 kart düzeltildi
+dalga1-02  # 50 kart, denetlendi (6 Ara): 7 kart düzeltildi
+dalga1-01  # 50 kart, denetlendi (6 Ara): 4 kart düzeltildi
+dalga1-04  # 50 kart, denetlendi (6 Ara): 5 kart düzeltildi
+dalga1-05  # 50 kart, denetlendi (6 Ara): 6 kart düzeltildi
+dalga1-07  # 50 kart, denetlendi (6 Ara): 3 kart düzeltildi
+dalga1-06  # 50 kart, denetlendi (6 Ara): 9 kart düzeltildi
+dalga1-08  # 50 kart, denetlendi (6 Ara): 4 kart düzeltildi
+dalga1-09  # 50 kart, denetlendi (6 Ara): 6 kart düzeltildi
+dalga1-10  # 50 kart, denetlendi (6 Ara): 13 kart düzeltildi

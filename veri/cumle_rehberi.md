@@ -22,14 +22,35 @@ Her parti bir JSON dizisidir: kart başına bir nesne, girdideki sırayla.
 ```json
 {
   "id": "2|allocate|",
-  "o": { "en": "The school {allocated} more money to its library this year.",
-         "tr": "Okul bu yıl kütüphanesine daha fazla para {ayırdı}.",
-         "konu": "eğitim" },
-  "s": { "en": "After the reform, the ministry ---- a larger share of its budget to teacher training programmes.",
-         "a": "allocated",
-         "d": [["justified", "2|justify|"], ["delayed", "2|delay|"], ["froze", "2|freeze|"], ["originated", "2|originate|"]],
-         "tr": "Reformun ardından bakanlık, bütçesinin daha büyük bir kısmını öğretmen yetiştirme programlarına {ayırdı}.",
-         "konu": "ekonomi" },
+  "o": {
+    "en": "The school {allocated} more money to its library this year.",
+    "tr": "Okul bu yıl kütüphanesine daha fazla para {ayırdı}.",
+    "konu": "eğitim"
+  },
+  "s": {
+    "en": "Following a national review of rural education, which found that many village schools lacked basic equipment, the ministry ---- a larger share of its annual budget to teacher training and school libraries.",
+    "a": "allocated",
+    "d": [
+      [
+        "justified",
+        "2|justify|"
+      ],
+      [
+        "delayed",
+        "2|delay|"
+      ],
+      [
+        "froze",
+        "2|freeze|"
+      ],
+      [
+        "originated",
+        "2|originate|"
+      ]
+    ],
+    "tr": "Pek çok köy okulunda temel donanımın eksik olduğunu ortaya koyan, kırsal eğitimle ilgili ulusal bir incelemenin ardından bakanlık, yıllık bütçesinin daha büyük bir kısmını öğretmen yetiştirmeye ve okul kütüphanelerine {ayırdı}.",
+    "konu": "ekonomi"
+  },
   "not": ""
 }
 ```
@@ -57,8 +78,14 @@ Her parti bir JSON dizisidir: kart başına bir nesne, girdideki sırayla.
 
 ## Soru cümlesi (`s`)
 
-- 12–26 kelime. **YDS/YÖKDİL tonu**: nesnel, akademik, bilgi veren bir cümle ("Research suggests…", "In many societies…").
-  Ama yan cümle zinciri kurma; okuyucu B1.
+- **20–35 kelime, gerçek YDS/YÖKDİL cümlesi gibi** (kullanıcının kararı: soru cümleleri sınava yakın olsun).
+  - Nesnel, akademik, bilgi veren bir cümle: "Research suggests…", "In many societies…".
+  - Bir ya da iki yan cümle olabilir: which/that/while/as, ortaç öbekleri ("…, which found that…", "Faced with…").
+  - Akademik kelimeler kullanılabilir.
+- Cümle yine de **çözülebilir** olmalı:
+  - Tek doğru cevabı bulduran bağlam ipucu açık olsun.
+  - Hedef kelimeden daha nadir kelimeleri az kullan.
+  - Okuyucu B1'den yukarı çıkmaya çalışıyor; çeviri cevaptan sonra gösterilir.
 - Öğretme cümlesinden **farklı bir konu ve bağlam** seç.
 - **Tek doğru cevap kuralı.** Beş şıktan yalnız biri dilbilgisi ve anlam bakımından cümleye uymalı.
   - Bir çeldirici de mantıklı olabiliyorsa çeldiriciyi değil **cümleyi** değiştir: bağlamı daralt, ipucu ekle.
@@ -149,23 +176,8 @@ eğitim, ekonomi, tarih, toplum, psikoloji, hukuk, siyaset, kent, göç, nüfus,
 
 ```json
 [
- {"id": "7|although|karşıtlık (zıtlık)",
-  "o": {"en": "{Although} the museum was free, very few people visited it.",
-        "tr": "Müze ücretsiz {olmasına rağmen} onu çok az kişi ziyaret etti.", "konu": "kültür"},
-  "s": {"en": "---- the new law was meant to protect small businesses, many owners found its rules too complicated to follow.",
-        "a": "Although",
-        "d": [["Because", "7|because|neden"], ["However", "7|however|karşıtlık"], ["Unless", "7|unless|koşul (olumsuz)"], ["So that", "7|so that|amaç"]],
-        "tr": "Yeni yasa küçük işletmeleri korumayı {amaçlamasına rağmen} birçok işletme sahibi kurallarını uyulamayacak kadar karmaşık buldu.",
-        "konu": "hukuk"},
-  "not": "although + tam cümle: '-mesine rağmen'. However olmaz: o, noktadan sonra yeni cümleyi bağlar; because ise neden bildirir."},
- {"id": "8|play a role (in)|",
-  "o": {"en": "Parents {play} an important {role} in a child's education.",
-        "tr": "Anne babalar, çocuğun eğitiminde önemli bir {rol oynar}.", "konu": "eğitim"},
-  "s": {"en": "Social media ---- a growing role in how young people form their political opinions.",
-        "a": "plays",
-        "d": [["makes", null], ["solves", null], ["spends", null], ["pays", null]],
-        "tr": "Sosyal medya, gençlerin siyasi görüşlerini oluşturmasında giderek büyüyen bir {rol oynuyor}.", "konu": "medya"},
-  "not": ""}
+ {"id": "7|although|karşıtlık (zıtlık)", "o": {"en": "{Although} the museum was free, very few people visited it.", "tr": "Müze ücretsiz {olmasına rağmen} onu çok az kişi ziyaret etti.", "konu": "kültür"}, "s": {"en": "---- the new law was originally intended to protect small businesses from unfair competition, many owners complained that its rules were too complicated to follow without professional advice.", "a": "Although", "d": [["Because", "7|because|neden"], ["However", "7|however|karşıtlık"], ["Unless", "7|unless|koşul (olumsuz)"], ["So that", "7|so that|amaç"]], "tr": "Yeni yasa başlangıçta küçük işletmeleri haksız rekabetten korumayı {amaçlamasına rağmen} birçok işletme sahibi, kurallarına uzman desteği olmadan uymanın çok zor olduğundan yakındı.", "konu": "hukuk"}, "not": "although + tam cümle: '-mesine rağmen'. However olmaz: o, noktadan sonra yeni cümleyi bağlar; because ise neden bildirir."},
+ {"id": "8|play a role (in)|", "o": {"en": "Parents {play} an important {role} in a child's education.", "tr": "Anne babalar, çocuğun eğitiminde önemli bir {rol oynar}.", "konu": "eğitim"}, "s": {"en": "Researchers increasingly argue that social media, which young people now use for several hours a day, ---- a growing role in shaping how they form and express their political opinions.", "a": "plays", "d": [["makes", null], ["solves", null], ["spends", null], ["pays", null]], "tr": "Araştırmacılar, gençlerin artık günde birkaç saatini ayırdığı sosyal medyanın, onların siyasi görüşlerini oluşturma ve dile getirme biçiminde giderek büyüyen bir {rol oynadığını} her geçen gün daha çok vurguluyor.", "konu": "medya"}, "not": ""}
 ]
 ```
 

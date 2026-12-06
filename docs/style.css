@@ -89,6 +89,7 @@ input, select, textarea { font-size: max(16px, 1em); }
 .etiket { font-size: .72rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .cip { display: inline-flex; align-items: center; gap: 6px; font-size: .78rem; font-weight: 550; color: var(--muted); background: var(--surface2); border: 1px solid var(--line); padding: 4px 10px; border-radius: 99px; white-space: nowrap; }
 .cip.vurgu { color: var(--accent); background: var(--accent-soft); border-color: transparent; }
+[data-detay] .cip, .baglac-bilgi .cip { white-space: normal; max-width: 100%; }
 .cip svg { width: 13px; height: 13px; }
 
 .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 52px; padding: 0 22px; border-radius: var(--r-md); font-weight: 620; font-size: 1rem; transition: transform .12s var(--ease), background .2s; }
@@ -207,6 +208,17 @@ input, select, textarea { font-size: max(16px, 1em); }
 .anlam.soru { font-family: var(--head); font-size: clamp(1.45rem, 6vw, 1.85rem); line-height: 1.25; font-weight: 600; }
 .ayrac { height: 1px; background: var(--line); margin: 2px 0; }
 .ipucu { font-size: .86rem; color: var(--muted); }
+/* Cümle içi: kelime ve Türkçe karşılığı aynı tema rengiyle işaretli */
+.cumle-blok { display: flex; align-items: flex-start; gap: 10px; }
+.cumle { flex: 1; min-width: 0; margin: 0; font-family: var(--head); font-size: clamp(1.18rem, 5.2vw, 1.4rem); line-height: 1.5; font-weight: 500; overflow-wrap: break-word; }
+.cumle.soru-cumle { font-size: clamp(1.06rem, 4.6vw, 1.24rem); line-height: 1.55; }
+mark.vurgu { background: var(--accent-soft); color: var(--accent); font-weight: 650; padding: 0 .2em; border-radius: 5px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.c-bosluk { display: inline-block; width: 3.4em; height: .95em; border-bottom: 2.5px solid var(--accent); margin: 0 .12em; vertical-align: baseline; }
+.cumle-blok .ses.bekle { visibility: hidden; pointer-events: none; }
+.cumle-tr { margin: 0; font-size: .95rem; line-height: 1.5; color: var(--muted); animation: belir .25s var(--ease); }
+.cumle-tr mark.vurgu { font-weight: 600; }
+.c-bilgi { display: grid; gap: 10px; }
+.c-not { display: grid; gap: 3px; font-size: .88rem; line-height: 1.45; background: var(--surface2); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px 12px; }
 .ornek-kutu { font-size: .9rem; background: var(--surface2); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px 12px; color: var(--muted); }
 .ornek-kutu b { color: var(--ink); font-weight: 620; }
 .baglac-bilgi { display: grid; gap: 10px; }

@@ -237,14 +237,14 @@ const havuzda = (k, m = modAd()) => (m === 'cumle' ? !!k.ex : cekirdekMi(k) || !
 
 /* ───────────────────────── Planlama: bugün ne var? ───────────────────────── */
 function bugunVadeli(h = H()) {
-  const son = gunBasi() + GUN;
+  const son = gunBasi() + GUN, cm = h === S.cm;
   const out = [];
-  for (const k of KARTLAR) { const c = h[k.id]; if (basladi(c) && c.due < son) out.push(k); }
+  for (const k of KARTLAR) { const c = h[k.id]; if (basladi(c) && c.due < son && (!cm || k.ex)) out.push(k); }
   return out.sort((a, b) => h[a.id].due - h[b.id].due);
 }
 function vadeliSay(h) {
   const son = gunBasi() + GUN; let n = 0;
-  for (const id in h) { const c = h[id]; if (basladi(c) && c.due < son && KART.has(id)) n++; }
+  for (const id in h) { const c = h[id]; if (basladi(c) && c.due < son && KART.has(id) && (h !== S.cm || KART.get(id).ex)) n++; }
   return n;
 }
 function siradakiSinav() {
@@ -327,9 +327,18 @@ function soruTipiSec(k, c, mod) {
   if (mod === 'es') return c?.st === 'r' && (c.ok || 0) >= 2 && Math.random() < 0.5 ? 'es2' : 'es';
   if (mod === 'zor') {
     const r = Math.random();
+    if (cumleli(k) && r < 0.35) return 'cbosluk';
     if (SET_IDX.has(k.id) && r < 0.3) return 'set';
     if ((k.gap || k.fn) && r < 0.5) return k.gap ? 'bosluk' : 'islev';
     return r < 0.75 ? 'en2tr' : 'tr2en';
+  }
+  if (cumleli(k)) {
+    // Cümle içi: önce kelimenin cümledeki anlamı; oturdukça YDS biçiminde boşluk ve kendini puanlama
+    const basari = c?.ok || 0, r = Math.random();
+    if (c?.st === 'k') return 'canlam';
+    if (!c?.reps) return 'canlam';
+    if (basari < 3 || c?.st !== 'r') return basari >= 2 && r < 0.4 ? 'cbosluk' : 'canlam';
+    return r < 0.25 ? 'ccevir' : r < 0.75 ? 'cbosluk' : 'canlam';
   }
   if (c?.st === 'k') return SET_IDX.has(k.id) ? 'set' : 'tr2en';
   const reps = c?.reps || 0, basari = c?.ok || 0;
@@ -348,8 +357,13 @@ function soruTipiSec(k, c, mod) {
 function soruKur(k, tip) {
   const s = { tip, k, harfli: false };
   // Şıkların kartı (x) saklanır: cevaptan sonra her şıkkın anlamı gösterilir
-  if (tip === 'en2tr') {
+  if (tip === 'en2tr' || tip === 'canlam') {
     s.secenekler = karistir([{ m: anlam(k), d: true, x: k }, ...cevreden(k, 4).map(x => ({ m: anlam(x), x }))]);
+  } else if (tip === 'cbosluk') {
+    // Şıklar önceden seçilip denetlendi (veri/cumle_denetle.py + denetim ajanı); kartı olan çeldiricinin anlamı gösterilir
+    const [, , a, d] = k.ex.s;
+    s.harfli = true;
+    s.secenekler = karistir([{ m: a, en: true, d: true, x: k }, ...d.map(([m, id]) => ({ m, en: true, x: (id && KART.get(id)) || null }))]);
   } else if (tip === 'tr2en') {
     s.secenekler = karistir([{ m: k.en, en: true, d: true, x: k }, ...cevreden(k, 4).map(x => ({ m: x.en, en: true, x }))]);
   } else if (tip === 'set') {
@@ -412,6 +426,23 @@ function oku(metin, btn) {
   speechSynthesis.speak(u);
 }
 const sesBtn = en => `<button class="ses" data-oku="${kac(en)}" aria-label="Sesli oku">${SVG.ses}</button>`;
+
+/* ───────────────────────── Cümle içi ───────────────────────── */
+// Cümle yalnız Cümle içi modunda ve cümlesi hazır kartta görünür (Klasik'te cümle yok)
+const cumleli = k => modAd() === 'cumle' && !!k.ex;
+const CUMLE_TIP = new Set(['canlam', 'cbosluk', 'ccevir']);
+// {…} işaretli kısım vurgulanır; ---- boşluk olur, cevaptan sonra cevapla dolar (çift bağlaçta "x / y")
+function cumleHtml(m, dolgu) {
+  const p = dolgu ? dolgu.split(' / ') : null;
+  let i = 0;
+  return kac(m).replace(/\{([^}]*)\}/g, '<mark class="vurgu">$1</mark>')
+    .replace(/----/g, () => (p ? `<mark class="vurgu">${kac(p[Math.min(i++, p.length - 1)])}</mark>` : '<span class="c-bosluk" role="img" lang="tr" aria-label="boşluk"></span>'));
+}
+const cumleDuz = (m, dolgu) => { const p = dolgu ? dolgu.split(' / ') : []; let i = 0; return m.replace(/[{}]/g, '').replace(/----/g, () => p[Math.min(i++, p.length - 1)] || '…'); };
+const cumleSes = (m, dolgu) => `<button class="ses" data-oku="${kac(cumleDuz(m, dolgu))}" aria-label="Cümleyi sesli oku">${SVG.ses}</button>`;
+const cumleBlok = m => `<div class="cumle-blok"><p class="cumle" lang="en">${cumleHtml(m)}</p>${cumleSes(m)}</div>`;
+const cumleTr = m => `<p class="cumle-tr">${cumleHtml(m)}</p>`;
+const cumleNot = k => (k.ex?.n ? `<div class="c-not"><span class="etiket">Not</span><span>${kac(k.ex.n)}</span></div>` : '');
 
 /* ───────────────────────── Ekranlar ───────────────────────── */
 let ekran = 'ana';
@@ -644,7 +675,7 @@ function kuyrukKur(ekstra = 0, liste = null) {
   const yeniler = yeniKartlar(adet, liste);
   // Tanışılıp henüz sorulmamış kartlar (oturum yarıda kaldıysa): yeniden tanıştırmadan ilk soruya
   const h = H();
-  const yarim = KARTLAR.filter(k => h[k.id]?.st === 'n' && h[k.id].tn && (!liste || k.ls?.includes(liste))).slice(0, 10);
+  const yarim = KARTLAR.filter(k => h[k.id]?.st === 'n' && h[k.id].tn && (h !== S.cm || k.ex) && (!liste || k.ls?.includes(liste))).slice(0, 10);
   const q = yarim.map(k => ({ id: k.id, tur: 'soru', ilk: true }));
   let i = 0, j = 0;
   const v = liste ? o.vadeli.filter(k => k.ls?.includes(liste)) : o.vadeli;
@@ -692,6 +723,7 @@ function alistirmaBasla(tur = 'usta') {
   siradaki();
 }
 function siradaki() {
+  if ($('.cumle-blok')) speechSynthesis?.cancel?.();
   if (OT.cevap - OT.turBas >= TUR_BOYU || !OT.q.length) { ozetEkran(!OT.q.length); return; }
   const it = OT.q[0];
   const k = KART.get(it.id);
@@ -733,30 +765,34 @@ function tanisEkran(k) {
   const detay = [];
   if (k.fn) detay.push(`<span class="cip">İşlev: ${kac(k.fn.join(' / '))}</span>`);
   if (k.y) detay.push(`<span class="cip">Arkasından: ${kac(YAPI[k.y].ad)}</span>`);
-  // Önce yalnız İngilizcesi; anlam dokununca açılır, karar düğmeleri ondan sonra gelir
+  // Önce yalnız İngilizcesi; anlam dokununca açılır, karar düğmeleri ondan sonra gelir.
+  // Cümle içi: önce cümle (vurgulu kelimenin anlamı bağlamdan tahmin edilir); dokununca çeviri, kelime ve anlam
+  const cumle = cumleli(k);
   calisCerceve(`
     <article class="yuzey kart kapali" data-kart>
-      ${kartUst(k, 'yeni kart', true)}
-      <div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>
+      ${kartUst(k, cumle ? 'yeni kart · cümlede' : 'yeni kart', true)}
+      ${cumle ? `${cumleBlok(k.ex.o[0])}<p class="cumle-tr gizli" data-ctr>${cumleHtml(k.ex.o[1])}</p>`
+        : `<div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>`}
       <div class="ayrac"></div>
-      <div class="anlam bekliyor" data-anlam>Anlamını tahmin et, sonra dokun.</div>
+      ${cumle ? `<div class="kelime orta gizli" data-ckelime><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>` : ''}
+      <div class="anlam bekliyor" data-anlam>${cumle ? 'İşaretli kelimenin anlamını cümleden tahmin et, sonra dokun.' : 'Anlamını tahmin et, sonra dokun.'}</div>
       <div class="gizli" data-detay>
         ${ikinciHtml(k)}${esHtml(k)}
         ${detay.length ? `<div class="kart-ust">${detay.join('')}</div>` : ''}
-        ${k.y ? `<div class="ornek-kutu" lang="en">${YAPI[k.y].ornek}</div>` : ''}
+        ${!cumle && k.y ? `<div class="ornek-kutu" lang="en">${YAPI[k.y].ornek}</div>` : ''}
         <div class="ipucu">${k.n ? `YDS'de ${k.n} kez geçti${k.dc ? `, ${k.dc} kez doğru cevap oldu` : ''}.` : 'Son 12 YDS\'de geçmedi; listeden geliyor.'}</div>
       </div>
     </article>`,
     `<button class="btn birincil tam" data-ac>Anlamını göster</button>`, k.id);
   const ot = OT;
-  if (S.settings.tts) setTimeout(() => { if (OT === ot && OT.q[0]?.id === k.id) oku(k.en, $('.ses')); }, 250);
+  if (S.settings.tts) setTimeout(() => { if (OT === ot && OT.q[0]?.id === k.id) oku(cumle ? cumleDuz(k.ex.o[0]) : k.en, $('.ses')); }, 250);
   const ac = () => {
     const kart = $('[data-kart]');
     if (!kart || !kart.classList.contains('kapali')) return;
     etkilesim();
     kart.classList.remove('kapali');
     const a = $('[data-anlam]'); a.textContent = anlam(k); a.classList.remove('bekliyor');
-    $('[data-detay]').classList.remove('gizli');
+    $$('[data-detay], [data-ctr], [data-ckelime]').forEach(e => e.classList.remove('gizli'));
     $('.alt').innerHTML = `<div class="iki">
       <button class="btn ikincil" data-biliyorum>Zaten biliyordum</button>
       <button class="btn birincil" data-ogren>Öğren</button>
@@ -795,13 +831,21 @@ function biliniyorIsaretle(id) {
 
 function soruEkran(k, tip) {
   const it = OT.q[0];
-  if (it.ilk && tip !== 'en2tr' && OT.mod === 'normal') tip = 'en2tr';
-  if (tip === 'cevir') { cevirEkran(k); return; }
+  if (it.ilk && OT.mod === 'normal') tip = cumleli(k) ? 'canlam' : 'en2tr';
+  if (CUMLE_TIP.has(tip) && !k.ex) tip = 'en2tr';
+  if (tip === 'cevir' || tip === 'ccevir') { cevirEkran(k, tip === 'ccevir'); return; }
   const s = soruKur(k, tip);
   const c = H()[k.id];
   let ust, govde;
   const yoklama = c?.st === 'k' && OT.mod === 'normal' ? 'yoklama · ' : '';
-  if (tip === 'en2tr') {
+  if (tip === 'canlam') {
+    ust = kartUst(k, yoklama + 'işaretli kelimenin anlamı?');
+    govde = cumleBlok(k.ex.o[0]);
+  } else if (tip === 'cbosluk') {
+    ust = kartUst(k, yoklama + 'boşluğa uygun olanı seç');
+    // Ses düğmesi baştan yer tutar (cevaptan sonra açılınca cümle satırları kaymasın)
+    govde = `<div class="cumle-blok"><p class="cumle soru-cumle" lang="en" data-cumle>${cumleHtml(k.ex.s[0])}</p><button class="ses bekle" aria-label="Cümleyi sesli oku" aria-hidden="true" tabindex="-1">${SVG.ses}</button></div>`;
+  } else if (tip === 'en2tr') {
     ust = kartUst(k, yoklama + 'anlamını seç');
     govde = `<div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>`;
   } else if (tip === 'tr2en' || tip === 'set') {
@@ -841,6 +885,23 @@ function soruEkran(k, tip) {
   const anlamVar = $$('.sec-anlam').length > 0;
   // İşlev ve yapı sorularında şıklar Türkçe karşılığı göstermez: cevaptan sonra bağlacın kartı açılır
   const baglacSoru = tip === 'islev' || tip === 'yapi';
+  const cumleSoru = tip === 'canlam' || tip === 'cbosluk';
+  // Cevaptan sonra cümlenin hemen altında çevirisi (+ yanlışta kelimenin anlamı, boşluk sorusunda not).
+  // Boşluk sorusunda cümle cevapla dolar ve sesli okunabilir.
+  const cumleAc = (dogru, o) => {
+    const cb = tip === 'cbosluk';
+    if (cb) {
+      const [en, , a] = k.ex.s;
+      $('[data-cumle]').innerHTML = cumleHtml(en, a);
+      const b = $('.cumle-blok .ses.bekle');
+      b.dataset.oku = cumleDuz(en, a); b.classList.remove('bekle'); b.removeAttribute('aria-hidden'); b.removeAttribute('tabindex');
+    }
+    const secilen = dogru ? '' : cb ? `<b lang="en">${kac(o.m)}</b>${o.x ? ` — ${kac(anlam(o.x))}` : ''}` : `${kac(o.m)} = <b lang="en">${kac(o.x.en)}</b>`;
+    $('.cumle-blok').insertAdjacentHTML('afterend', `<div class="c-bilgi">${cumleTr(cb ? k.ex.s[1] : k.ex.o[1])}
+      ${dogru ? '' : `<div class="ipucu"><b lang="en">${kac(k.en)}</b> — ${kac(anlam(k))}<br>Senin seçtiğin: ${secilen}</div>`}${cb ? cumleNot(k) : ''}</div>`);
+  };
+  // Küçük ekranda E şıkkı için aşağı kaydırıldıysa cümle ve çevirisi yeniden görünsün (alt düğme çizildikten sonra)
+  const cumleyeKaydir = () => requestAnimationFrame(() => $('.c-bilgi')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' }));
   let cevapAni = 0;
   const anlamlariAc = () => { $$('.sec-anlam').forEach(e => e.classList.remove('gizli')); kutu.classList.remove('acilir'); };
   const devamDugmesi = () => { $('[data-alt]').innerHTML = `<button class="btn birincil tam" data-devam>Devam</button>`; $('[data-devam]').onclick = devam; };
@@ -850,13 +911,13 @@ function soruEkran(k, tip) {
     if (!kutu.classList.contains('kilit') || !kutu.classList.contains('acilir') || Date.now() - cevapAni < 300) return;
     clearTimeout(OT.zaman); anlamlariAc(); devamDugmesi();
   };
-  kutu.addEventListener('pointerdown', anlamIstegi);
+  (cumleSoru ? $('.kart') : kutu).addEventListener('pointerdown', anlamIstegi);
   const sec = i => {
     if (kutu.classList.contains('kilit')) { anlamIstegi(); return; }
     etkilesim();
     cevapAni = Date.now();
     kutu.classList.add('kilit');
-    if (anlamVar || baglacSoru) kutu.classList.add('acilir');
+    if (anlamVar || baglacSoru || cumleSoru) kutu.classList.add('acilir');
     const o = s.secenekler[i];
     const sure = (Date.now() - bas) / 1000;
     dugmeler.forEach((b, j) => {
@@ -865,11 +926,14 @@ function soruEkran(k, tip) {
       else b.classList.add('soluk');
     });
     const dogru = !!o.d;
-    const g = !dogru ? 1 : sure > (tip === 'set' || tip === 'yapi' || tip === 'es' ? 12 : 8) ? 2 : 3;
+    // Düşünme süresi sınırı: cümle soruları önce okunur (boşluk sorusunda cümlenin uzunluğuna göre)
+    const sinir = tip === 'cbosluk' ? 8 + 0.5 * k.ex.s[0].split(/\s+/).length : tip === 'canlam' ? 14 : tip === 'set' || tip === 'yapi' || tip === 'es' ? 12 : 8;
+    const g = !dogru ? 1 : sure > sinir ? 2 : 3;
     const sonuc = sonucIsle(k, g, dogru);
     const altEl = $('[data-alt]');
+    if (cumleSoru) cumleAc(dogru, o);
     if (dogru) {
-      if (tip !== 'bosluk' && tip !== 'islev' && tip !== 'yapi') S.settings.tts && oku(k.en);
+      if (tip !== 'bosluk' && tip !== 'islev' && tip !== 'yapi') S.settings.tts && oku(tip === 'cbosluk' ? k.ex.s[2].replace(/ \/ /g, ', ') : k.en);
       const yukseldi = sonuc && sonuc.once > 0 && sonuc.sonra > sonuc.once;
       const metin = (g === 2 ? 'Doğru · biraz düşündün' : 'Doğru') + (yukseldi ? ` · ${sonuc.sonra}. basamak` : '');
       altEl.innerHTML = `<button class="geri-bildirim iyi" data-devam>${SVG.tik}<span>${metin}</span>${yukseldi ? basamakHtml(sonuc.sonra) : ''}</button>`;
@@ -878,21 +942,29 @@ function soruEkran(k, tip) {
       if (anlamVar && !S.ipucu?.sik) {
         S.ipucu = { ...(S.ipucu || {}), sik: 1 }; kaydet();
         $('.kart').insertAdjacentHTML('beforeend', `<p class="kucuk-not ipucu-sik">İpucu: cevaptan sonra şıklara dokunursan anlamları açılır.</p>`);
-      } else OT.zaman = setTimeout(() => { otoGecis = true; devam(); }, baglacSoru ? 2200 : g === 2 || yukseldi ? 1300 : 750);
+      } else if (tip !== 'cbosluk') OT.zaman = setTimeout(() => { otoGecis = true; devam(); }, baglacSoru ? 2200 : tip === 'canlam' ? 2600 : g === 2 || yukseldi ? 1300 : 750);
+      // Boşluk sorusunda kendiliğinden geçilmez: çeviri ve not okunsun
       if (baglacSoru) { $('.kart').insertAdjacentHTML('beforeend', `<div class="ayrac"></div>${baglacBilgi(k)}`); bilgiyeKaydir(); }
+      if (cumleSoru) cumleyeKaydir();
     } else {
       anlamlariAc();
       const ek = baglacSoru ? baglacBilgi(k) :
         tip === 'es' || tip === 'es2' ? `<div class="ipucu"><b lang="en">${kac(k.en)}</b> — ${kac(anlam(k))}</div>${esHtml(k)}` :
         `<div class="ipucu"><b lang="en">${kac(k.en)}</b> — ${kac(anlam(k))}</div>`;
-      $('.kart').insertAdjacentHTML('beforeend', `<div class="ayrac"></div>${ek}`);
-      if (baglacSoru) bilgiyeKaydir();
+      if (!cumleSoru) $('.kart').insertAdjacentHTML('beforeend', `<div class="ayrac"></div>${ek}`);
       devamDugmesi();
+      if (baglacSoru) bilgiyeKaydir();
+      if (cumleSoru) cumleyeKaydir();
       S.settings.tts && tip !== 'yapi' && tip !== 'islev' && oku(k.en);
     }
   };
   dugmeler.forEach((b, i) => b.onclick = () => sec(i));
-  klavye = e => { const n = parseInt(e.key, 10); if (n >= 1 && n <= dugmeler.length) sec(n - 1); else if ((e.key === 'Enter' || e.key === ' ') && $('[data-devam]')) $('[data-devam]').click(); };
+  const harfTus = s.harfli ? (s.harfler || harf).toLowerCase() : '';
+  klavye = e => {
+    let n = parseInt(e.key, 10);
+    if (harfTus && e.key.length === 1 && harfTus.includes(e.key.toLowerCase())) n = harfTus.indexOf(e.key.toLowerCase()) + 1;
+    if (n >= 1 && n <= dugmeler.length) sec(n - 1); else if ((e.key === 'Enter' || e.key === ' ') && $('[data-devam]')) $('[data-devam]').click();
+  };
 }
 
 // Küçük ekranda şıkların altına eklenen bilgi görünür olsun
@@ -907,19 +979,20 @@ function baglacBilgi(k) {
     ${ornek ? `<div class="ornek-kutu" lang="en">${ornek}</div>` : ''}</div>`;
 }
 
-function cevirEkran(k) {
+function cevirEkran(k, cumle = false) {
   calisCerceve(`
     <article class="yuzey kart" data-kart>
       ${kartUst(k, 'hatırlıyor musun?')}
-      <div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>
+      ${cumle ? cumleBlok(k.ex.o[0]) : `<div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>`}
       <div class="ayrac"></div>
-      <div class="anlam bekliyor" data-anlam>Anlamını düşün, sonra dokun.</div>
+      <div class="anlam bekliyor" data-anlam>${cumle ? 'İşaretli kelimenin anlamını düşün, sonra dokun.' : 'Anlamını düşün, sonra dokun.'}</div>
     </article>`,
     `<button class="btn birincil tam" data-goster>Göster</button>`, k.id);
   const goster_ = () => {
     etkilesim();
     $('[data-anlam]').textContent = anlam(k); $('[data-anlam]').classList.remove('bekliyor');
     $('[data-anlam]').insertAdjacentHTML('afterend', ikinciHtml(k) + esHtml(k));
+    if (cumle) $('.cumle-blok').insertAdjacentHTML('afterend', cumleTr(k.ex.o[1]));
     const c = H()[k.id];
     const et = [1, 2, 3, 4].map(g => planla(c, g, Date.now(), false).etiket);
     $('.alt').innerHTML = `<div class="notlar">
@@ -1023,7 +1096,7 @@ function ozetEkran(bitti) {
 function modBilgi(m) {
   const h = hafiza(m), son = gunBasi() + GUN;
   let bas = 0, vade = 0;
-  for (const id in h) { const c = h[id]; if (!KART.has(id) || !basladi(c)) continue; bas++; if (c.due < son) vade++; }
+  for (const id in h) { const c = h[id]; if (!KART.has(id) || !basladi(c) || (m === 'cumle' && !KART.get(id).ex)) continue; bas++; if (c.due < son) vade++; }
   return { bas, vade, hazir: m === 'klasik' || CUMLE_SAY > 0 };
 }
 function modlarEkran() {
@@ -1035,7 +1108,7 @@ function modlarEkran() {
       <span class="mk-ust"><span class="k-ikon">${SVG[m]}</span>${sec ? `<span class="mk-tik">${SVG.tik}</span>` : ''}</span>
       <b>${MODLAR[m].ad}</b>
       <span>${MODLAR[m].aciklama}</span>
-      <span class="mk-say">${b.hazir ? `${sayiTR(b.vade)} tekrar · ${sayiTR(b.bas)} başladı` : 'Hazırlanıyor · cümleler yazılıyor'}</span>
+      <span class="mk-say">${!b.hazir ? 'Hazırlanıyor · cümleler yazılıyor' : m === 'cumle' ? `${sayiTR(b.vade)} tekrar · ${sayiTR(b.bas)}/${sayiTR(CUMLE_SAY)} kelime` : `${sayiTR(b.vade)} tekrar · ${sayiTR(b.bas)} başladı`}</span>
     </button>`; };
   const karo = (t, ikon, alt, kapali) => `<button class="yuzey karo" data-alis="${t}" ${kapali ? 'disabled' : ''}><span class="k-ikon">${ikon}</span><b>${ALISTIRMALAR[t]}</b><span>${alt}</span></button>`;
   app().innerHTML = `

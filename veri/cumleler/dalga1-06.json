@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "2|populate|",
+  "o": {
+   "en": "Few people live in the mountains, but the coast is heavily {populated}.",
+   "tr": "Dağlarda çok az insan yaşıyor, kıyıya ise çok sayıda insan {yerleşmiş}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Archaeological evidence suggests that the fertile river valleys of ancient Mesopotamia were ---- by small farming communities long before the first cities appeared, since the land could feed many people.",
+   "a": "populated",
+   "d": [
+    [
+     "accumulated",
+     "2|accumulate|"
+    ],
+    [
+     "eradicated",
+     "2|eradicate|"
+    ],
+    [
+     "assisted",
+     "2|assist|"
+    ],
+    [
+     "devastated",
+     "2|devastate|"
+    ]
+   ],
+   "tr": "Arkeolojik bulgular, eski Mezopotamya'daki verimli nehir vadilerine ilk kentler ortaya çıkmadan çok önce küçük çiftçi topluluklarının {yerleştiğini} gösteriyor; çünkü bu topraklar pek çok insanı besleyebiliyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|settle|",
+  "o": {
+   "en": "After university, my cousin {settled} in a big city and found her first job.",
+   "tr": "Kuzenim üniversiteden sonra büyük bir şehre {yerleşti} ve ilk işini buldu.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Many of the Irish families who left their homeland during the famine of the 1840s eventually ---- in the industrial cities of Britain and North America, where they could find steady work.",
+   "a": "settled",
+   "d": [
+    [
+     "climbed",
+     "2|climb|"
+    ],
+    [
+     "negotiated",
+     "2|negotiate|"
+    ],
+    [
+     "cultivated",
+     "2|cultivate|"
+    ],
+    [
+     "rejected",
+     "2|reject|"
+    ]
+   ],
+   "tr": "1840'lardaki kıtlık sırasında yurtlarını terk eden İrlandalı ailelerin birçoğu, sonunda düzenli iş bulabilecekleri Britanya ve Kuzey Amerika sanayi kentlerine {yerleşti}.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|experience|",
+  "o": {
+   "en": "Many students {experience} stress before their final exams.",
+   "tr": "Pek çok öğrenci final sınavlarından önce stres {yaşar}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Economic historians point out that most Western European countries ---- a long period of rapid growth after the Second World War, as rebuilding created jobs and wages rose steadily.",
+   "a": "experienced",
+   "d": [
+    [
+     "examined",
+     "2|examine|"
+    ],
+    [
+     "protected",
+     "2|protect|"
+    ],
+    [
+     "accompanied",
+     "2|accompany|"
+    ],
+    [
+     "designed",
+     "2|design|"
+    ]
+   ],
+   "tr": "İktisat tarihçilerinin belirttiğine göre Batı Avrupa ülkelerinin çoğu, İkinci Dünya Savaşı'ndan sonra uzun süren hızlı bir büyüme dönemi {yaşadı}; çünkü yeniden yapılanma iş olanakları yarattı ve ücretler istikrarlı biçimde yükseldi.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|face|",
+  "o": {
+   "en": "Small shops {face} serious problems when a big supermarket opens nearby.",
+   "tr": "Yakınlarda büyük bir süpermarket açılınca küçük dükkânlar ciddi sorunlarla {karşı karşıya kalır}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Refugee children who arrive in a new country without speaking its language often ---- serious difficulties at school, since they must learn new subjects and a new language at the same time.",
+   "a": "face",
+   "d": [
+    [
+     "threaten",
+     "2|threaten|"
+    ],
+    [
+     "support",
+     "2|support|"
+    ],
+    [
+     "facilitate",
+     "2|facilitate|"
+    ],
+    [
+     "emphasise",
+     "2|emphasise|"
+    ]
+   ],
+   "tr": "Yeni bir ülkeye o ülkenin dilini bilmeden gelen mülteci çocuklar, okulda çoğu zaman ciddi güçlüklerle {karşı karşıya kalır}; çünkü hem yeni dersleri hem de yeni bir dili aynı anda öğrenmek zorundadırlar.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|bear|",
+  "o": {
+   "en": "She couldn't {bear} the noise of the city, so she moved to a village.",
+   "tr": "Şehrin gürültüsüne {dayanamadı}, bu yüzden bir köye taşındı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Historical reports describe how many factory workers in nineteenth-century Britain, who laboured for long hours in hot and dusty rooms, could no longer ---- such harsh conditions and began to join trade unions.",
+   "a": "bear",
+   "d": [
+    [
+     "like",
+     "2|like|"
+    ],
+    [
+     "acknowledge",
+     "2|acknowledge|"
+    ],
+    [
+     "implement",
+     "2|implement|"
+    ],
+    [
+     "generate",
+     "2|generate|"
+    ]
+   ],
+   "tr": "Tarihsel raporlar, on dokuzuncu yüzyıl Britanya'sında sıcak ve tozlu odalarda uzun saatler çalışan pek çok fabrika işçisinin bu ağır koşullara artık {dayanamadığını} ve sendikalara katılmaya başladığını anlatır.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|stand|",
+  "o": {
+   "en": "My brother can't {stand} waiting in long queues at the bank.",
+   "tr": "Kardeşim bankada uzun kuyruklarda beklemeye {tahammül edemez}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Psychologists have found that people with a strong need for control often cannot ---- uncertainty, so they tend to check the news repeatedly or plan every detail of their day.",
+   "a": "stand",
+   "d": [
+    [
+     "administer",
+     "2|administer|"
+    ],
+    [
+     "classify",
+     "2|classify|"
+    ],
+    [
+     "undertake",
+     "2|undertake|"
+    ],
+    [
+     "reinforce",
+     "2|reinforce|"
+    ]
+   ],
+   "tr": "Psikologlar, güçlü bir kontrol ihtiyacı duyan kişilerin çoğu zaman belirsizliğe {tahammül edemediğini}, bu yüzden haberleri tekrar tekrar kontrol etme ya da günlerinin her ayrıntısını planlama eğiliminde olduklarını saptamıştır.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|withstand|",
+  "o": {
+   "en": "The old wooden bridge could not {withstand} the strong winds and fell into the river.",
+   "tr": "Eski ahşap köprü şiddetli rüzgâra {dayanamadı} ve nehre çöktü.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Historians note that several medieval city-states in northern Italy managed to ---- pressure from larger neighbouring powers, partly because their trade wealth allowed them to build strong city walls.",
+   "a": "withstand",
+   "d": [
+    [
+     "obey",
+     "2|obey|"
+    ],
+    [
+     "recruit",
+     "2|recruit|"
+    ],
+    [
+     "govern",
+     "2|govern|"
+    ],
+    [
+     "symbolise",
+     "2|symbolise|"
+    ]
+   ],
+   "tr": "Tarihçilerin belirttiğine göre kuzey İtalya'daki bazı Orta Çağ kent devletleri, daha büyük komşu güçlerin baskısına {karşı koymayı} başardı; bunda, ticaretten gelen zenginlikleri sayesinde sağlam surlar yaptırabilmelerinin de payı vardı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|lead|",
+  "o": {
+   "en": "The oldest woman in the village {led} the meeting, and everyone listened to her.",
+   "tr": "Toplantıyı köyün en yaşlı kadını {yönetti} ve herkes onu dinledi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In several European countries, educated middle-class women ---- the long campaign for the right to vote, organising petitions, public meetings and peaceful marches for decades before it was finally won.",
+   "a": "led",
+   "d": [
+    [
+     "needed",
+     "2|need|"
+    ],
+    [
+     "believed",
+     "2|believe|"
+    ],
+    [
+     "achieved",
+     "2|achieve|"
+    ],
+    [
+     "knew",
+     "2|know|"
+    ]
+   ],
+   "tr": "Birçok Avrupa ülkesinde oy hakkı için yürütülen uzun kampanyayı eğitimli orta sınıf kadınlar {yönetti}; bu hak sonunda kazanılana dek onlarca yıl boyunca dilekçeler, halk toplantıları ve barışçıl yürüyüşler düzenlediler.",
+   "konu": "siyaset"
+  },
+  "not": "lead'in geçmiş zamanı led'dir. Bu kartta 'yönetmek, önderlik etmek' anlamındadır; 'yol açmak' anlamında lead to kullanılır."
+ },
+ {
+  "id": "2|tolerate|",
+  "o": {
+   "en": "Our teacher does not {tolerate} talking during exams.",
+   "tr": "Öğretmenimiz sınav sırasında konuşulmasını {hoş görmez}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Research on workplace culture suggests that employees are more likely to report mistakes openly when managers ---- occasional errors instead of punishing every small failure.",
+   "a": "tolerate",
+   "d": [
+    [
+     "dispute",
+     "2|dispute|"
+    ],
+    [
+     "admire",
+     "2|admire|"
+    ],
+    [
+     "prohibit",
+     "2|prohibit|"
+    ],
+    [
+     "recommend",
+     "2|recommend|"
+    ]
+   ],
+   "tr": "İşyeri kültürü üzerine yapılan araştırmalar, yöneticiler her küçük başarısızlığı cezalandırmak yerine ara sıra yapılan hataları {hoş gördüğünde} çalışanların yanlışlarını daha açık bir biçimde bildirdiğini gösteriyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|endure|",
+  "o": {
+   "en": "The refugees {endured} many hardships on their long journey.",
+   "tr": "Mülteciler uzun yolculukları boyunca pek çok zorluğa {göğüs gerdi}.",
+   "konu": "göç"
+  },
+  "s": {
+   "en": "Many families who ---- years of poverty and hunger during the Great Depression of the 1930s later recalled that neighbours shared food and helped one another to get through hard times.",
+   "a": "endured",
+   "d": [
+    [
+     "solved",
+     "2|solve|"
+    ],
+    [
+     "fostered",
+     "2|foster|"
+    ],
+    [
+     "employed",
+     "2|employ|"
+    ],
+    [
+     "defined",
+     "2|define|"
+    ]
+   ],
+   "tr": "1930'lardaki Büyük Buhran sırasında yıllarca yoksulluğa ve açlığa {göğüs geren} pek çok aile, sonraki yıllarda komşuların yiyeceklerini paylaştığını ve zor günleri atlatmak için birbirlerine yardım ettiğini anlattı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|survive|",
+  "o": {
+   "en": "Few plants can {survive} in the hot, dry desert.",
+   "tr": "Sıcak ve kurak çölde çok az bitki {hayatta kalabilir}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Anthropologists have described how detailed knowledge of animal behaviour and weather patterns allowed Arctic hunting communities to ---- long, dark winters in one of the harshest environments on Earth.",
+   "a": "survive",
+   "d": [
+    [
+     "choose",
+     "2|choose|"
+    ],
+    [
+     "damage",
+     "2|damage|"
+    ],
+    [
+     "represent",
+     "2|represent|"
+    ],
+    [
+     "stimulate",
+     "2|stimulate|"
+    ]
+   ],
+   "tr": "Antropologlar, hayvan davranışları ve hava koşullarıyla ilgili ayrıntılı bilginin, Arktik bölgedeki avcı toplulukların yeryüzünün en zorlu ortamlarından birinde uzun ve karanlık kışlar boyunca {hayatta kalmasını} nasıl sağladığını anlatmıştır.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|need|",
+  "o": {
+   "en": "Young children {need} a lot of sleep to grow and learn well.",
+   "tr": "Küçük çocuklar sağlıklı büyümek ve iyi öğrenmek için bol uykuya {ihtiyaç duyar}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "A recent report on ageing populations warns that, as life expectancy rises, a growing number of elderly people will ---- daily care that their families can no longer provide on their own.",
+   "a": "need",
+   "d": [
+    [
+     "cause",
+     "2|cause|"
+    ],
+    [
+     "develop",
+     "2|develop|"
+    ],
+    [
+     "show",
+     "2|show|"
+    ],
+    [
+     "bring",
+     "2|bring|"
+    ]
+   ],
+   "tr": "Yaşlanan nüfuslar üzerine hazırlanan yeni bir rapor, ortalama yaşam süresi uzadıkça giderek daha fazla yaşlının, ailelerinin artık tek başına karşılayamayacağı günlük bakıma {ihtiyaç duyacağı} konusunda uyarıyor.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|start|",
+  "o": {
+   "en": "After months of searching, my uncle finally {started} a new job at the port.",
+   "tr": "Aylarca aradıktan sonra amcam sonunda limanda yeni bir işe {başladı}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Historians generally agree that the Industrial Revolution ---- in Britain in the second half of the eighteenth century, when new machines changed the way textiles were produced, and later spread across Europe.",
+   "a": "started",
+   "d": [
+    [
+     "resulted",
+     "2|result|"
+    ],
+    [
+     "contributed",
+     "2|contribute|"
+    ],
+    [
+     "tended",
+     "2|tend|"
+    ],
+    [
+     "proved",
+     "2|prove|"
+    ]
+   ],
+   "tr": "Tarihçiler, Sanayi Devrimi'nin on sekizinci yüzyılın ikinci yarısında, yeni makinelerin tekstil üretim biçimini değiştirdiği dönemde Britanya'da {başladığı} ve daha sonra Avrupa'ya yayıldığı konusunda genel olarak hemfikirdir.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|begin|",
+  "o": {
+   "en": "The concert {began} late because the singer's train was delayed.",
+   "tr": "Şarkıcının treni rötar yaptığı için konser geç {başladı}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "In many developing countries, the mass movement of young people from villages to large cities ---- in the decades after the Second World War, when new factories offered better-paid jobs.",
+   "a": "began",
+   "d": [
+    [
+     "triggered",
+     "2|trigger|"
+    ],
+    [
+     "prevented",
+     "2|prevent|"
+    ],
+    [
+     "maintained",
+     "2|maintain|"
+    ],
+    [
+     "promoted",
+     "2|promote|"
+    ]
+   ],
+   "tr": "Pek çok gelişmekte olan ülkede gençlerin köylerden büyük şehirlere kitlesel göçü, yeni fabrikaların daha iyi ücretli işler sunduğu İkinci Dünya Savaşı sonrasındaki on yıllarda {başladı}.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|initiate|",
+  "o": {
+   "en": "Two teachers {initiated} a recycling project, and soon the whole school joined in.",
+   "tr": "İki öğretmen bir geri dönüşüm projesi {başlattı} ve kısa sürede bütün okul projeye katıldı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In the late nineteenth century, the Japanese government ---- a wide range of reforms in education and industry, hoping to turn the country into a modern state able to compete with Western powers.",
+   "a": "initiated",
+   "d": [
+    [
+     "eradicated",
+     "2|eradicate|"
+    ],
+    [
+     "accumulated",
+     "2|accumulate|"
+    ],
+    [
+     "distorted",
+     "2|distort|"
+    ],
+    [
+     "depicted",
+     "2|depict|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılın sonlarında Japon hükümeti, ülkeyi Batılı güçlerle rekabet edebilecek modern bir devlete dönüştürmeyi umarak eğitim ve sanayi alanlarında çok çeşitli reformlar {başlattı}.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|launch|",
+  "o": {
+   "en": "Our town {launched} a free bus service for students last month.",
+   "tr": "Kasabamız geçen ay öğrenciler için ücretsiz bir otobüs hizmeti {başlattı}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "In response to growing concern about children's reading skills, the government ---- a nationwide campaign that encouraged parents to read aloud to their children every evening.",
+   "a": "launched",
+   "d": [
+    [
+     "purchased",
+     "2|purchase|"
+    ],
+    [
+     "specified",
+     "2|specify|"
+    ],
+    [
+     "devastated",
+     "2|devastate|"
+    ],
+    [
+     "admitted",
+     "2|admit|"
+    ]
+   ],
+   "tr": "Çocukların okuma becerileriyle ilgili artan kaygılar üzerine hükümet, anne babaları her akşam çocuklarına sesli kitap okumaya teşvik eden ülke çapında bir kampanya {başlattı}.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|introduce|",
+  "o": {
+   "en": "At the party, Sara {introduced} me to her parents and her brother.",
+   "tr": "Sara partide beni anne babasıyla ve erkek kardeşiyle {tanıştırdı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Merchants who traded with the Ottoman Empire ---- many Europeans to coffee in the seventeenth century, and coffee houses soon became popular places for reading newspapers and exchanging ideas.",
+   "a": "introduced",
+   "d": [
+    [
+     "explained",
+     "2|explain|"
+    ],
+    [
+     "joined",
+     "2|join|"
+    ],
+    [
+     "controlled",
+     "2|control|"
+    ],
+    [
+     "applied",
+     "2|apply|"
+    ]
+   ],
+   "tr": "Osmanlı İmparatorluğu ile ticaret yapan tüccarlar on yedinci yüzyılda pek çok Avrupalıyı kahveyle {tanıştırdı}; kahvehaneler de kısa sürede gazete okunan ve fikir alışverişi yapılan gözde mekânlara dönüştü.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|argue|",
+  "o": {
+   "en": "My neighbours often {argue} loudly about where to park their cars.",
+   "tr": "Komşularım arabalarını nereye park edecekleri konusunda sık sık yüksek sesle {tartışır}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Studies of family life have found that couples who ---- frequently about money tend to report lower satisfaction with their relationship, even when their household income is relatively high.",
+   "a": "argue",
+   "d": [
+    [
+     "benefit",
+     "2|benefit|"
+    ],
+    [
+     "demonstrate",
+     "2|demonstrate|"
+    ],
+    [
+     "remember",
+     "2|remember|"
+    ],
+    [
+     "investigate",
+     "2|investigate|"
+    ]
+   ],
+   "tr": "Aile yaşamı üzerine yapılan araştırmalar, para konusunda sık sık {tartışan} çiftlerin, hane gelirleri görece yüksek olsa bile ilişkilerinden daha az memnun olduklarını söyleme eğiliminde olduğunu ortaya koymuştur.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|dispute|",
+  "o": {
+   "en": "The player {disputed} the referee's decision, but the goal still counted.",
+   "tr": "Oyuncu hakemin kararına {itiraz etti} ama gol yine de geçerli sayıldı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Although an earlier theory blaming a foreign invasion was popular for decades, few historians now ---- the evidence that the ancient city was abandoned because of a long drought.",
+   "a": "dispute",
+   "d": [
+    [
+     "recommend",
+     "2|recommend|"
+    ],
+    [
+     "admire",
+     "2|admire|"
+    ],
+    [
+     "manipulate",
+     "2|manipulate|"
+    ],
+    [
+     "distinguish",
+     "2|distinguish|"
+    ]
+   ],
+   "tr": "Bir dış istilayı sorumlu tutan eski bir kuram onlarca yıl boyunca rağbet görmüş olsa da antik kentin uzun süren bir kuraklık yüzünden terk edildiğini gösteren kanıtlara bugün {itiraz eden} tarihçi pek azdır.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|quarrel|",
+  "o": {
+   "en": "The two brothers {quarrelled} over the last piece of cake.",
+   "tr": "İki kardeş son dilim pasta yüzünden {kavga etti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Old court records from rural Europe show that neighbouring farmers often ---- bitterly over the exact boundaries of their fields, and some of these conflicts went on for generations.",
+   "a": "quarrelled",
+   "d": [
+    [
+     "pondered",
+     "2|ponder|"
+    ],
+    [
+     "resided",
+     "2|reside|"
+    ],
+    [
+     "recalled",
+     "2|recall|"
+    ],
+    [
+     "supervised",
+     "2|supervise|"
+    ]
+   ],
+   "tr": "Kırsal Avrupa'ya ait eski mahkeme kayıtları, komşu çiftçilerin tarla sınırlarının tam olarak nereden geçtiği konusunda sık sık kıyasıya {kavga ettiğini} ve bu çatışmaların bazılarının kuşaklar boyu sürdüğünü gösteriyor.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|negotiate|",
+  "o": {
+   "en": "The two companies {negotiated} for weeks before they signed the deal.",
+   "tr": "İki şirket anlaşmayı imzalamadan önce haftalarca {müzakere etti}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Diplomats from the two countries spent several months ---- the terms of the peace agreement, with each side gradually giving up some of its demands in order to reach a compromise.",
+   "a": "negotiating",
+   "d": [
+    [
+     "cancelling",
+     "2|cancel|"
+    ],
+    [
+     "refuting",
+     "2|refute|"
+    ],
+    [
+     "evading",
+     "2|evade|"
+    ],
+    [
+     "interrupting",
+     "2|interrupt|"
+    ]
+   ],
+   "tr": "İki ülkenin diplomatları barış anlaşmasının koşullarını birkaç ay boyunca {müzakere etti}; taraflar uzlaşmaya varmak için taleplerinin bir kısmından adım adım vazgeçti.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|discuss|",
+  "o": {
+   "en": "In our book club, we {discuss} one novel every month.",
+   "tr": "Kitap kulübümüzde her ay bir romanı {tartışıyoruz}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "At a public meeting organised by the local council, residents ---- the plan to build a motorway near the town, and most of them expressed serious concerns about noise and air pollution.",
+   "a": "discussed",
+   "d": [
+    [
+     "controlled",
+     "2|control|"
+    ],
+    [
+     "operated",
+     "2|operate|"
+    ],
+    [
+     "joined",
+     "2|join|"
+    ],
+    [
+     "served",
+     "2|serve|"
+    ]
+   ],
+   "tr": "Belediyenin düzenlediği halka açık bir toplantıda kasaba halkı, kasabanın yakınına otoyol yapılması planını {görüştü}; çoğu, gürültü ve hava kirliliği konusundaki ciddi kaygılarını dile getirdi.",
+   "konu": "kent"
+  },
+  "not": "discuss doğrudan nesne alır: 'discussed the plan'. 'discuss about' yanlıştır; 'talk about' ya da 'have a discussion about' denir."
+ },
+ {
+  "id": "2|debate|",
+  "o": {
+   "en": "In class, the students {debated} whether homework should be banned.",
+   "tr": "Öğrenciler derste ödevin yasaklanıp yasaklanmaması gerektiğini {tartıştı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "The question of whether human beings are naturally selfish or cooperative has been ---- by philosophers for centuries, and it remains unresolved because evidence can be found to support both views.",
+   "a": "debated",
+   "d": [
+    [
+     "asserted",
+     "2|assert|"
+    ],
+    [
+     "denied",
+     "2|deny|"
+    ],
+    [
+     "discarded",
+     "2|discard|"
+    ],
+    [
+     "undermined",
+     "2|undermine|"
+    ]
+   ],
+   "tr": "İnsanın doğası gereği bencil mi yoksa iş birliğine yatkın mı olduğu sorusu yüzyıllardır filozoflar tarafından {tartışılıyor}; her iki görüşü destekleyen kanıtlar da bulunabildiği için soru hâlâ yanıtsız duruyor.",
+   "konu": "felsefe"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|bargain|",
+  "o": {
+   "en": "When I bought my first car, I {bargained} with the seller for an hour.",
+   "tr": "İlk arabamı alırken satıcıyla bir saat boyunca {pazarlık yaptım}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Labour historians have shown that, once factory workers were organised in unions, they could ---- with employers over wages and working hours far more effectively than as individuals.",
+   "a": "bargain",
+   "d": [
+    [
+     "afford",
+     "2|afford|"
+    ],
+    [
+     "withdraw",
+     "2|withdraw|"
+    ],
+    [
+     "prosper",
+     "2|prosper|"
+    ],
+    [
+     "adhere",
+     "2|adhere|"
+    ]
+   ],
+   "tr": "Emek tarihçileri, fabrika işçilerinin sendikalarda örgütlendikten sonra ücretler ve çalışma saatleri konusunda işverenlerle, tek başlarına olduklarından çok daha etkili biçimde {pazarlık yapabildiğini} göstermiştir.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|offer|",
+  "o": {
+   "en": "My neighbour {offered} to carry my heavy bags up the stairs.",
+   "tr": "Komşum ağır çantalarımı merdivenlerden yukarı taşımayı {teklif etti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "A growing number of employers now ---- flexible working hours to parents of young children, hoping to keep experienced staff who might otherwise leave their jobs.",
+   "a": "offer",
+   "d": [
+    [
+     "claim",
+     "2|claim|"
+    ],
+    [
+     "describe",
+     "2|describe|"
+    ],
+    [
+     "accept",
+     "2|accept|"
+    ],
+    [
+     "maintain",
+     "2|maintain|"
+    ]
+   ],
+   "tr": "Giderek daha fazla işveren, aksi hâlde işten ayrılabilecek deneyimli çalışanlarını kaybetmemek umuduyla küçük çocuğu olan ebeveynlere esnek çalışma saatleri {sunuyor}.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|propose|",
+  "o": {
+   "en": "At the meeting, my colleague {proposed} a new plan to save money.",
+   "tr": "İş arkadaşım toplantıda para tasarrufu için yeni bir plan {önerdi}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Economists who ---- a national minimum wage in the early twentieth century argued that it would reduce poverty without causing large job losses, although many employers strongly disagreed.",
+   "a": "proposed",
+   "d": [
+    [
+     "opposed",
+     "2|oppose|"
+    ],
+    [
+     "eliminated",
+     "2|eliminate|"
+    ],
+    [
+     "obtained",
+     "2|obtain|"
+    ],
+    [
+     "supposed",
+     "2|suppose|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın başlarında ulusal bir asgari ücret {öneren} iktisatçılar, bunun büyük iş kayıplarına yol açmadan yoksulluğu azaltacağını savundu; ancak pek çok işveren bu görüşe kesinlikle karşı çıktı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|suggest|",
+  "o": {
+   "en": "The waiter {suggested} the fish soup, and it was delicious.",
+   "tr": "Garson balık çorbasını {önerdi}; gerçekten çok lezzetliydi.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In its final report, the education committee ---- providing free lunches for all primary school pupils, arguing that a healthy meal would help children concentrate better in class.",
+   "a": "suggested",
+   "d": [
+    [
+     "achieved",
+     "2|achieve|"
+    ],
+    [
+     "compared",
+     "2|compare|"
+    ],
+    [
+     "understood",
+     "2|understand|"
+    ],
+    [
+     "affected",
+     "2|affect|"
+    ]
+   ],
+   "tr": "Eğitim komisyonu, nihai raporunda tüm ilkokul öğrencilerine ücretsiz öğle yemeği verilmesini {önerdi}; sağlıklı bir öğünün çocukların derste daha iyi odaklanmasına yardımcı olacağını savundu.",
+   "konu": "eğitim"
+  },
+  "not": "suggest'ten sonra fiil -ing ya da that cümlesiyle gelir: 'suggested providing…'. 'suggested them to provide' yanlıştır; bu kalıp advise'da olur."
+ },
+ {
+  "id": "2|recommend|",
+  "o": {
+   "en": "My teacher {recommended} this dictionary because it has clear examples.",
+   "tr": "Öğretmenim açık örnekleri olduğu için bu sözlüğü {tavsiye etti}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "After reviewing studies on sleep and learning, the panel ---- that secondary schools start lessons later in the morning, since teenagers who sleep longer tend to do better in exams.",
+   "a": "recommended",
+   "d": [
+    [
+     "disputed",
+     "2|dispute|"
+    ],
+    [
+     "tolerated",
+     "2|tolerate|"
+    ],
+    [
+     "tackled",
+     "2|tackle|"
+    ],
+    [
+     "modified",
+     "2|modify|"
+    ]
+   ],
+   "tr": "Uyku ve öğrenme üzerine yapılmış araştırmaları inceleyen kurul, daha uzun uyuyan gençlerin sınavlarda daha başarılı olma eğiliminde olması nedeniyle ortaöğretim okullarında derslerin sabah daha geç başlamasını {tavsiye etti}.",
+   "konu": "psikoloji"
+  },
+  "not": "recommend that + yalın fiil: 'that the school start' (starts değil). recommend + -ing de olur: 'recommended starting later'."
+ },
+ {
+  "id": "2|advise|",
+  "o": {
+   "en": "The teacher {advised} us to read the questions carefully before answering.",
+   "tr": "Öğretmen, cevap vermeden önce soruları dikkatle okumamızı {öğütledi}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Financial experts generally ---- young workers to start saving for retirement as early as possible, since even small regular amounts can grow considerably over several decades.",
+   "a": "advise",
+   "d": [
+    [
+     "refuse",
+     "2|refuse|"
+    ],
+    [
+     "reject",
+     "2|reject|"
+    ],
+    [
+     "interrupt",
+     "2|interrupt|"
+    ],
+    [
+     "cancel",
+     "2|cancel|"
+    ]
+   ],
+   "tr": "Finans uzmanları genç çalışanlara genellikle emeklilik için olabildiğince erken birikim yapmaya başlamalarını {tavsiye eder}; çünkü küçük ama düzenli tutarlar bile birkaç on yılda önemli ölçüde büyüyebilir.",
+   "konu": "ekonomi"
+  },
+  "not": "advise sb to do: 'birine bir şeyi yapmasını tavsiye etmek'. Fiil advise (s ile), isim advice (c ile)."
+ },
+ {
+  "id": "2|show|",
+  "o": {
+   "en": "Can you {show} me the way to the train station?",
+   "tr": "Bana tren istasyonunun yolunu {gösterebilir misiniz}?",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Census data from the early twentieth century ---- a steady rise in the number of women working in offices and shops, as typing and telephone work became more common.",
+   "a": "show",
+   "d": [
+    [
+     "produce",
+     "2|produce|"
+    ],
+    [
+     "achieve",
+     "2|achieve|"
+    ],
+    [
+     "improve",
+     "2|improve|"
+    ],
+    [
+     "keep",
+     "2|keep|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın başlarına ait nüfus sayımı verileri, daktilo ve telefon işleri yaygınlaştıkça bürolarda ve mağazalarda çalışan kadınların sayısında istikrarlı bir artış olduğunu {gösteriyor}.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|signify|",
+  "o": {
+   "en": "In most countries, nodding your head {signifies} agreement.",
+   "tr": "Çoğu ülkede başı aşağı yukarı sallamak onay {anlamına gelir}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Sociologists caution that a fall in the number of reported crimes does not always ---- a real decline in crime, as it may simply reflect a growing unwillingness among victims to contact the police.",
+   "a": "signify",
+   "d": [
+    [
+     "acquire",
+     "2|acquire|"
+    ],
+    [
+     "detect",
+     "2|detect|"
+    ],
+    [
+     "lessen",
+     "2|lessen|"
+    ],
+    [
+     "assess",
+     "2|assess|"
+    ]
+   ],
+   "tr": "Sosyologlar, bildirilen suç sayısındaki bir düşüşün her zaman suçta gerçek bir azalma {anlamına gelmediği} konusunda uyarıyor; çünkü bu düşüş yalnızca mağdurların polise başvurmaya giderek daha az istekli olduğunu yansıtıyor olabilir.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|present|",
+  "o": {
+   "en": "Each student will {present} a short project to the class on Friday.",
+   "tr": "Her öğrenci cuma günü sınıfa kısa bir proje {sunacak}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "After a two-year study of housing conditions in poor neighbourhoods, the researchers ---- their findings to a parliamentary committee, which later used them to design new social housing policies.",
+   "a": "presented",
+   "d": [
+    [
+     "compared",
+     "2|compare|"
+    ],
+    [
+     "created",
+     "2|create|"
+    ],
+    [
+     "required",
+     "2|require|"
+    ],
+    [
+     "established",
+     "2|establish|"
+    ]
+   ],
+   "tr": "Yoksul mahallelerdeki konut koşullarını iki yıl boyunca inceleyen araştırmacılar bulgularını bir meclis komisyonuna {sundu}; komisyon da daha sonra bu bulgulardan yararlanarak yeni sosyal konut politikaları oluşturdu.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|think|",
+  "o": {
+   "en": "My grandfather sits quietly by the window when he wants to {think}.",
+   "tr": "Büyükbabam {düşünmek} istediğinde pencerenin önünde sessizce oturur.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many educational researchers argue that schools should teach pupils to ---- critically and independently instead of simply memorising facts that they will forget soon after their exams.",
+   "a": "think",
+   "d": [
+    [
+     "become",
+     "2|become|"
+    ],
+    [
+     "know",
+     "2|know|"
+    ],
+    [
+     "occur",
+     "2|occur|"
+    ],
+    [
+     "cause",
+     "2|cause|"
+    ]
+   ],
+   "tr": "Pek çok eğitim araştırmacısı, okulların öğrencilere sınavdan kısa süre sonra unutacakları bilgileri ezberlemeyi değil, eleştirel ve bağımsız {düşünmeyi} öğretmesi gerektiğini savunuyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|feel|",
+  "o": {
+   "en": "I always {feel} nervous before I speak in front of the class.",
+   "tr": "Sınıfın önünde konuşmadan önce kendimi hep gergin {hissederim}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Surveys of older people living alone in large cities indicate that many of them ---- lonely and isolated, especially when they have no family nearby and few chances to meet their neighbours.",
+   "a": "feel",
+   "d": [
+    [
+     "want",
+     "2|want|"
+    ],
+    [
+     "tend",
+     "2|tend|"
+    ],
+    [
+     "accept",
+     "2|accept|"
+    ],
+    [
+     "maintain",
+     "2|maintain|"
+    ]
+   ],
+   "tr": "Büyük şehirlerde tek başına yaşayan yaşlılarla yapılan anketler, özellikle yakınlarında aileleri olmadığında ve komşularıyla görüşme fırsatları az olduğunda pek çoğunun kendini yalnız ve dünyadan kopmuş {hissettiğini} gösteriyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|ponder|",
+  "o": {
+   "en": "She sat by the sea and {pondered} what to do with her life.",
+   "tr": "Deniz kenarına oturdu ve hayatıyla ne yapacağını {derin derin düşündü}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "In the private notebooks later published as the Meditations, the Roman emperor Marcus Aurelius ---- questions of duty, death and self-control during long military campaigns.",
+   "a": "pondered",
+   "d": [
+    [
+     "supervised",
+     "2|supervise|"
+    ],
+    [
+     "financed",
+     "2|finance|"
+    ],
+    [
+     "demolished",
+     "2|demolish|"
+    ],
+    [
+     "suspended",
+     "2|suspend|"
+    ]
+   ],
+   "tr": "Roma imparatoru Marcus Aurelius, sonradan Kendime Düşünceler adıyla yayımlanan kişisel notlarında, uzun askerî seferler sırasında görev, ölüm ve öz denetim üzerine {derinlemesine düşündü}.",
+   "konu": "felsefe"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|consider|",
+  "o": {
+   "en": "Before choosing a university, students should {consider} the cost of living.",
+   "tr": "Öğrenciler üniversite seçmeden önce yaşam maliyetini {dikkate almalı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Urban planners who fail to ---- the needs of elderly and disabled residents often design streets and public buildings that these groups find difficult to use safely.",
+   "a": "consider",
+   "d": [
+    [
+     "require",
+     "2|require|"
+    ],
+    [
+     "encourage",
+     "2|encourage|"
+    ],
+    [
+     "allow",
+     "2|allow|"
+    ],
+    [
+     "involve",
+     "2|involve|"
+    ]
+   ],
+   "tr": "Yaşlı ve engelli sakinlerin ihtiyaçlarını {dikkate almayan} şehir plancıları, çoğu zaman bu grupların güvenle kullanmakta zorlandığı sokaklar ve kamu binaları tasarlar.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|regard|",
+  "o": {
+   "en": "Many people {regard} their pets as members of the family.",
+   "tr": "Pek çok insan evcil hayvanını ailesinin bir üyesi olarak {görür}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "The printing press, which allowed books to be produced quickly and cheaply, is widely ---- as one of the most important inventions in the history of European culture.",
+   "a": "regarded",
+   "d": [
+    [
+     "associated",
+     "2|associate|"
+    ],
+    [
+     "enhanced",
+     "2|enhance|"
+    ],
+    [
+     "based",
+     "2|base|"
+    ],
+    [
+     "related",
+     "2|relate|"
+    ]
+   ],
+   "tr": "Kitapların hızlı ve ucuz biçimde üretilmesini sağlayan matbaa, genel olarak Avrupa kültür tarihinin en önemli icatlarından biri olarak {kabul edilir}.",
+   "konu": "tarih"
+  },
+  "not": "regard X as Y: 'X'i Y olarak görmek'; bu anlamda as gerekir. associated ise with, related to, based on ile kullanılır."
+ },
+ {
+  "id": "2|view|",
+  "o": {
+   "en": "Young and old people often {view} social media very differently.",
+   "tr": "Gençlerle yaşlılar sosyal medyayı çoğu zaman çok farklı {değerlendirir}.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "In the early twentieth century, newly arrived immigrants in many industrial cities were often ---- as a threat by local workers, who feared that the newcomers would accept lower wages.",
+   "a": "viewed",
+   "d": [
+    [
+     "trained",
+     "2|train|"
+    ],
+    [
+     "explored",
+     "2|explore|"
+    ],
+    [
+     "exhibited",
+     "2|exhibit|"
+    ],
+    [
+     "assumed",
+     "2|assume|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın başlarında pek çok sanayi kentine yeni gelen göçmenler, onların daha düşük ücretlere razı olacağından korkan yerel işçiler tarafından çoğu zaman bir tehdit olarak {görülüyordu}.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|stop|",
+  "o": {
+   "en": "The police {stopped} the traffic so the children could cross the road.",
+   "tr": "Çocuklar karşıya geçebilsin diye polis trafiği {durdurdu}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "A series of laws passed in nineteenth-century Britain gradually ---- factory and mine owners from employing very young children, who had often worked long hours in dangerous conditions.",
+   "a": "stopped",
+   "d": [
+    [
+     "induced",
+     "2|induce|"
+    ],
+    [
+     "managed",
+     "2|manage|"
+    ],
+    [
+     "reported",
+     "2|report|"
+    ],
+    [
+     "tested",
+     "2|test|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda Britanya'da çıkarılan bir dizi yasa, fabrika ve maden sahiplerinin, çoğu zaman tehlikeli koşullarda uzun saatler çalıştırılan çok küçük çocukları işe almasını giderek {engelledi}.",
+   "konu": "hukuk"
+  },
+  "not": "stop sb from doing: 'birini bir şeyi yapmaktan alıkoymak'. stop doing 'bırakmak', stop to do 'bir şey yapmak için durmak' demektir."
+ },
+ {
+  "id": "2|bring|",
+  "o": {
+   "en": "Please {bring} a photo of your family to class tomorrow.",
+   "tr": "Lütfen yarın derse ailenizin bir fotoğrafını {getirin}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Italian migrants who arrived in Argentina around 1900 ---- their cooking traditions with them, which partly explains why pizza and pasta remain so popular in Buenos Aires today.",
+   "a": "brought",
+   "d": [
+    [
+     "achieved",
+     "2|achieve|"
+    ],
+    [
+     "produced",
+     "2|produce|"
+    ],
+    [
+     "increased",
+     "2|increase|"
+    ],
+    [
+     "needed",
+     "2|need|"
+    ]
+   ],
+   "tr": "1900 dolaylarında Arjantin'e gelen İtalyan göçmenler mutfak geleneklerini de beraberlerinde {getirdi}; pizza ve makarnanın Buenos Aires'te bugün hâlâ bu kadar sevilmesinin bir nedeni de budur.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|cease|",
+  "o": {
+   "en": "The rain finally {ceased}, and the children ran outside to play.",
+   "tr": "Yağmur sonunda {durdu} ve çocuklar oynamak için dışarı koştu.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The Holy Roman Empire, which had loosely linked hundreds of small states in central Europe for centuries, finally ---- to exist in 1806 after a series of defeats by Napoleon's armies.",
+   "a": "ceased",
+   "d": [
+    [
+     "diminished",
+     "2|diminish|"
+    ],
+    [
+     "generated",
+     "2|generate|"
+    ],
+    [
+     "implied",
+     "2|imply|"
+    ],
+    [
+     "assessed",
+     "2|assess|"
+    ]
+   ],
+   "tr": "Yüzyıllar boyunca Orta Avrupa'daki yüzlerce küçük devleti gevşek bir biçimde bir arada tutan Kutsal Roma İmparatorluğu, Napolyon'un ordularına karşı bir dizi yenilginin ardından 1806'da {sona erdi}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|quit|",
+  "o": {
+   "en": "My father {quit} smoking after the doctor warned him.",
+   "tr": "Babam, doktor onu uyardıktan sonra sigarayı {bıraktı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Labour economists have observed that, when unemployment is low, more workers ---- their jobs voluntarily, because they feel confident that they can quickly find better-paid positions elsewhere.",
+   "a": "quit",
+   "d": [
+    [
+     "fire",
+     "2|fire|"
+    ],
+    [
+     "recruit",
+     "2|recruit|"
+    ],
+    [
+     "resist",
+     "2|resist|"
+    ],
+    [
+     "obey",
+     "2|obey|"
+    ]
+   ],
+   "tr": "Emek ekonomistleri, işsizliğin düşük olduğu dönemlerde daha fazla çalışanın, başka bir yerde kısa sürede daha iyi ücretli bir iş bulabileceğinden emin olduğu için kendi isteğiyle işini {bıraktığını} gözlemlemiştir.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|halt|",
+  "o": {
+   "en": "The judge {halted} the trial because one of the witnesses felt ill.",
+   "tr": "Tanıklardan biri fenalaşınca yargıç duruşmayı {durdurdu}.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "When the economic crisis reached its peak, a number of car manufacturers ---- production at their factories for several weeks, since falling demand had left them with large numbers of unsold vehicles.",
+   "a": "halted",
+   "d": [
+    [
+     "funded",
+     "2|fund|"
+    ],
+    [
+     "conveyed",
+     "2|convey|"
+    ],
+    [
+     "derived",
+     "2|derive|"
+    ],
+    [
+     "labelled",
+     "2|label|"
+    ]
+   ],
+   "tr": "Ekonomik kriz doruğa ulaştığında birçok otomobil üreticisi, düşen talep yüzünden ellerinde çok sayıda satılmamış araç kaldığı için fabrikalarındaki üretimi birkaç haftalığına {durdurdu}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|abandon|",
+  "o": {
+   "en": "The sailors {abandoned} the sinking ship and swam to the shore.",
+   "tr": "Denizciler batmakta olan gemiyi {terk etti} ve kıyıya yüzdü.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "As young people moved to the cities in search of work, many mountain villages in southern Europe were gradually ---- during the twentieth century, leaving behind empty houses and overgrown fields.",
+   "a": "abandoned",
+   "d": [
+    [
+     "tested",
+     "2|test|"
+    ],
+    [
+     "explored",
+     "2|explore|"
+    ],
+    [
+     "managed",
+     "2|manage|"
+    ],
+    [
+     "addressed",
+     "2|address|"
+    ]
+   ],
+   "tr": "Gençler iş bulmak için şehirlere göç ettikçe Güney Avrupa'daki pek çok dağ köyü yirminci yüzyıl boyunca yavaş yavaş {terk edildi}; geride boş evler ve otlarla kaplanmış tarlalar kaldı.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|terminate|",
+  "o": {
+   "en": "The company {terminated} his contract because he was often late.",
+   "tr": "Şirket, sık sık geç kaldığı için onun sözleşmesini {sona erdirdi}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Under the terms of the trade agreement, either country has the right to ---- it by giving the other side one year's written notice, after which its rules no longer apply.",
+   "a": "terminate",
+   "d": [
+    [
+     "obey",
+     "2|obey|"
+    ],
+    [
+     "resist",
+     "2|resist|"
+    ],
+    [
+     "reconcile",
+     "2|reconcile|"
+    ],
+    [
+     "govern",
+     "2|govern|"
+    ]
+   ],
+   "tr": "Ticaret anlaşmasının hükümlerine göre her iki ülke de karşı tarafa bir yıl önceden yazılı bildirimde bulunarak anlaşmayı {sona erdirme} hakkına sahiptir; bu sürenin sonunda anlaşmanın kuralları artık uygulanmaz.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|understand|",
+  "o": {
+   "en": "I couldn't {understand} the map, so I asked a woman for directions.",
+   "tr": "Haritayı {anlayamadım}, bu yüzden bir kadına yol sordum.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Linguists still do not fully ---- how young children learn the complex grammar of their first language so quickly, often without any formal teaching.",
+   "a": "understand",
+   "d": [
+    [
+     "compare",
+     "2|compare|"
+    ],
+    [
+     "require",
+     "2|require|"
+    ],
+    [
+     "create",
+     "2|create|"
+    ],
+    [
+     "encourage",
+     "2|encourage|"
+    ]
+   ],
+   "tr": "Dilbilimciler, küçük çocukların çoğu zaman hiçbir resmî öğretim almadan ana dillerinin karmaşık dil bilgisini nasıl bu kadar hızlı öğrendiğini hâlâ tam olarak {anlayamıyor}.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|recognise|",
+  "o": {
+   "en": "The student quickly {recognised} his mistake and corrected the answer.",
+   "tr": "Öğrenci hatasını hemen {fark etti} ve cevabı düzeltti.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Psychologists warn that many employees fail to ---- the early warning signs of burnout, such as constant tiredness and loss of interest, until their health has already been seriously affected.",
+   "a": "recognise",
+   "d": [
+    [
+     "trigger",
+     "2|trigger|"
+    ],
+    [
+     "maintain",
+     "2|maintain|"
+    ],
+    [
+     "promote",
+     "2|promote|"
+    ],
+    [
+     "prove",
+     "2|prove|"
+    ]
+   ],
+   "tr": "Psikologlar, pek çok çalışanın sürekli yorgunluk ve ilgi kaybı gibi tükenmişliğin ilk uyarı işaretlerini, sağlıkları ciddi biçimde etkilenene kadar {fark etmediği} konusunda uyarıyor.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|learn|",
+  "o": {
+   "en": "My little brother {learned} to swim at the beach last summer.",
+   "tr": "Küçük kardeşim geçen yaz plajda yüzmeyi {öğrendi}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Studies of adult literacy programmes show that people who ---- to read later in life often gain confidence and become more active in their local communities.",
+   "a": "learn",
+   "d": [
+    [
+     "achieve",
+     "2|achieve|"
+    ],
+    [
+     "improve",
+     "2|improve|"
+    ],
+    [
+     "produce",
+     "2|produce|"
+    ],
+    [
+     "affect",
+     "2|affect|"
+    ]
+   ],
+   "tr": "Yetişkinlere yönelik okuma yazma programları üzerine yapılan araştırmalar, ileri yaşlarda okumayı {öğrenen} kişilerin çoğu zaman özgüven kazandığını ve yaşadıkları toplulukta daha etkin hâle geldiğini gösteriyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|discover|",
+  "o": {
+   "en": "When we cleaned the attic, we {discovered} a box of old family letters.",
+   "tr": "Tavan arasını temizlerken eski aile mektuplarıyla dolu bir kutu {keşfettik}.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "While digging tunnels for a new underground railway, construction workers in the city centre unexpectedly ---- the remains of a Roman market, which archaeologists later studied in detail.",
+   "a": "discovered",
+   "d": [
+    [
+     "established",
+     "2|establish|"
+    ],
+    [
+     "adopted",
+     "2|adopt|"
+    ],
+    [
+     "consumed",
+     "2|consume|"
+    ],
+    [
+     "created",
+     "2|create|"
+    ]
+   ],
+   "tr": "Yeni bir metro hattı için tünel kazan inşaat işçileri, şehir merkezinde hiç beklenmedik bir şekilde bir Roma pazar yerinin kalıntılarını {keşfetti}; arkeologlar daha sonra bu kalıntıları ayrıntılı biçimde inceledi.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|conclude|",
+  "o": {
+   "en": "Seeing the empty plates, Mum {concluded} that the children had eaten the cake.",
+   "tr": "Boş tabakları gören annem, pastayı çocukların yediği {sonucuna vardı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "After comparing the school records of thousands of pupils, the researchers ---- that children who regularly ate breakfast tended to get higher marks than those who did not.",
+   "a": "concluded",
+   "d": [
+    [
+     "dismissed",
+     "2|dismiss|"
+    ],
+    [
+     "refused",
+     "2|refuse|"
+    ],
+    [
+     "evoked",
+     "2|evoke|"
+    ],
+    [
+     "administered",
+     "2|administer|"
+    ]
+   ],
+   "tr": "Binlerce öğrencinin okul kayıtlarını karşılaştıran araştırmacılar, düzenli kahvaltı yapan çocukların yapmayanlara göre daha yüksek not alma eğiliminde olduğu {sonucuna vardı}.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ }
+]

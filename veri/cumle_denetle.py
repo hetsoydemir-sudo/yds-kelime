@@ -51,7 +51,8 @@ def bas_kelime(en):
 def bicimleri(w):
     """Bir sözcüğün tanınacak biçimleri (kök ve düzensiz biçimler)."""
     kok = w[: max(3, len(w) - 2)] if len(w) > 4 else w
-    return [kok] + DUZENSIZ.get(w, "").split()
+    ek = [w[:-1] + "i"] if len(w) > 2 and w.endswith("y") and w[-2] not in "aeiou" else []  # deny → denied, rely → relies
+    return [kok] + ek + DUZENSIZ.get(w, "").split()
 
 
 def icerir(metin, w):
@@ -72,14 +73,19 @@ def isaretler(metin):
 
 
 def kelime_say(metin):
-    return len(metin.replace("{", "").replace("}", "").replace("----", " X ").split())
+    return len(metin.replace("{", "").replace("}", "").replace("----", "X").split())
+
+
+# -ed ile biten yalın fiiller (geçmiş zaman sanılmasın)
+ED_YALIN = set("need feed proceed exceed succeed seed breed bleed speed shed embed".split())
+ING_YALIN = set("bring sing ring spring string swing sting cling fling wring thing king".split())
 
 
 def cekim(f):
     w = f.lower().split()[0] if f.split() else f.lower()
-    if w.endswith("ing"): return "ing"
-    if w.endswith("ed") or w in DUZENSIZ_GECMIS: return "ed"
-    if w.endswith("s") and not w.endswith("ss"): return "s"
+    if w.endswith("ing") and w not in ING_YALIN: return "ing"
+    if (w.endswith("ed") and w not in ED_YALIN) or w in DUZENSIZ_GECMIS: return "ed"
+    if w.endswith("s") and not w.endswith(("ss", "us", "is")): return "s"
     return "yalın"
 
 
@@ -112,8 +118,8 @@ def denetle(girdi, hatalar, uyarilar, gorulen_cumle):
     bosluk = len(re.findall(r"(?<!-)----(?!-)", sen))
     if bosluk != (2 if cift else 1) or re.search(r"-----", sen): H(f"s.en: boşluk sayısı {bosluk} (beklenen {2 if cift else 1})")
     n = kelime_say(sen)
-    if n > 32 or n < 8: H(f"s.en: {n} kelime")
-    elif n > 26 or n < 12: U(f"s.en: {n} kelime (12–26 hedef)")
+    if n > 42 or n < 14: H(f"s.en: {n} kelime")
+    elif n > 35 or n < 20: U(f"s.en: {n} kelime (20–35 hedef)")
     a = (s.get("a") or "").strip()
     if not a: H("s.a boş")
     if cift and a.count(" / ") != 1: H(f"s.a çift bağlaç biçiminde değil: {a!r}")
