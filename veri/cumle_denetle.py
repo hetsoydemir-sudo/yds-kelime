@@ -27,6 +27,7 @@ DUZENSIZ = {
     "win": "won", "undergo": "underwent undergone", "undertake": "undertook undertaken", "withstand": "withstood",
     "bear": "bore borne", "freeze": "froze frozen", "overcome": "overcame", "foresee": "foresaw foreseen", "have": "has had",
     "do": "does did done", "tell": "told", "get": "got gotten", "drive": "drove driven", "forget": "forgot forgotten",
+    "shrink": "shrank shrunk shrunken", "overtake": "overtook overtaken", "undertake": "undertook undertaken", "withdraw": "withdrew withdrawn",
     "hide": "hid hidden", "lie": "lay lain", "light": "lit", "shake": "shook shaken", "sink": "sank sunk", "spread": "spread",
     "strike": "struck", "swear": "swore sworn", "tear": "tore torn", "throw": "threw thrown", "wear": "wore worn",
     "fight": "fought", "feed": "fed", "flee": "fled", "forbid": "forbade forbidden", "hang": "hung", "lay": "laid",

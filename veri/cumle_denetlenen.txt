@@ -21,3 +21,8 @@ dalga2-08  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 8 kart düzeltildi (
 dalga2-09  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 7 kart düzeltildi
 dalga2-10  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 7 kart düzeltildi (2 sınırda ikinci doğru şık)
 dalga2-12  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 8 kart düzeltildi
+dalga2-14  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 8 kart düzeltildi
+dalga2-13  # 50 kart (isim/sıfat + fiil), Opus yazdı + Opus denetledi (7 Ara): 3 kart düzeltildi
+dalga2-15  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 19 kart düzeltildi (11 Türkçe, 2 anlam)
+dalga2-16  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 18 kart düzeltildi (14 başka partileri tekrar eden içerik)
+dalga2-17  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 36 kart düzeltildi (çoğu tekrar eden açılış kalıpları; 3 anlam, 7 içerik)
