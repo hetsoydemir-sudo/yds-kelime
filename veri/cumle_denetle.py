@@ -56,7 +56,8 @@ def bicimleri(w):
 
 
 def icerir(metin, w):
-    kelimeler = re.findall(r"[a-zA-Z']+", metin.lower())
+    kelimeler = re.findall(r"[a-zA-Z'-]+", metin.lower())  # tireli sözcükler (well-being) bütün kalır
+    kelimeler += [p for k in kelimeler if "-" in k for p in k.split("-")]
     return any(any(k.startswith(b) for b in bicimleri(w)) for k in kelimeler)
 
 

@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "1|product|isim",
+  "o": {
+   "en": "Honey is the most famous {product} of this small mountain village.",
+   "tr": "Bal, bu küçük dağ köyünün en ünlü {ürünüdür}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The company advertised its new ---- as environmentally friendly, but consumer groups later found that its packaging still produced a large amount of plastic waste.",
+   "a": "product",
+   "d": [
+    [
+     "student",
+     "1|student|isim"
+    ],
+    [
+     "disorder",
+     "1|disorder|isim"
+    ],
+    [
+     "species",
+     "1|species|isim"
+    ],
+    [
+     "term",
+     "1|term|isim"
+    ]
+   ],
+   "tr": "Şirket yeni {ürününü} çevre dostu olarak tanıttı, ancak tüketici grupları daha sonra ambalajının hâlâ büyük miktarda plastik atık ürettiğini tespit etti.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|only|zarf",
+  "o": {
+   "en": "She has {only} two friends in the new city, so she often feels lonely.",
+   "tr": "Yeni şehirde {sadece} iki arkadaşı var, bu yüzden sık sık kendini yalnız hissediyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Private tutors were so costly in the nineteenth century that ---- the wealthiest families could afford them, and many children from poorer homes received little or no formal education.",
+   "a": "only",
+   "d": [
+    [
+     "always",
+     "1|always|zarf"
+    ],
+    [
+     "then",
+     "1|then|zarf"
+    ],
+    [
+     "already",
+     "1|already|zarf"
+    ],
+    [
+     "even",
+     "1|even|zarf"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda özel öğretmenler o kadar pahalıydı ki onları {sadece} en zengin aileler karşılayabiliyordu ve daha yoksul evlerden gelen birçok çocuk çok az örgün eğitim alabiliyor ya da hiç alamıyordu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|just|zarf",
+  "o": {
+   "en": "I have {just} finished my homework, so I can play now.",
+   "tr": "Ödevimi {az önce} bitirdim, o yüzden şimdi oynayabilirim.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "The research institute has ---- published a report on rural migration; copies reached the press only minutes ago, and reporters are already asking officials how they plan to respond.",
+   "a": "just",
+   "d": [
+    [
+     "always",
+     "1|always|zarf"
+    ],
+    [
+     "often",
+     "1|often|zarf"
+    ],
+    [
+     "usually",
+     "1|usually|zarf"
+    ],
+    [
+     "still",
+     "1|still|zarf"
+    ]
+   ],
+   "tr": "Araştırma enstitüsü kırsal göç üzerine bir rapor {az önce} yayımladı; kopyalar basına yalnızca dakikalar önce ulaştı ve gazeteciler şimdiden yetkililere nasıl yanıt vermeyi planladıklarını soruyor.",
+   "konu": "medya"
+  },
+  "not": "just (az önce): genelde has/have just + V3 ile kullanılır: 'has just published'."
+ },
+ {
+  "id": "1|disorder|isim",
+  "o": {
+   "en": "She missed work for a week because of a sleep {disorder}.",
+   "tr": "Bir uyku {bozukluğu} yüzünden bir hafta işe gidemedi.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Clinical psychologists note that a depressive ----, unlike ordinary sadness, can interfere with sleep, work and relationships for months or even years if it remains untreated.",
+   "a": "disorder",
+   "d": [
+    [
+     "student",
+     "1|student|isim"
+    ],
+    [
+     "scientist",
+     "1|scientist|isim"
+    ],
+    [
+     "species",
+     "1|species|isim"
+    ],
+    [
+     "product",
+     "1|product|isim"
+    ]
+   ],
+   "tr": "Klinik psikologlar, depresif bir {bozukluğun}, sıradan üzüntünün aksine, tedavi edilmezse uykuyu, iş yaşamını ve ilişkileri aylarca, hatta yıllarca olumsuz etkileyebileceğini belirtiyor.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|environmental|sıfat",
+  "o": {
+   "en": "Plastic bags cause {environmental} problems in many cities.",
+   "tr": "Plastik poşetler birçok şehirde {çevresel} sorunlara yol açıyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Rapid industrial growth in the twentieth century produced ---- damage that many governments, concerned about air and water pollution, began to address only decades later.",
+   "a": "environmental",
+   "d": [
+    [
+     "ancient",
+     "1|ancient|sıfat"
+    ],
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ],
+    [
+     "scientific",
+     "1|scientific|sıfat"
+    ],
+    [
+     "similar",
+     "1|similar|sıfat"
+    ]
+   ],
+   "tr": "Yirminci yüzyıldaki hızlı sanayi büyümesi, hava ve su kirliliğinden endişe duyan birçok hükümetin ancak onlarca yıl sonra ele almaya başladığı {çevresel} bir hasara yol açtı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|long|sıfat",
+  "o": {
+   "en": "It was a {long} walk, so we stopped to rest.",
+   "tr": "{Uzun} bir yürüyüştü, bu yüzden dinlenmek için durduk.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Historians point out that the ---- journey across the desert, which took merchants several months, made trade in silk and spices both costly and dangerous.",
+   "a": "long",
+   "d": [
+    [
+     "scientific",
+     "1|scientific|sıfat"
+    ],
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ],
+    [
+     "recent",
+     "1|recent|sıfat"
+    ],
+    [
+     "natural",
+     "1|natural|sıfat"
+    ]
+   ],
+   "tr": "Tarihçiler, tüccarların birkaç ayını alan {uzun} çöl yolculuğunun ipek ve baharat ticaretini hem pahalı hem de tehlikeli kıldığına dikkat çekiyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|culture|isim",
+  "o": {
+   "en": "Food is an important part of Italian {culture}.",
+   "tr": "Yemek, İtalyan {kültürünün} önemli bir parçasıdır.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Anthropologists argue that a society's ----, including its language, customs and shared beliefs, shapes how its members understand family obligations and personal success.",
+   "a": "culture",
+   "d": [
+    [
+     "product",
+     "1|product|isim"
+    ],
+    [
+     "species",
+     "1|species|isim"
+    ],
+    [
+     "scientist",
+     "1|scientist|isim"
+    ],
+    [
+     "disorder",
+     "1|disorder|isim"
+    ]
+   ],
+   "tr": "Antropologlar, bir toplumun dilini, göreneklerini ve ortak inançlarını da içeren {kültürünün}, üyelerinin ailevi yükümlülükleri ve kişisel başarıyı nasıl anladığını şekillendirdiğini savunuyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|long|zarf",
+  "o": {
+   "en": "He did not stay {long}; he left after ten minutes.",
+   "tr": "O {uzun süre} kalmadı; on dakika sonra gitti.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Women's suffrage movements began ---- before most European states changed their laws, so that several generations of campaigners passed away without seeing the result.",
+   "a": "long",
+   "d": [
+    [
+     "just",
+     "1|just|zarf"
+    ],
+    [
+     "still",
+     "1|still|zarf"
+    ],
+    [
+     "always",
+     "1|always|zarf"
+    ],
+    [
+     "often",
+     "1|often|zarf"
+    ]
+   ],
+   "tr": "Kadınların oy hakkı hareketleri, çoğu Avrupa devleti yasalarını değiştirmeden {uzun süre} önce başladı; öyle ki birkaç kuşak aktivist sonucu görmeden hayatını kaybetti.",
+   "konu": "siyaset"
+  },
+  "not": "Zarf long tek başına çoğunlukla olumsuz ya da soru cümlesinde gelir (didn't stay long). Olumluda long before/ago ya da for a long time kullanılır."
+ },
+ {
+  "id": "1|issue|isim",
+  "o": {
+   "en": "We need to talk about this {issue} before we decide.",
+   "tr": "Karar vermeden önce bu {konuyu} konuşmamız gerekiyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Housing costs have become a major ---- for young adults in many cities, as rents rise faster than wages and fewer families can afford to buy a home.",
+   "a": "issue",
+   "d": [
+    [
+     "benefit",
+     "1|benefit|isim"
+    ],
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "hand",
+     "1|hand|isim"
+    ],
+    [
+     "student",
+     "1|student|isim"
+    ]
+   ],
+   "tr": "Kiralar ücretlerden daha hızlı arttığı ve daha az ailenin ev satın alabildiği için konut maliyetleri birçok şehirde genç yetişkinler için büyük bir {sorun} hâline geldi.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|possible|sıfat",
+  "o": {
+   "en": "Is it {possible} to learn a language in six months?",
+   "tr": "Altı ayda bir dil öğrenmek {mümkün} mü?",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "The new transport policy made it ---- for thousands of rural workers to reach jobs in distant towns, which had previously been out of reach without a private car.",
+   "a": "possible",
+   "d": [
+    [
+     "ancient",
+     "1|ancient|sıfat"
+    ],
+    [
+     "global",
+     "1|global|sıfat"
+    ],
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ],
+    [
+     "scientific",
+     "1|scientific|sıfat"
+    ]
+   ],
+   "tr": "Yeni ulaşım politikası, daha önce özel araba olmadan ulaşılamayan uzak kasabalardaki işlere binlerce kırsal işçinin ulaşmasını {mümkün} kıldı.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|scientist|isim",
+  "o": {
+   "en": "My sister is a {scientist}; she studies rivers and lakes.",
+   "tr": "Kız kardeşim bir {bilim insanı}; nehirleri ve gölleri inceliyor.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Several social ---- have warned that falling birth rates in ageing societies may place heavy pressure on pension systems and health services in the coming decades.",
+   "a": "scientists",
+   "d": [
+    [
+     "products",
+     "1|product|isim"
+    ],
+    [
+     "areas",
+     "1|area|isim"
+    ],
+    [
+     "disorders",
+     "1|disorder|isim"
+    ],
+    [
+     "cultures",
+     "1|culture|isim"
+    ]
+   ],
+   "tr": "Sosyal bilimler alanından birkaç {bilim insanı}, yaşlanan toplumlarda düşen doğum oranlarının önümüzdeki on yıllarda emeklilik sistemleri ve sağlık hizmetleri üzerinde ağır bir baskı yaratabileceği uyarısında bulundu.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|fact|isim",
+  "o": {
+   "en": "It is a {fact} that many people live alone in big cities.",
+   "tr": "Büyük şehirlerde birçok insanın yalnız yaşadığı bir {gerçektir}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Researchers often overlook the simple ---- that people tend to trust information more when it comes from someone they know personally.",
+   "a": "fact",
+   "d": [
+    [
+     "scientist",
+     "1|scientist|isim"
+    ],
+    [
+     "hand",
+     "1|hand|isim"
+    ],
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "culture",
+     "1|culture|isim"
+    ]
+   ],
+   "tr": "Araştırmacılar, insanların bir bilgiye, kişisel olarak tanıdıkları birinden geldiğinde daha çok güvenme eğiliminde olduğu basit {gerçeğini} çoğu zaman gözden kaçırıyor.",
+   "konu": "psikoloji"
+  },
+  "not": "the fact that + tam cümle: '…olduğu gerçeği'. Buradaki that, which ile değiştirilemez."
+ },
+ {
+  "id": "1|natural|sıfat",
+  "o": {
+   "en": "She prefers {natural} food without any chemicals.",
+   "tr": "Kimyasal içermeyen {doğal} yiyecekleri tercih ediyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Economists note that countries rich in ---- resources such as oil, timber or fertile land do not always grow faster than those that depend on skilled workers and trade.",
+   "a": "natural",
+   "d": [
+    [
+     "ancient",
+     "1|ancient|sıfat"
+    ],
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ],
+    [
+     "scientific",
+     "1|scientific|sıfat"
+    ],
+    [
+     "recent",
+     "1|recent|sıfat"
+    ]
+   ],
+   "tr": "Ekonomistler, petrol, kereste ya da verimli toprak gibi {doğal} kaynaklar bakımından zengin ülkelerin, nitelikli işçilere ve ticarete dayanan ülkelerden her zaman daha hızlı büyümediğini belirtiyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|behaviour|isim",
+  "o": {
+   "en": "The dog's {behaviour} changed after the family moved house.",
+   "tr": "Aile taşındıktan sonra köpeğin {davranışı} değişti.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Psychologists have shown that children often copy the ---- of adults they admire, so teachers and parents may influence habits without ever giving direct advice.",
+   "a": "behaviour",
+   "d": [
+    [
+     "product",
+     "1|product|isim"
+    ],
+    [
+     "scientist",
+     "1|scientist|isim"
+    ],
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "fact",
+     "1|fact|isim"
+    ]
+   ],
+   "tr": "Psikologlar, çocukların hayranlık duydukları yetişkinlerin {davranışlarını} sıklıkla taklit ettiğini, dolayısıyla öğretmenlerin ve ailelerin doğrudan öğüt vermeden alışkanlıkları etkileyebileceğini gösterdi.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|ancient|sıfat",
+  "o": {
+   "en": "The museum has a collection of {ancient} coins and tools.",
+   "tr": "Müzede {antik} para ve aletlerden oluşan bir koleksiyon var.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Many ---- civilisations, such as those of Mesopotamia and Rome, developed written laws long before the modern state emerged, so formal rules for social life have a very long history.",
+   "a": "ancient",
+   "d": [
+    [
+     "global",
+     "1|global|sıfat"
+    ],
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ],
+    [
+     "scientific",
+     "1|scientific|sıfat"
+    ],
+    [
+     "environmental",
+     "1|environmental|sıfat"
+    ]
+   ],
+   "tr": "Mezopotamya ve Roma gibi birçok {antik} uygarlık, modern devlet ortaya çıkmadan çok önce yazılı yasalar geliştirdi; dolayısıyla toplumsal yaşamın biçimsel kurallarının çok uzun bir geçmişi var.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|production|isim",
+  "o": {
+   "en": "The {production} of bread starts early in the morning.",
+   "tr": "Ekmek {üretimi} sabahın erken saatlerinde başlar.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "In the early industrial period, the ---- of cotton cloth rose sharply in northern England as machines replaced older methods and factories began to employ thousands of workers.",
+   "a": "production",
+   "d": [
+    [
+     "group",
+     "1|group|isim"
+    ],
+    [
+     "fact",
+     "1|fact|isim"
+    ],
+    [
+     "scientist",
+     "1|scientist|isim"
+    ],
+    [
+     "culture",
+     "1|culture|isim"
+    ]
+   ],
+   "tr": "Sanayileşmenin ilk döneminde makineler eski yöntemlerin yerini alıp fabrikalar binlerce işçi çalıştırmaya başlayınca, kuzey İngiltere'de pamuklu kumaş {üretimi} keskin biçimde arttı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|group|isim",
+  "o": {
+   "en": "A small {group} of students waited outside the library.",
+   "tr": "Küçük bir öğrenci {grubu} kütüphanenin dışında bekliyordu.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Sociologists often study how a person's behaviour changes when he or she joins a ----, because the shared rules and expectations of its members can be stronger than individual opinions.",
+   "a": "group",
+   "d": [
+    [
+     "disorder",
+     "1|disorder|isim"
+    ],
+    [
+     "fact",
+     "1|fact|isim"
+    ],
+    [
+     "treatment",
+     "1|treatment|isim"
+    ],
+    [
+     "method",
+     "1|method|isim"
+    ]
+   ],
+   "tr": "Sosyologlar, ortak kuralların ve üyelerin beklentilerinin bireysel görüşlerden daha güçlü olabilmesi nedeniyle, bir kişinin bir {gruba} katıldığında davranışının nasıl değiştiğini sıklıkla inceler.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|global|sıfat",
+  "o": {
+   "en": "Pollution is a {global} problem because it affects every country.",
+   "tr": "Kirlilik, her ülkeyi etkilediği için {küresel} bir sorundur.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Economists argue that the ---- financial crisis spread so quickly because banks on different continents were closely linked, so a failure in one country soon affected many others.",
+   "a": "global",
+   "d": [
+    [
+     "ancient",
+     "1|ancient|sıfat"
+    ],
+    [
+     "natural",
+     "1|natural|sıfat"
+    ],
+    [
+     "physical",
+     "1|physical|sıfat"
+    ],
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ]
+   ],
+   "tr": "Ekonomistler, farklı kıtalardaki bankalar birbirine sıkı sıkıya bağlı olduğu için {küresel} mali krizin bu kadar hızlı yayıldığını, dolayısıyla bir ülkedeki çöküşün kısa sürede birçok ülkeyi etkilediğini savunuyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|hand|isim",
+  "o": {
+   "en": "He raised his {hand} to ask a question in class.",
+   "tr": "Sınıfta soru sormak için {elini} kaldırdı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "During the Industrial Revolution, many goods that skilled workers had once made by ---- in small workshops began to be produced far more cheaply by machines in large factories.",
+   "a": "hand",
+   "d": [
+    [
+     "group",
+     "1|group|isim"
+    ],
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "treatment",
+     "1|treatment|isim"
+    ],
+    [
+     "business",
+     "1|business|isim"
+    ]
+   ],
+   "tr": "Sanayi Devrimi sırasında, vasıflı işçilerin bir zamanlar küçük atölyelerde {elle} yaptığı pek çok mal, büyük fabrikalarda makinelerle çok daha ucuza üretilmeye başlandı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|benefit|isim",
+  "o": {
+   "en": "One {benefit} of walking to work is that it is free.",
+   "tr": "İşe yürümenin bir {yararı}, bedava olmasıdır.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Supporters of free public libraries claim that the main ---- of such institutions is that they give equal access to information to people who cannot afford to buy books.",
+   "a": "benefit",
+   "d": [
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "hand",
+     "1|hand|isim"
+    ],
+    [
+     "treatment",
+     "1|treatment|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ]
+   ],
+   "tr": "Ücretsiz halk kütüphanelerinin savunucuları, bu kurumların asıl {yararının} kitap satın almaya gücü yetmeyen insanlara bilgiye eşit erişim sağlamaları olduğunu söylüyor.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|role|isim",
+  "o": {
+   "en": "Teachers have a big {role} in children's lives.",
+   "tr": "Öğretmenlerin çocukların hayatında büyük bir {rolü} vardır.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Historians emphasise the ---- of women in the early labour movement, since they organised strikes and food committees, although later accounts often credited these events to men alone.",
+   "a": "role",
+   "d": [
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "hand",
+     "1|hand|isim"
+    ],
+    [
+     "business",
+     "1|business|isim"
+    ],
+    [
+     "age",
+     "1|age|isim"
+    ]
+   ],
+   "tr": "Tarihçiler, kadınların grevler ve gıda komiteleri örgütlediğini, ancak sonraki anlatıların bu olayları çoğu zaman yalnızca erkeklere mal ettiğini belirterek, kadınların erken dönem işçi hareketindeki {rolünü} vurguluyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|plant|isim",
+  "o": {
+   "en": "Our empty bottles go to a recycling {plant}, where they are made into new ones.",
+   "tr": "Boş şişelerimiz bir geri dönüşüm {tesisine} gidiyor ve orada yeni şişelere dönüştürülüyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Residents of the town protested against the new chemical ----, because they feared that its waste would pollute the river on which their farms depended.",
+   "a": "plant",
+   "d": [
+    [
+     "role",
+     "1|role|isim"
+    ],
+    [
+     "benefit",
+     "1|benefit|isim"
+    ],
+    [
+     "hand",
+     "1|hand|isim"
+    ],
+    [
+     "age",
+     "1|age|isim"
+    ]
+   ],
+   "tr": "Kasaba sakinleri yeni kimya {tesisine} karşı protesto düzenledi, çünkü tesisin atıklarının çiftliklerinin bağlı olduğu nehri kirletmesinden korkuyorlardı.",
+   "konu": "kent"
+  },
+  "not": "plant iki anlamlıdır: bitki (wild plants) ve tesis, fabrika (chemical plant = kimya tesisi). Burada 'tesis' anlamında."
+ },
+ {
+  "id": "1|cultural|sıfat",
+  "o": {
+   "en": "Festivals show the {cultural} differences between countries.",
+   "tr": "Festivaller ülkeler arasındaki {kültürel} farkları gösterir.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Museums play an important part in preserving ---- heritage, since objects, documents and traditions handed down from earlier generations help people understand where they come from.",
+   "a": "cultural",
+   "d": [
+    [
+     "similar",
+     "1|similar|sıfat"
+    ],
+    [
+     "possible",
+     "1|possible|sıfat"
+    ],
+    [
+     "long",
+     "1|long|sıfat"
+    ],
+    [
+     "likely",
+     "1|likely|sıfat"
+    ]
+   ],
+   "tr": "Müzeler, önceki kuşaklardan aktarılan nesneler, belgeler ve gelenekler insanların nereden geldiğini anlamalarına yardımcı olduğu için {kültürel} mirasın korunmasında önemli bir rol oynar.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|treatment|isim",
+  "o": {
+   "en": "The doctor gave him a new {treatment} for his back pain.",
+   "tr": "Doktor ona sırt ağrısı için yeni bir {tedavi} uyguladı.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Patients who receive early ---- for depression generally recover faster, according to doctors, who add that support from family and friends makes the process easier.",
+   "a": "treatment",
+   "d": [
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "business",
+     "1|business|isim"
+    ],
+    [
+     "hand",
+     "1|hand|isim"
+    ],
+    [
+     "age",
+     "1|age|isim"
+    ]
+   ],
+   "tr": "Doktorlara göre depresyon için erken {tedavi} gören hastalar genellikle daha hızlı iyileşiyor; doktorlar ayrıca aile ve arkadaşların desteğinin süreci kolaylaştırdığını ekliyor.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|business|isim",
+  "o": {
+   "en": "She started her own {business} selling handmade bags.",
+   "tr": "Elde yapılmış çantalar satan kendi {işletmesini} kurdu.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Small ---- owners in the town say that new rules on opening hours have reduced their sales, particularly during the winter months when fewer tourists visit.",
+   "a": "business",
+   "d": [
+    [
+     "treatment",
+     "1|treatment|isim"
+    ],
+    [
+     "role",
+     "1|role|isim"
+    ],
+    [
+     "method",
+     "1|method|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ]
+   ],
+   "tr": "Kasabadaki küçük {işletme} sahipleri, çalışma saatlerine ilişkin yeni kuralların, özellikle daha az turistin geldiği kış aylarında satışlarını düşürdüğünü söylüyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|family|isim",
+  "o": {
+   "en": "My {family} eats dinner together every Sunday.",
+   "tr": "{Ailem} her pazar birlikte akşam yemeği yer.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Sociologists observe that in many societies the extended ----, rather than the individual, has traditionally been responsible for caring for elderly relatives and for helping younger members find work.",
+   "a": "family",
+   "d": [
+    [
+     "age",
+     "1|age|isim"
+    ],
+    [
+     "method",
+     "1|method|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ],
+    [
+     "field",
+     "1|field|isim"
+    ]
+   ],
+   "tr": "Sosyologlar, birçok toplumda yaşlı akrabalara bakmaktan ve genç üyelerin iş bulmasına yardımcı olmaktan geleneksel olarak bireyin değil geniş {ailenin} sorumlu olduğunu belirtiyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|age|isim",
+  "o": {
+   "en": "In my country, the legal {age} for driving is eighteen.",
+   "tr": "Ülkemde araç kullanmak için yasal {yaş} on sekizdir.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "Studies of language learning suggest that the ---- at which a person is first exposed to a second language may influence how natural their pronunciation eventually sounds.",
+   "a": "age",
+   "d": [
+    [
+     "temperature",
+     "1|temperature|isim"
+    ],
+    [
+     "field",
+     "1|field|isim"
+    ],
+    [
+     "business",
+     "1|business|isim"
+    ],
+    [
+     "plant",
+     "1|plant|isim"
+    ]
+   ],
+   "tr": "Dil öğrenimi üzerine çalışmalar, bir kişinin ikinci bir dille ilk karşılaştığı {yaşın}, telaffuzunun sonunda kulağa ne kadar doğal geleceğini etkileyebileceğini gösteriyor.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|method|isim",
+  "o": {
+   "en": "This new {method} makes learning vocabulary easier.",
+   "tr": "Bu yeni {yöntem} kelime öğrenmeyi kolaylaştırıyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Researchers can choose from several ---- of collecting data, but face-to-face interviews usually provide richer answers than short online questionnaires, even though they take far more time.",
+   "a": "methods",
+   "d": [
+    [
+     "ages",
+     "1|age|isim"
+    ],
+    [
+     "fields",
+     "1|field|isim"
+    ],
+    [
+     "families",
+     "1|family|isim"
+    ],
+    [
+     "humans",
+     "1|human|isim"
+    ]
+   ],
+   "tr": "Araştırmacılar veri toplamak için birkaç {yöntem} arasından seçim yapabilir, ancak yüz yüze görüşmeler çok daha fazla zaman almasına rağmen genellikle kısa çevrimiçi anketlerden daha zengin yanıtlar sağlar.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|human|isim",
+  "o": {
+   "en": "{Humans} need food, water and sleep to stay healthy.",
+   "tr": "{İnsanların} sağlıklı kalmak için yiyeceğe, suya ve uykuya ihtiyacı vardır.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Anthropologists believe that a ---- raised in complete isolation from other people would never develop language, since speech is learned through constant interaction with others.",
+   "a": "human",
+   "d": [
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "treatment",
+     "1|treatment|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ],
+    [
+     "business",
+     "1|business|isim"
+    ]
+   ],
+   "tr": "Antropologlar, konuşma başkalarıyla sürekli etkileşim yoluyla öğrenildiği için diğer insanlardan tamamen yalıtılmış olarak büyütülen bir {insanın} hiçbir zaman dil geliştiremeyeceğine inanıyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|temperature|isim",
+  "o": {
+   "en": "The {temperature} dropped at night, so we put on warm coats.",
+   "tr": "Gece {sıcaklık} düştü, bu yüzden kalın montlarımızı giydik.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Economists warn that a rise in the average ---- of the oceans may weaken fishing communities that depend on stable fish populations.",
+   "a": "temperature",
+   "d": [
+    [
+     "field",
+     "1|field|isim"
+    ],
+    [
+     "human",
+     "1|human|isim"
+    ],
+    [
+     "family",
+     "1|family|isim"
+    ],
+    [
+     "business",
+     "1|business|isim"
+    ]
+   ],
+   "tr": "Ekonomistler, okyanusların ortalama {sıcaklığındaki} bir artışın, istikrarlı balık popülasyonlarına bağlı olan balıkçı topluluklarını zayıflatabileceği konusunda uyarıyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|field|isim",
+  "o": {
+   "en": "Mathematics is a difficult {field}, but she enjoys it.",
+   "tr": "Matematik zor bir {alandır}, ama o bundan hoşlanıyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Women now make up a growing share of students in the ---- of medicine, although they remain underrepresented in senior positions in many hospitals.",
+   "a": "field",
+   "d": [
+    [
+     "temperature",
+     "1|temperature|isim"
+    ],
+    [
+     "human",
+     "1|human|isim"
+    ],
+    [
+     "plant",
+     "1|plant|isim"
+    ],
+    [
+     "method",
+     "1|method|isim"
+    ]
+   ],
+   "tr": "Kadınlar artık tıp {alanındaki} öğrencilerin giderek büyüyen bir bölümünü oluşturuyor, ancak birçok hastanede üst düzey görevlerde hâlâ yeterince temsil edilmiyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|similar|sıfat",
+  "o": {
+   "en": "My brother and I have {similar} tastes in music.",
+   "tr": "Kardeşimle benim müzikte {benzer} zevklerimiz var.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Although the two neighbouring regions have ---- climates and natural resources, their economic development has followed very different paths because of differences in government policy and investment.",
+   "a": "similar",
+   "d": [
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ],
+    [
+     "global",
+     "1|global|sıfat"
+    ],
+    [
+     "ancient",
+     "1|ancient|sıfat"
+    ],
+    [
+     "physical",
+     "1|physical|sıfat"
+    ]
+   ],
+   "tr": "İki komşu bölgenin iklimleri ve doğal kaynakları {benzer} olmasına rağmen, hükümet politikası ve yatırımdaki farklılıklar nedeniyle ekonomik gelişmeleri çok farklı yollar izledi.",
+   "konu": "ekonomi"
+  },
+  "not": "similar to (…-e benzer), the same as (…ile aynı): 'similar as' ya da 'the same to' denmez."
+ },
+ {
+  "id": "1|physical|sıfat",
+  "o": {
+   "en": "Construction is {physical} work, so workers need to be strong.",
+   "tr": "İnşaat {fiziksel} bir iştir, bu yüzden işçilerin güçlü olması gerekir.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Researchers found that regular ---- activity, such as walking or swimming, can reduce stress and improve concentration among university students preparing for important examinations.",
+   "a": "physical",
+   "d": [
+    [
+     "cultural",
+     "1|cultural|sıfat"
+    ],
+    [
+     "global",
+     "1|global|sıfat"
+    ],
+    [
+     "ancient",
+     "1|ancient|sıfat"
+    ],
+    [
+     "likely",
+     "1|likely|sıfat"
+    ]
+   ],
+   "tr": "Araştırmacılar, yürüyüş ya da yüzme gibi düzenli {fiziksel} aktivitenin, önemli sınavlara hazırlanan üniversite öğrencilerinde stresi azaltıp konsantrasyonu artırabildiğini buldu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|always|zarf",
+  "o": {
+   "en": "He is {always} late for class, so the teacher is angry.",
+   "tr": "O derse {her zaman} geç kalıyor, bu yüzden öğretmen kızgın.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Surveys suggest that people who say they ---- vote in national elections are more likely to trust public institutions than those who rarely or never go to a polling station.",
+   "a": "always",
+   "d": [
+    [
+     "then",
+     "1|then|zarf"
+    ],
+    [
+     "highly",
+     "1|highly|zarf"
+    ],
+    [
+     "too",
+     "1|too|zarf"
+    ],
+    [
+     "already",
+     "1|already|zarf"
+    ]
+   ],
+   "tr": "Anketler, ulusal seçimlerde {her zaman} oy kullandığını söyleyen kişilerin, nadiren ya da hiç sandığa gitmeyenlere kıyasla kamu kurumlarına daha çok güvenme eğiliminde olduğunu gösteriyor.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|technology|isim",
+  "o": {
+   "en": "New {technology} helps farmers save water.",
+   "tr": "Yeni {teknoloji} çiftçilerin su tasarrufu yapmasına yardımcı oluyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Critics argue that digital ---- in classrooms improves learning only when teachers receive proper training; otherwise, tablets and screens may simply distract pupils from the lesson.",
+   "a": "technology",
+   "d": [
+    [
+     "temperature",
+     "1|temperature|isim"
+    ],
+    [
+     "risk",
+     "1|risk|isim"
+    ],
+    [
+     "family",
+     "1|family|isim"
+    ],
+    [
+     "human",
+     "1|human|isim"
+    ]
+   ],
+   "tr": "Eleştirmenler, sınıflardaki dijital {teknolojinin} öğrenmeyi yalnızca öğretmenler uygun eğitim aldığında geliştirdiğini savunuyor; aksi hâlde tabletler ve ekranlar öğrencilerin dikkatini dersten dağıtabilir.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|various|sıfat",
+  "o": {
+   "en": "The shop sells {various} kinds of cheese.",
+   "tr": "Dükkân {çeşitli} peynir türleri satıyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "The survey included respondents of ---- ages and backgrounds, from school pupils to retired workers, so its results reflect a wide range of opinions rather than those of a single group.",
+   "a": "various",
+   "d": [
+    [
+     "physical",
+     "1|physical|sıfat"
+    ],
+    [
+     "likely",
+     "1|likely|sıfat"
+    ],
+    [
+     "able",
+     "1|able|sıfat"
+    ],
+    [
+     "low",
+     "1|low|sıfat"
+    ]
+   ],
+   "tr": "Ankete okul öğrencilerinden emekli işçilere kadar {çeşitli} yaş ve geçmişlerden katılımcılar dahil edildi; bu nedenle sonuçları tek bir grubun değil, geniş bir görüş yelpazesinin yansımasıdır.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|experience|isim",
+  "o": {
+   "en": "She has ten years of {experience} as a nurse.",
+   "tr": "Hemşire olarak on yıllık {deneyimi} var.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Employers often prefer candidates with practical ---- in a similar position, since someone who has already dealt with such tasks needs less training and makes fewer costly mistakes.",
+   "a": "experience",
+   "d": [
+    [
+     "risk",
+     "1|risk|isim"
+    ],
+    [
+     "variety",
+     "1|variety|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ],
+    [
+     "human",
+     "1|human|isim"
+    ]
+   ],
+   "tr": "İşverenler, benzer bir pozisyonda pratik {deneyimi} olan adayları genellikle tercih eder; çünkü bu tür görevlerle daha önce uğraşmış biri daha az eğitime ihtiyaç duyar ve daha az maliyetli hata yapar.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|risk|isim",
+  "o": {
+   "en": "Driving fast in the rain is a big {risk}.",
+   "tr": "Yağmurda hızlı araba kullanmak büyük bir {risktir}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Health authorities warn that heavy smoking over many years greatly increases the ---- of lung disease, which is why governments have raised taxes on tobacco and banned advertising.",
+   "a": "risk",
+   "d": [
+    [
+     "experience",
+     "1|experience|isim"
+    ],
+    [
+     "variety",
+     "1|variety|isim"
+    ],
+    [
+     "technology",
+     "1|technology|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ]
+   ],
+   "tr": "Sağlık yetkilileri, uzun yıllar boyunca aşırı sigara içmenin akciğer hastalığı {riskini} büyük ölçüde artırdığı uyarısında bulunuyor; hükümetlerin tütün vergilerini artırması ve reklamı yasaklaması da bu yüzden.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|variety|isim",
+  "o": {
+   "en": "The market sells a great {variety} of fruit from many countries.",
+   "tr": "Pazar, birçok ülkeden gelen meyvelerle büyük bir {çeşitlilik} sunuyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Urban parks offer a wide ---- of activities, from sports and music events to quiet corners for reading, so they attract residents of every age and background.",
+   "a": "variety",
+   "d": [
+    [
+     "risk",
+     "1|risk|isim"
+    ],
+    [
+     "evidence",
+     "1|evidence|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ],
+    [
+     "human",
+     "1|human|isim"
+    ]
+   ],
+   "tr": "Kent parkları, spor ve müzik etkinliklerinden okumaya uygun sakin köşelere kadar geniş bir etkinlik {çeşitliliği} sunar; bu yüzden her yaştan ve geçmişten sakini kendine çeker.",
+   "konu": "kent"
+  },
+  "not": "Sıfatı various: a variety of activities = various activities (çeşitli etkinlikler). Tekil isimle 'tür' de olur: a new variety of rice = yeni bir pirinç çeşidi."
+ },
+ {
+  "id": "1|likely|sıfat",
+  "o": {
+   "en": "It is {likely} to rain tomorrow, so take an umbrella.",
+   "tr": "Yarın yağmur yağması {muhtemel}, bu yüzden bir şemsiye al.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Children who grow up in households where books are available are ---- to develop strong reading skills, whereas those without access to books tend to fall behind in primary school.",
+   "a": "likely",
+   "d": [
+    [
+     "common",
+     "1|common|sıfat"
+    ],
+    [
+     "low",
+     "1|low|sıfat"
+    ],
+    [
+     "old",
+     "1|old|sıfat"
+    ],
+    [
+     "small",
+     "1|small|sıfat"
+    ]
+   ],
+   "tr": "Evde kitaba ulaşabilen çocukların güçlü okuma becerileri geliştirmesi {muhtemeldir}; kitaba erişimi olmayanlar ise ilkokulda geride kalma eğilimindedir.",
+   "konu": "eğitim"
+  },
+  "not": "be likely to + yalın fiil: 'muhtemelen yapar'. 'be able to' (yapabilmek) ile karıştırılmasın."
+ },
+ {
+  "id": "1|usually|zarf",
+  "o": {
+   "en": "She {usually} walks to work, but today she took the bus.",
+   "tr": "O {genellikle} işe yürüyerek gider, ama bugün otobüse bindi.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Surveys of household work show that cooking and cleaning in families with children ---- fall to the mother, although fathers in younger generations share these tasks more often than before.",
+   "a": "usually",
+   "d": [
+    [
+     "highly",
+     "1|highly|zarf"
+    ],
+    [
+     "too",
+     "1|too|zarf"
+    ],
+    [
+     "then",
+     "1|then|zarf"
+    ],
+    [
+     "already",
+     "1|already|zarf"
+    ]
+   ],
+   "tr": "Hane içi işlere ilişkin anketler, çocuklu ailelerde yemek yapma ve temizlik işlerinin {genellikle} anneye düştüğünü, ancak genç kuşaklardaki babaların bu görevleri eskiye göre daha sık paylaştığını gösteriyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|discrepancy|isim",
+  "o": {
+   "en": "There was a {discrepancy} between his story and the facts.",
+   "tr": "Anlattıkları ile gerçekler arasında bir {tutarsızlık} vardı.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "Auditors noticed a ---- between the number of students recorded in official school files and the number actually attending classes, and they asked the administration to explain the difference.",
+   "a": "discrepancy",
+   "d": [
+    [
+     "reluctance",
+     "1|reluctance|isim"
+    ],
+    [
+     "hypothesis",
+     "1|hypothesis|isim"
+    ],
+    [
+     "scrutiny",
+     "1|scrutiny|isim"
+    ],
+    [
+     "depletion",
+     "1|depletion|isim"
+    ]
+   ],
+   "tr": "Denetçiler, resmî okul dosyalarında kayıtlı öğrenci sayısı ile derslere fiilen katılanların sayısı arasında bir {tutarsızlık} fark etti ve yönetimden farkı açıklamasını istedi.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|disparity|isim",
+  "o": {
+   "en": "There is a big {disparity} in school quality between the two towns.",
+   "tr": "İki kasaba arasında okul kalitesi bakımından büyük bir {uçurum} var.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Historians of the nineteenth century note a sharp ---- between wealthy factory owners and poor workers in many industrial cities, where families in crowded housing lived beside large private mansions.",
+   "a": "disparity",
+   "d": [
+    [
+     "tendency",
+     "1|tendency|isim"
+    ],
+    [
+     "misconception",
+     "1|misconception|isim"
+    ],
+    [
+     "revenue",
+     "1|revenue|isim"
+    ],
+    [
+     "drawback",
+     "1|drawback|isim"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyıl tarihçileri, ailelerin büyük özel konakların hemen yanında, kalabalık konutlarda yaşadığı birçok sanayi kentinde, zengin fabrika sahipleri ile yoksul işçiler arasında keskin bir {eşitsizlik} olduğunu belirtiyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|hindrance|isim",
+  "o": {
+   "en": "Heavy snow was a {hindrance} to the travellers.",
+   "tr": "Yoğun kar, yolcular için bir {engeldi}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Researchers in rural areas found that poor roads were a serious ---- to girls' education, because long journeys to school were unsafe and families preferred to keep daughters at home.",
+   "a": "hindrance",
+   "d": [
+    [
+     "allegation",
+     "1|allegation|isim"
+    ],
+    [
+     "endurance",
+     "1|endurance|isim"
+    ],
+    [
+     "surplus",
+     "1|surplus|isim"
+    ],
+    [
+     "aftermath",
+     "1|aftermath|isim"
+    ]
+   ],
+   "tr": "Kırsal alanlardaki araştırmacılar, okula giden uzun yollar güvenli olmadığı ve aileler kızlarını evde tutmayı tercih ettiği için kötü yolların kızların eğitimi önünde ciddi bir {engel} olduğunu buldu.",
+   "konu": "eğitim"
+  },
+  "not": "hindrance (isim) + to: 'a hindrance to sth'. Fiil hâli 'hinder' + nesne (edatsız)."
+ },
+ {
+  "id": "1|rationale|isim",
+  "o": {
+   "en": "The manager explained the {rationale} for the change: the old system cost too much.",
+   "tr": "Yönetici değişikliğin {gerekçesini} açıkladı: eski sistem çok pahalıya geliyordu.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "The city council published the ---- behind its plan to close the centre to private cars, arguing that cleaner air and safer streets would encourage more people to walk and shop there.",
+   "a": "rationale",
+   "d": [
+    [
+     "deprivation",
+     "1|deprivation|isim"
+    ],
+    [
+     "depletion",
+     "1|depletion|isim"
+    ],
+    [
+     "scarcity",
+     "1|scarcity|isim"
+    ],
+    [
+     "deficiency",
+     "1|deficiency|isim"
+    ]
+   ],
+   "tr": "Belediye meclisi, daha temiz havanın ve daha güvenli sokakların daha fazla insanı orada yürümeye ve alışveriş yapmaya teşvik edeceğini savunarak, kent merkezini özel araçlara kapatma planının arkasındaki {gerekçeyi} yayımladı.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|practice|isim",
+  "o": {
+   "en": "In this company, working from home on Fridays is a common {practice}.",
+   "tr": "Bu şirkette cuma günleri evden çalışmak yaygın bir {uygulamadır}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "In many countries, the ---- of hiring relatives for public jobs has been criticised as unfair, because it gives less qualified candidates an advantage over others.",
+   "a": "practice",
+   "d": [
+    [
+     "variety",
+     "1|variety|isim"
+    ],
+    [
+     "risk",
+     "1|risk|isim"
+    ],
+    [
+     "sleep",
+     "1|sleep|isim"
+    ],
+    [
+     "temperature",
+     "1|temperature|isim"
+    ]
+   ],
+   "tr": "Birçok ülkede kamu kadrolarına akraba atama {uygulaması}, daha az nitelikli adaylara başkalarına karşı avantaj sağladığı için adaletsiz olarak eleştirildi.",
+   "konu": "siyaset"
+  },
+  "not": "İngiliz yazımında isim 'practice', fiil 'practise'. Amerikan yazımında ikisi de 'practice'."
+ },
+ {
+  "id": "1|justification|isim",
+  "o": {
+   "en": "He gave no {justification} for being late, and the manager was angry.",
+   "tr": "Geç kalması için hiçbir {haklı gerekçe} göstermedi ve müdür kızdı.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Critics claimed that there was no ---- for raising entrance fees at public museums, since visitor numbers were already low and the money would not be used to improve the collections.",
+   "a": "justification",
+   "d": [
+    [
+     "endurance",
+     "1|endurance|isim"
+    ],
+    [
+     "surplus",
+     "1|surplus|isim"
+    ],
+    [
+     "retaliation",
+     "1|retaliation|isim"
+    ],
+    [
+     "aftermath",
+     "1|aftermath|isim"
+    ]
+   ],
+   "tr": "Eleştirmenler, ziyaretçi sayıları zaten düşük olduğundan ve elde edilecek para koleksiyonları geliştirmek için kullanılmayacağından devlet müzelerinin giriş ücretlerini artırmanın hiçbir {haklı gerekçesi} olmadığını öne sürdü.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|premise|isim",
+  "o": {
+   "en": "The {premise} of the plan is simple: people save more when saving is easy.",
+   "tr": "Planın {temel kabulü} basit: tasarruf kolay olduğunda insanlar daha çok tasarruf eder.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "The whole argument rests on the ---- that people always act in their own economic interest, an assumption that many sociologists reject because it ignores habit, emotion and social pressure.",
+   "a": "premise",
+   "d": [
+    [
+     "surplus",
+     "1|surplus|isim"
+    ],
+    [
+     "endurance",
+     "1|endurance|isim"
+    ],
+    [
+     "resentment",
+     "1|resentment|isim"
+    ],
+    [
+     "displacement",
+     "1|displacement|isim"
+    ]
+   ],
+   "tr": "Bütün argüman, insanların her zaman kendi ekonomik çıkarlarına göre hareket ettiği şeklindeki {öncüle} dayanıyor; birçok sosyolog alışkanlığı, duyguyu ve toplumsal baskıyı göz ardı ettiği için bu varsayımı reddediyor.",
+   "konu": "felsefe"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|hypothesis|isim",
+  "o": {
+   "en": "Our {hypothesis} was that students sleep better after exercise.",
+   "tr": "{Hipotezimiz}, öğrencilerin egzersizden sonra daha iyi uyuduğuydu.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "The researchers tested the ---- that children who learn music at an early age develop stronger memory, but their results showed no clear difference between the two groups.",
+   "a": "hypothesis",
+   "d": [
+    [
+     "depletion",
+     "1|depletion|isim"
+    ],
+    [
+     "reluctance",
+     "1|reluctance|isim"
+    ],
+    [
+     "deprivation",
+     "1|deprivation|isim"
+    ],
+    [
+     "apprehension",
+     "1|apprehension|isim"
+    ]
+   ],
+   "tr": "Araştırmacılar, erken yaşta müzik öğrenen çocukların daha güçlü bir belleğe sahip olduğu {hipotezini} sınadı, ancak sonuçları iki grup arasında net bir fark göstermedi.",
+   "konu": "eğitim"
+  },
+  "not": "Çoğulu 'hypotheses' (-es, okunuşu da değişir)."
+ },
+ {
+  "id": "1|assertion|isim",
+  "o": {
+   "en": "Her {assertion} that the bus was late was not true; she had simply woken up late.",
+   "tr": "Otobüsün geç kaldığı yönündeki {iddiası} doğru değildi; o sadece geç uyanmıştı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Historians have found little evidence to support the ---- that the city was founded by sailors, because no written record or object from that period points to any connection with the sea.",
+   "a": "assertion",
+   "d": [
+    [
+     "proportion",
+     "1|proportion|isim"
+    ],
+    [
+     "breakthrough",
+     "1|breakthrough|isim"
+    ],
+    [
+     "adversity",
+     "1|adversity|isim"
+    ],
+    [
+     "deterioration",
+     "1|deterioration|isim"
+    ]
+   ],
+   "tr": "Tarihçiler, o döneme ait hiçbir yazılı kayıt ya da nesne denizle herhangi bir bağlantıya işaret etmediği için şehrin denizciler tarafından kurulduğu {iddiasını} destekleyecek çok az kanıt buldu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ }
+]

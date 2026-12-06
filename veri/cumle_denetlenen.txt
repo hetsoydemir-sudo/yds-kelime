@@ -9,3 +9,15 @@ dalga1-06  # 50 kart, denetlendi (6 Ara): 9 kart düzeltildi
 dalga1-08  # 50 kart, denetlendi (6 Ara): 4 kart düzeltildi
 dalga1-09  # 50 kart, denetlendi (6 Ara): 6 kart düzeltildi
 dalga1-10  # 50 kart, denetlendi (6 Ara): 13 kart düzeltildi
+dalga2-01  # 50 kart, Sonnet yazdı, Opus iki kez denetledi (6 Ara): 19 + 11 kart düzeltildi
+dalga2-02  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 17 kart düzeltildi (14 Türkçe)
+dalga2-05  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 15 kart düzeltildi (10 Türkçe)
+dalga2-03  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 14 kart düzeltildi (1 ikinci doğru şık, 9 Türkçe)
+dalga2-04  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 12 kart düzeltildi (10 Türkçe)
+dalga2-06  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 9 kart düzeltildi (1 ikinci doğru şık, 4 içerik)
+dalga2-07  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 16 kart düzeltildi (3 anlam: ayrı kart olan kalıp, 7 Türkçe)
+dalga2-11  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 7 kart düzeltildi
+dalga2-08  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 8 kart düzeltildi (1 sınırda ikinci doğru şık)
+dalga2-09  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 7 kart düzeltildi
+dalga2-10  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 7 kart düzeltildi (2 sınırda ikinci doğru şık)
+dalga2-12  # 50 kart, Opus yazdı + Opus denetledi (6 Ara): 8 kart düzeltildi

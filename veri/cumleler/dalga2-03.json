@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "1|adversity|isim",
+  "o": {
+   "en": "She stayed hopeful in the face of {adversity}, even after losing her job and her home.",
+   "tr": "İşini ve evini kaybettikten sonra bile {zorluklar} karşısında umudunu yitirmedi.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Historians note that many immigrant communities in nineteenth-century port cities built mutual aid societies, which helped families survive periods of ---- such as unemployment, illness or the sudden death of a breadwinner.",
+   "a": "adversity",
+   "d": [
+    [
+     "access",
+     "1|access|isim"
+    ],
+    [
+     "breakthrough",
+     "1|breakthrough|isim"
+    ],
+    [
+     "proportion",
+     "1|proportion|isim"
+    ],
+    [
+     "significance",
+     "1|significance|isim"
+    ]
+   ],
+   "tr": "Tarihçiler, on dokuzuncu yüzyılda liman kentlerindeki pek çok göçmen topluluğunun yardımlaşma dernekleri kurduğunu, bu derneklerin de ailelerin işsizlik, hastalık ya da evin geçimini sağlayan kişinin ani ölümü gibi {sıkıntılı} dönemleri atlatmasına yardım ettiğini belirtiyor.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|impairment|isim",
+  "o": {
+   "en": "After the accident, he developed a hearing {impairment}, so he now uses a hearing aid.",
+   "tr": "Kazadan sonra onda işitme {bozukluğu} ortaya çıktı, bu yüzden artık işitme cihazı kullanıyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Under the new regulations, students with a visual ---- are entitled to receive exam papers in large print or to have the questions read aloud by a member of staff.",
+   "a": "impairment",
+   "d": [
+    [
+     "access",
+     "1|access|isim"
+    ],
+    [
+     "circumstance",
+     "1|circumstance|isim"
+    ],
+    [
+     "breakthrough",
+     "1|breakthrough|isim"
+    ],
+    [
+     "significance",
+     "1|significance|isim"
+    ]
+   ],
+   "tr": "Yeni düzenlemelere göre görme {bozukluğu} olan öğrenciler, sınav kâğıtlarını büyük puntolu olarak alma ya da soruları bir görevliye yüksek sesle okutma hakkına sahip.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|detrimental|sıfat",
+  "o": {
+   "en": "Too much screen time can be {detrimental} to children's sleep.",
+   "tr": "Ekran karşısında çok fazla zaman geçirmek çocukların uykusuna {zararlı} olabilir.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Doctors and sociologists agree that long working hours without proper rest can be ---- to both physical health and family life, as tired parents have less time and energy for their children.",
+   "a": "detrimental",
+   "d": [
+    [
+     "reliable",
+     "1|reliable|sıfat"
+    ],
+    [
+     "familiar",
+     "1|familiar|sıfat"
+    ],
+    [
+     "obvious",
+     "1|obvious|sıfat"
+    ],
+    [
+     "diverse",
+     "1|diverse|sıfat"
+    ]
+   ],
+   "tr": "Doktorlar ve sosyologlar, yeterince dinlenmeden uzun saatler çalışmanın hem beden sağlığına hem de aile yaşamına {zararlı} olabileceği konusunda hemfikir; çünkü yorgun ebeveynlerin çocuklarına ayıracak daha az zamanı ve enerjisi oluyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|conducive|sıfat",
+  "o": {
+   "en": "A quiet, tidy room is {conducive} to studying.",
+   "tr": "Sessiz ve düzenli bir oda ders çalışmaya {elverişlidir}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Many economists argue that political stability and a fair legal system are highly ---- to long-term economic growth, because investors are more willing to commit money when rules are predictable.",
+   "a": "conducive",
+   "d": [
+    [
+     "temporary",
+     "1|temporary|sıfat"
+    ],
+    [
+     "persistent",
+     "1|persistent|sıfat"
+    ],
+    [
+     "plausible",
+     "1|plausible|sıfat"
+    ],
+    [
+     "reluctant",
+     "1|reluctant|sıfat"
+    ]
+   ],
+   "tr": "Pek çok ekonomiste göre siyasi istikrar ve adil bir hukuk sistemi uzun vadeli ekonomik büyümeye son derece {elverişlidir}; çünkü yatırımcılar, kurallar öngörülebilir olduğunda para yatırmaya daha istekli olur.",
+   "konu": "ekonomi"
+  },
+  "not": "conducive to + isim ya da -ing: '-e elverişli'. Örn. conducive to learning (öğrenmeye elverişli)."
+ },
+ {
+  "id": "1|inherent|sıfat",
+  "o": {
+   "en": "Some risk is {inherent} in farming because the weather is never certain.",
+   "tr": "Havanın nasıl olacağı hiçbir zaman kesin olmadığı için tarımın {doğasında} bir miktar risk vardır.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Some political philosophers argue that the tensions ---- in democracy can never be fully removed, since a system built on free debate will always bring opposing interests into the open.",
+   "a": "inherent",
+   "d": [
+    [
+     "mutual",
+     "1|mutual|sıfat"
+    ],
+    [
+     "feasible",
+     "1|feasible|sıfat"
+    ],
+    [
+     "insufficient",
+     "1|insufficient|sıfat"
+    ],
+    [
+     "equivalent",
+     "1|equivalent|sıfat"
+    ]
+   ],
+   "tr": "Bazı siyaset felsefecilerine göre demokrasinin {doğasında olan} gerilimler hiçbir zaman tamamen ortadan kaldırılamaz; çünkü özgür tartışmaya dayanan bir sistem karşıt çıkarları her zaman gün yüzüne çıkarır.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|common|sıfat",
+  "o": {
+   "en": "Bicycles are very {common} in this city, so the roads have wide bike lanes.",
+   "tr": "Bu şehirde bisiklet çok {yaygın}, bu yüzden yollarda geniş bisiklet şeritleri var.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Sociologists report that loneliness is becoming increasingly ---- among older people who live alone, especially in large cities where neighbours rarely know one another.",
+   "a": "common",
+   "d": [
+    [
+     "low",
+     "1|low|sıfat"
+    ],
+    [
+     "mental",
+     "1|mental|sıfat"
+    ],
+    [
+     "healthy",
+     "1|healthy|sıfat"
+    ],
+    [
+     "modern",
+     "1|modern|sıfat"
+    ]
+   ],
+   "tr": "Sosyologlara göre yalnızlık, yalnız yaşayan yaşlılar arasında, özellikle de komşuların birbirini pek tanımadığı büyük şehirlerde giderek daha {yaygın} hâle geliyor.",
+   "konu": "toplum"
+  },
+  "not": "common'ın 'ortak' anlamı da var: a common language (ortak dil), have sth in common (ortak yanı olmak)."
+ },
+ {
+  "id": "1|intrinsic|sıfat",
+  "o": {
+   "en": "Many believe every human life has {intrinsic} value, whatever a person can or cannot do.",
+   "tr": "Pek çok kişiye göre her insan hayatı, kişinin neyi yapıp neyi yapamadığından bağımsız olarak {özünde} değerlidir.",
+   "konu": "felsefe"
+  },
+  "s": {
+   "en": "Unlike economists, who often judge education by its effect on future income, some philosophers insist that knowledge has ---- value and is worth pursuing for its own sake.",
+   "a": "intrinsic",
+   "d": [
+    [
+     "negligible",
+     "1|negligible|sıfat"
+    ],
+    [
+     "superficial",
+     "1|superficial|sıfat"
+    ],
+    [
+     "temporary",
+     "1|temporary|sıfat"
+    ],
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ]
+   ],
+   "tr": "Eğitimi çoğu zaman gelecekteki gelire etkisine göre değerlendiren ekonomistlerin aksine bazı felsefeciler, bilginin {kendi özünde} değerli olduğunu, başka hiçbir yarar sağlamasa da peşinden gidilmeye değdiğini savunur.",
+   "konu": "eğitim"
+  },
+  "not": "intrinsic (içsel, özünde olan) ↔ extrinsic (dışsal). Psikolojide intrinsic motivation: içsel güdülenme."
+ },
+ {
+  "id": "1|extrinsic|sıfat",
+  "o": {
+   "en": "Some students study only for {extrinsic} rewards, such as good marks or money.",
+   "tr": "Bazı öğrenciler yalnızca iyi not ya da para gibi {dışsal} ödüller için ders çalışır.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Some psychologists have found that when employees are motivated mainly by ---- factors such as bonuses and fear of punishment, rather than by genuine interest in their work, their creativity may suffer.",
+   "a": "extrinsic",
+   "d": [
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "meticulous",
+     "1|meticulous|sıfat"
+    ],
+    [
+     "subsequent",
+     "1|subsequent|sıfat"
+    ],
+    [
+     "robust",
+     "1|robust|sıfat"
+    ]
+   ],
+   "tr": "Bazı psikologlar, çalışanlar işlerine duydukları gerçek ilgiden çok prim ve ceza korkusu gibi {dışsal} etkenlerle güdülendiğinde yaratıcılıklarının zarar görebileceğini ortaya koymuştur.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|indispensable|sıfat",
+  "o": {
+   "en": "For many travellers, a phone has become {indispensable}; they cannot go anywhere without it.",
+   "tr": "Pek çok gezgin için telefon {vazgeçilmez} hâle geldi; onsuz hiçbir yere gidemiyorlar.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In many rural areas in the nineteenth century, the local blacksmith was considered ---- to village life, since farmers depended on him to repair the tools they used every day.",
+   "a": "indispensable",
+   "d": [
+    [
+     "equivalent",
+     "1|equivalent|sıfat"
+    ],
+    [
+     "incompatible",
+     "1|incompatible|sıfat"
+    ],
+    [
+     "insufficient",
+     "1|insufficient|sıfat"
+    ],
+    [
+     "abundant",
+     "1|abundant|sıfat"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda pek çok kırsal bölgede köy demircisi köy yaşamı için {vazgeçilmez} sayılırdı; çünkü çiftçiler her gün kullandıkları aletleri onarması için ona muhtaçtı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|generally|zarf",
+  "o": {
+   "en": "In my country, shops {generally} close at nine, but some stay open later.",
+   "tr": "Benim ülkemde dükkânlar {genellikle} saat dokuzda kapanır ama bazıları daha geç saate kadar açık kalır.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Although there are notable exceptions, research shows that children whose parents read to them at home ---- find it easier to learn to read at school.",
+   "a": "generally",
+   "d": [
+    [
+     "always",
+     "1|always|zarf"
+    ],
+    [
+     "very",
+     "1|very|zarf"
+    ],
+    [
+     "highly",
+     "1|highly|zarf"
+    ],
+    [
+     "far",
+     "1|far|zarf"
+    ]
+   ],
+   "tr": "Önemli istisnalar olsa da araştırmalar, anne babası evde onlara kitap okuyan çocukların okulda okumayı {genellikle} daha kolay öğrendiğini gösteriyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|arbitrary|sıfat",
+  "o": {
+   "en": "The manager's decisions seemed {arbitrary}; nobody understood the reasons behind them.",
+   "tr": "Müdürün kararları {keyfî} görünüyordu; kimse bu kararların ardındaki nedenleri anlamıyordu.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Historians often describe the taxes imposed by some medieval rulers as ----, since the amount people had to pay depended on the ruler's wishes rather than on any fixed rule.",
+   "a": "arbitrary",
+   "d": [
+    [
+     "insufficient",
+     "1|insufficient|sıfat"
+    ],
+    [
+     "accurate",
+     "1|accurate|sıfat"
+    ],
+    [
+     "mutual",
+     "1|mutual|sıfat"
+    ],
+    [
+     "feasible",
+     "1|feasible|sıfat"
+    ]
+   ],
+   "tr": "Tarihçiler, bazı Orta Çağ hükümdarlarının koyduğu vergileri çoğu zaman {keyfî} olarak nitelendirir; çünkü halkın ödemesi gereken miktar herhangi bir sabit kurala değil, hükümdarın isteğine bağlıydı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|ambiguous|sıfat",
+  "o": {
+   "en": "The sign was {ambiguous}, so half the visitors went left and half went right.",
+   "tr": "Tabela {muğlaktı}, bu yüzden ziyaretçilerin yarısı sola, yarısı sağa gitti.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Because the wording of the contract was ----, the two companies interpreted the same clause in completely different ways and eventually had to settle their dispute in court.",
+   "a": "ambiguous",
+   "d": [
+    [
+     "consistent",
+     "1|consistent|sıfat"
+    ],
+    [
+     "coherent",
+     "1|coherent|sıfat"
+    ],
+    [
+     "viable",
+     "1|viable|sıfat"
+    ],
+    [
+     "abundant",
+     "1|abundant|sıfat"
+    ]
+   ],
+   "tr": "Sözleşmenin ifadesi {muğlak} olduğu için iki şirket aynı maddeyi bambaşka biçimlerde yorumladı ve sonunda anlaşmazlıklarını mahkemede çözmek zorunda kaldı.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|explicit|sıfat",
+  "o": {
+   "en": "The teacher gave {explicit} instructions, so nobody was confused about the homework.",
+   "tr": "Öğretmen {açık} talimatlar verdi, bu yüzden ödev konusunda kimsenin kafası karışmadı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Whereas earlier versions of the law only hinted at the issue, the new act is fully ---- about workers' rights, stating clearly how many hours they may work each week.",
+   "a": "explicit",
+   "d": [
+    [
+     "compatible",
+     "1|compatible|sıfat"
+    ],
+    [
+     "deficient",
+     "1|deficient|sıfat"
+    ],
+    [
+     "preliminary",
+     "1|preliminary|sıfat"
+    ],
+    [
+     "reluctant",
+     "1|reluctant|sıfat"
+    ]
+   ],
+   "tr": "Yasanın önceki hâlleri konuya yalnızca üstü kapalı değinirken yeni yasa işçi hakları konusunda tamamen {net}; çalışanların her hafta kaç saat çalışabileceğini açıkça belirtiyor.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|able|sıfat",
+  "o": {
+   "en": "After a year of lessons, she was {able} to read simple books in Spanish.",
+   "tr": "Bir yıl ders aldıktan sonra İspanyolca basit kitapları {okuyabiliyordu}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Thanks to the ramps and lifts installed during the renovation, wheelchair users are now ---- to visit every floor of the museum without needing help from staff.",
+   "a": "able",
+   "d": [
+    [
+     "common",
+     "1|common|sıfat"
+    ],
+    [
+     "healthy",
+     "1|healthy|sıfat"
+    ],
+    [
+     "late",
+     "1|late|sıfat"
+    ],
+    [
+     "similar",
+     "1|similar|sıfat"
+    ]
+   ],
+   "tr": "Yenileme sırasında yapılan rampalar ve asansörler sayesinde tekerlekli sandalye kullanıcıları artık personelden yardım almadan müzenin her katını {gezebiliyor}.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|implicit|sıfat",
+  "o": {
+   "en": "Nobody wrote it down, but there was an {implicit} rule: never leave before the manager.",
+   "tr": "Kimse yazıya dökmemişti ama {örtük} bir kural vardı: Müdürden önce asla işten çıkılmazdı.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Although the expectation that the eldest son would care for his ageing parents was rarely stated openly, it was ---- in many traditional customs and was widely understood.",
+   "a": "implicit",
+   "d": [
+    [
+     "compatible",
+     "1|compatible|sıfat"
+    ],
+    [
+     "intensive",
+     "1|intensive|sıfat"
+    ],
+    [
+     "fragile",
+     "1|fragile|sıfat"
+    ],
+    [
+     "deficient",
+     "1|deficient|sıfat"
+    ]
+   ],
+   "tr": "Büyük oğlun yaşlanan anne babasına bakacağı beklentisi nadiren açıkça dile getirilse de pek çok gelenekte {örtük} olarak yer alıyordu ve herkesçe biliniyordu.",
+   "konu": "antropoloji"
+  },
+  "not": "implicit (örtük, açıkça söylenmeyen) ↔ explicit (açıkça söylenen, net). İkisi zıt anlamlıdır."
+ },
+ {
+  "id": "1|plausible|sıfat",
+  "o": {
+   "en": "His excuse sounded {plausible}, so the teacher believed him.",
+   "tr": "Bahanesi {akla yatkın} geliyordu, bu yüzden öğretmen ona inandı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Since no written records from the period have survived, historians can only offer ---- explanations for why the settlement was suddenly abandoned, such as a long drought or an outbreak of disease.",
+   "a": "plausible",
+   "d": [
+    [
+     "rigorous",
+     "1|rigorous|sıfat"
+    ],
+    [
+     "exhaustive",
+     "1|exhaustive|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ],
+    [
+     "intrinsic",
+     "1|intrinsic|sıfat"
+    ]
+   ],
+   "tr": "O döneme ait hiçbir yazılı kayıt günümüze ulaşmadığı için tarihçiler, yerleşim yerinin neden birdenbire terk edildiğine dair uzun bir kuraklık ya da bir salgın gibi yalnızca {akla yatkın} açıklamalar sunabiliyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|negligible|sıfat",
+  "o": {
+   "en": "The difference between the two schools' results was {negligible}, so parents chose the nearer one.",
+   "tr": "İki okulun sonuçları arasındaki fark {önemsizdi}, bu yüzden veliler yakın olanı seçti.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "The study concluded that the new tax had a ---- effect on consumer behaviour, since, right from the start, shoppers kept buying the same products in almost exactly the same quantities as before.",
+   "a": "negligible",
+   "d": [
+    [
+     "persistent",
+     "1|persistent|sıfat"
+    ],
+    [
+     "temporary",
+     "1|temporary|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ],
+    [
+     "consistent",
+     "1|consistent|sıfat"
+    ]
+   ],
+   "tr": "Araştırma, yeni verginin tüketici davranışı üzerinde {ihmal edilebilir} bir etkisi olduğu sonucuna vardı; çünkü alışveriş yapanlar en başından beri aynı ürünleri neredeyse tıpatıp eskisi kadar almayı sürdürdü.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|marginal|sıfat",
+  "o": {
+   "en": "The new road made only a {marginal} difference; the traffic is still terrible.",
+   "tr": "Yeni yol yalnızca {çok az} bir fark yarattı; trafik hâlâ berbat.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Although the government spent large sums on the campaign, surveys found only ---- improvements in public awareness of the issue, leading critics to question whether the money had been well used.",
+   "a": "marginal",
+   "d": [
+    [
+     "robust",
+     "1|robust|sıfat"
+    ],
+    [
+     "conspicuous",
+     "1|conspicuous|sıfat"
+    ],
+    [
+     "subsequent",
+     "1|subsequent|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ]
+   ],
+   "tr": "Hükümetin kampanyaya büyük paralar harcamasına rağmen anketler, kamuoyunun konuya ilişkin farkındalığında yalnızca {sınırlı} bir artış saptadı; bu da eleştirmenlerin paranın iyi kullanılıp kullanılmadığını sorgulamasına yol açtı.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|profound|sıfat",
+  "o": {
+   "en": "The death of her father had a {profound} effect on her; she changed completely.",
+   "tr": "Babasının ölümü onun üzerinde {derin} bir etki bıraktı; tamamen değişti.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "The invention of the printing press in the fifteenth century brought about ---- changes in European society, transforming how knowledge was shared and eventually helping literacy to spread far beyond the clergy.",
+   "a": "profound",
+   "d": [
+    [
+     "insufficient",
+     "1|insufficient|sıfat"
+    ],
+    [
+     "arbitrary",
+     "1|arbitrary|sıfat"
+    ],
+    [
+     "recurrent",
+     "1|recurrent|sıfat"
+    ],
+    [
+     "obsolete",
+     "1|obsolete|sıfat"
+    ]
+   ],
+   "tr": "On beşinci yüzyılda matbaanın icadı, bilginin paylaşılma biçimini dönüştürerek ve zamanla okuryazarlığın din adamlarının çok ötesine yayılmasına yardım ederek Avrupa toplumunda {köklü} değişikliklere yol açtı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|superficial|sıfat",
+  "o": {
+   "en": "He only read the first page, so his knowledge of the book was {superficial}.",
+   "tr": "Kitabın yalnızca ilk sayfasını okumuştu, bu yüzden kitap hakkındaki bilgisi {yüzeyseldi}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Critics argue that much television news offers only a ---- treatment of complex economic issues, reducing them to short headlines instead of explaining their causes in depth.",
+   "a": "superficial",
+   "d": [
+    [
+     "robust",
+     "1|robust|sıfat"
+    ],
+    [
+     "stringent",
+     "1|stringent|sıfat"
+    ],
+    [
+     "concurrent",
+     "1|concurrent|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ]
+   ],
+   "tr": "Eleştirmenlere göre televizyon haberlerinin çoğu, karmaşık ekonomik konuları nedenlerini derinlemesine açıklamak yerine kısa başlıklara indirgeyerek yalnızca {yüzeysel} biçimde ele alıyor.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|rigorous|sıfat",
+  "o": {
+   "en": "Pilots must complete {rigorous} training before they are allowed to fly passengers.",
+   "tr": "Pilotlar, yolcu taşımalarına izin verilmeden önce {sıkı} bir eğitimden geçmek zorundadır.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Before its findings were accepted, the study on child poverty was subjected to ---- review by independent experts, who checked every stage of its data collection and analysis.",
+   "a": "rigorous",
+   "d": [
+    [
+     "sporadic",
+     "1|sporadic|sıfat"
+    ],
+    [
+     "temporary",
+     "1|temporary|sıfat"
+    ],
+    [
+     "plausible",
+     "1|plausible|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ]
+   ],
+   "tr": "Bulguları kabul edilmeden önce çocuk yoksulluğuna ilişkin araştırma, veri toplama ve çözümleme sürecinin her aşamasını denetleyen bağımsız uzmanlarca {titiz} bir incelemeden geçirildi.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|meticulous|sıfat",
+  "o": {
+   "en": "The museum keeps {meticulous} records of every object in its collection.",
+   "tr": "Müze, koleksiyonundaki her eserin kaydını {son derece dikkatli} bir biçimde tutar.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Thanks to the ---- work of successive village priests, who recorded every birth, marriage and death in the parish for over two centuries, historians can trace local families in remarkable detail.",
+   "a": "meticulous",
+   "d": [
+    [
+     "sporadic",
+     "1|sporadic|sıfat"
+    ],
+    [
+     "transient",
+     "1|transient|sıfat"
+    ],
+    [
+     "redundant",
+     "1|redundant|sıfat"
+    ],
+    [
+     "elusive",
+     "1|elusive|sıfat"
+    ]
+   ],
+   "tr": "İki yüzyılı aşkın süre boyunca cemaatlerindeki her doğumu, evliliği ve ölümü kaydeden, birbiri ardına görev yapmış köy rahiplerinin {son derece dikkatli} çalışmaları sayesinde tarihçiler yöredeki ailelerin geçmişini şaşırtıcı bir ayrıntıyla izleyebiliyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|comprehensive|sıfat",
+  "o": {
+   "en": "The guidebook is very {comprehensive}; it covers every museum and restaurant in the city.",
+   "tr": "Rehber kitap çok {kapsamlı}; şehirdeki bütün müzeleri ve restoranları içeriyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Unlike earlier surveys, which focused only on large cities, the new national study provides ---- data on rural poverty, drawing on interviews conducted in every region of the country.",
+   "a": "comprehensive",
+   "d": [
+    [
+     "obsolete",
+     "1|obsolete|sıfat"
+    ],
+    [
+     "gradual",
+     "1|gradual|sıfat"
+    ],
+    [
+     "resilient",
+     "1|resilient|sıfat"
+    ],
+    [
+     "inevitable",
+     "1|inevitable|sıfat"
+    ]
+   ],
+   "tr": "Yalnızca büyük kentlere odaklanan önceki anketlerin aksine yeni ulusal araştırma, ülkenin her bölgesinde yapılan görüşmelere dayanarak kırsal yoksulluk hakkında {kapsamlı} veriler sunuyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|exhaustive|sıfat",
+  "o": {
+   "en": "The police made an {exhaustive} search of the forest but found no trace of the boy.",
+   "tr": "Polis ormanda {ayrıntılı} bir arama yaptı ama çocuğun hiçbir izine rastlamadı.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "Researchers praised the catalogue as ----, since it lists every newspaper published in the country during the nineteenth century, including small local titles that appeared only briefly.",
+   "a": "exhaustive",
+   "d": [
+    [
+     "negligible",
+     "1|negligible|sıfat"
+    ],
+    [
+     "temporary",
+     "1|temporary|sıfat"
+    ],
+    [
+     "sporadic",
+     "1|sporadic|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ]
+   ],
+   "tr": "Ülkede on dokuzuncu yüzyılda yayımlanan her gazeteyi, yalnızca kısa bir süre çıkan küçük yerel gazeteler de dahil olmak üzere listelediği için araştırmacılar kataloğu {eksiksiz} bir çalışma olarak övdü.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|preliminary|sıfat",
+  "o": {
+   "en": "These are only {preliminary} election results; the final count will take two more days.",
+   "tr": "Bunlar seçimin yalnızca {ön} sonuçları; sayımın tamamlanması iki gün daha sürecek.",
+   "konu": "siyaset"
+  },
+  "s": {
+   "en": "Before the full survey began, the researchers carried out a ---- study with a small group of teachers in order to test whether their questions were clear and easy to answer.",
+   "a": "preliminary",
+   "d": [
+    [
+     "fragile",
+     "1|fragile|sıfat"
+    ],
+    [
+     "consistent",
+     "1|consistent|sıfat"
+    ],
+    [
+     "negligible",
+     "1|negligible|sıfat"
+    ],
+    [
+     "reluctant",
+     "1|reluctant|sıfat"
+    ]
+   ],
+   "tr": "Asıl anket başlamadan önce araştırmacılar, sorularının açık ve kolay yanıtlanabilir olup olmadığını sınamak için küçük bir öğretmen grubuyla bir {ön} çalışma yaptı.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|subsequent|sıfat",
+  "o": {
+   "en": "The war ended in 1945, and the {subsequent} years were hard for many families.",
+   "tr": "Savaş 1945'te sona erdi ve {sonraki} yıllar pek çok aile için zor geçti.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Although the first edition of the dictionary contained many errors, ---- editions corrected most of them, and it eventually became a standard reference work.",
+   "a": "subsequent",
+   "d": [
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "transient",
+     "1|transient|sıfat"
+    ],
+    [
+     "redundant",
+     "1|redundant|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ]
+   ],
+   "tr": "Sözlüğün ilk baskısında pek çok hata olmasına rağmen {sonraki} baskılar bunların çoğunu düzeltti ve sözlük zamanla temel bir başvuru kaynağı hâline geldi.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|concurrent|sıfat",
+  "o": {
+   "en": "The festival has three {concurrent} concerts, so you must choose which one to see.",
+   "tr": "Festivalde {eş zamanlı} üç konser var, bu yüzden hangisini izleyeceğinizi seçmeniz gerekiyor.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "The judge ordered that the two prison sentences be ----, meaning that the man would serve both of them at the same time rather than one after the other.",
+   "a": "concurrent",
+   "d": [
+    [
+     "stringent",
+     "1|stringent|sıfat"
+    ],
+    [
+     "disproportionate",
+     "1|disproportionate|sıfat"
+    ],
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "redundant",
+     "1|redundant|sıfat"
+    ]
+   ],
+   "tr": "Yargıç iki hapis cezasının {eş zamanlı} infaz edilmesine karar verdi; yani adam cezaları art arda değil, aynı anda çekecekti.",
+   "konu": "hukuk"
+  },
+  "not": "concurrent (aynı anda) ↔ consecutive (art arda). Hukukta concurrent sentences: cezaların aynı anda çekilmesi."
+ },
+ {
+  "id": "1|consecutive|sıfat",
+  "o": {
+   "en": "It rained for five {consecutive} days, and the river flooded the village.",
+   "tr": "Beş gün {art arda} yağmur yağdı ve nehir taşarak köyü sular altında bıraktı.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Economists commonly say that a country has entered a recession when its total output falls for two ---- quarters, that is, for six months without a break.",
+   "a": "consecutive",
+   "d": [
+    [
+     "robust",
+     "1|robust|sıfat"
+    ],
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "conspicuous",
+     "1|conspicuous|sıfat"
+    ],
+    [
+     "redundant",
+     "1|redundant|sıfat"
+    ]
+   ],
+   "tr": "Ekonomistler genellikle, bir ülkenin toplam üretimi {ardışık} iki çeyrek, yani kesintisiz altı ay boyunca düştüğünde o ülkenin resesyona girdiğini söyler.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|persistent|sıfat",
+  "o": {
+   "en": "The {persistent} noise from the building site kept me awake every night.",
+   "tr": "İnşaat alanından gelen {sürekli} gürültü her gece uykumu kaçırıyordu.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Despite decades of economic growth, the region still suffers from ---- unemployment, with many families having had no regular income for years.",
+   "a": "persistent",
+   "d": [
+    [
+     "temporary",
+     "1|temporary|sıfat"
+    ],
+    [
+     "negligible",
+     "1|negligible|sıfat"
+    ],
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "reluctant",
+     "1|reluctant|sıfat"
+    ]
+   ],
+   "tr": "Onlarca yıllık ekonomik büyümeye rağmen bölge hâlâ {sürekli} bir işsizlikle boğuşuyor; pek çok ailenin yıllardır düzenli bir geliri yok.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|recurrent|sıfat",
+  "o": {
+   "en": "Money problems are a {recurrent} theme in her novels; they appear in every book.",
+   "tr": "Para sıkıntısı, romanlarında {tekrarlayan} bir tema; her kitabında karşımıza çıkıyor.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Historical records show that the river valley suffered ---- floods throughout the Middle Ages, which forced villagers to repair their homes and fields again and again.",
+   "a": "recurrent",
+   "d": [
+    [
+     "mutual",
+     "1|mutual|sıfat"
+    ],
+    [
+     "equivalent",
+     "1|equivalent|sıfat"
+    ],
+    [
+     "ambiguous",
+     "1|ambiguous|sıfat"
+    ],
+    [
+     "indispensable",
+     "1|indispensable|sıfat"
+    ]
+   ],
+   "tr": "Tarihî kayıtlar, nehir vadisinin Orta Çağ boyunca {tekrarlayan} sellerle karşılaştığını ve bunun köylüleri evlerini ve tarlalarını defalarca onarmak zorunda bıraktığını gösteriyor.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|sporadic|sıfat",
+  "o": {
+   "en": "The village has only {sporadic} bus service; sometimes no bus comes for days.",
+   "tr": "Köye yalnızca {düzensiz aralıklarla} otobüs geliyor; bazen günlerce hiç otobüs gelmiyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Rather than a single organised campaign, the workers' protests of the early industrial period consisted of ---- strikes in separate factories, which broke out at different times and usually without warning.",
+   "a": "sporadic",
+   "d": [
+    [
+     "robust",
+     "1|robust|sıfat"
+    ],
+    [
+     "meticulous",
+     "1|meticulous|sıfat"
+    ],
+    [
+     "stringent",
+     "1|stringent|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ]
+   ],
+   "tr": "Sanayileşmenin ilk döneminde işçi protestoları tek bir örgütlü kampanyadan değil, ayrı ayrı fabrikalarda farklı zamanlarda ve çoğu zaman önceden haber vermeden patlak veren, {ara sıra meydana gelen} grevlerden oluşuyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|intermittent|sıfat",
+  "o": {
+   "en": "The internet connection was {intermittent}, so our video call kept stopping.",
+   "tr": "İnternet bağlantısı {kesintiliydi}, bu yüzden görüntülü görüşmemiz sık sık yarıda kalıyordu.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "In many farming regions, children's schooling was traditionally ---- rather than continuous, as pupils were often kept at home during the harvest to help their families in the fields.",
+   "a": "intermittent",
+   "d": [
+    [
+     "coherent",
+     "1|coherent|sıfat"
+    ],
+    [
+     "consistent",
+     "1|consistent|sıfat"
+    ],
+    [
+     "rigorous",
+     "1|rigorous|sıfat"
+    ],
+    [
+     "adequate",
+     "1|adequate|sıfat"
+    ]
+   ],
+   "tr": "Pek çok tarım bölgesinde çocukların eğitimi geleneksel olarak sürekli değil {kesintiliydi}; çünkü öğrenciler hasat zamanı ailelerine tarlada yardım etsinler diye çoğu zaman evde tutulurdu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|transient|sıfat",
+  "o": {
+   "en": "The town has a {transient} population of students who leave after graduation.",
+   "tr": "Kasabanın, mezun olunca ayrılan öğrencilerden oluşan {geçici} bir nüfusu var.",
+   "konu": "nüfus"
+  },
+  "s": {
+   "en": "Psychologists note that the happiness people feel after buying something new is usually ----, fading within a few weeks as they get used to their new possession.",
+   "a": "transient",
+   "d": [
+    [
+     "robust",
+     "1|robust|sıfat"
+    ],
+    [
+     "conspicuous",
+     "1|conspicuous|sıfat"
+    ],
+    [
+     "stringent",
+     "1|stringent|sıfat"
+    ],
+    [
+     "redundant",
+     "1|redundant|sıfat"
+    ]
+   ],
+   "tr": "Psikologlar, insanların yeni bir şey satın aldıktan sonra hissettiği mutluluğun genellikle {geçici} olduğunu ve yeni eşyalarına alıştıkça birkaç hafta içinde söndüğünü belirtiyor.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|viable|sıfat",
+  "o": {
+   "en": "Building a new bridge is too expensive, so a ferry is the only {viable} option.",
+   "tr": "Yeni bir köprü yapmak çok pahalı, bu yüzden tek {uygulanabilir} seçenek feribot.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Since the old coal mines closed, local authorities have struggled to find ---- alternatives that could provide steady jobs for the many workers who lost their livelihoods.",
+   "a": "viable",
+   "d": [
+    [
+     "obscure",
+     "1|obscure|sıfat"
+    ],
+    [
+     "ambiguous",
+     "1|ambiguous|sıfat"
+    ],
+    [
+     "deficient",
+     "1|deficient|sıfat"
+    ],
+    [
+     "preliminary",
+     "1|preliminary|sıfat"
+    ]
+   ],
+   "tr": "Eski kömür madenleri kapandığından beri yerel yönetimler, geçim kaynağını kaybeden çok sayıda işçiye düzenli iş sağlayabilecek {uygulanabilir} seçenekler bulmakta zorlanıyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|obsolete|sıfat",
+  "o": {
+   "en": "Typewriters became {obsolete} when cheap computers appeared.",
+   "tr": "Ucuz bilgisayarlar ortaya çıkınca daktiloların {modası geçti}.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "As factories introduced mechanised looms in the nineteenth century, the skills of many hand weavers became ----, and large numbers of them were forced to look for other work.",
+   "a": "obsolete",
+   "d": [
+    [
+     "dominant",
+     "1|dominant|sıfat"
+    ],
+    [
+     "relevant",
+     "1|relevant|sıfat"
+    ],
+    [
+     "apparent",
+     "1|apparent|sıfat"
+    ],
+    [
+     "gradual",
+     "1|gradual|sıfat"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda fabrikalar mekanik dokuma tezgâhlarını kullanmaya başlayınca pek çok el dokumacısının becerileri {eskimiş} hâle geldi ve bu kişilerin büyük bölümü başka iş aramak zorunda kaldı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|addition|isim",
+  "o": {
+   "en": "The {addition} of a few benches made the old square popular again.",
+   "tr": "Birkaç oturma bankının {eklenmesi} eski meydanı yeniden sevilen bir yer hâline getirdi.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "The ---- of two new foreign languages to the national curriculum, which until then had offered only English, was welcomed by parents who wanted their children to compete in a global job market.",
+   "a": "addition",
+   "d": [
+    [
+     "order",
+     "1|order|isim"
+    ],
+    [
+     "control",
+     "1|control|isim"
+    ],
+    [
+     "level",
+     "1|level|isim"
+    ],
+    [
+     "communication",
+     "1|communication|isim"
+    ]
+   ],
+   "tr": "İki yeni yabancı dilin, o zamana kadar yabancı dil olarak yalnızca İngilizceye yer veren ulusal müfredata {eklenmesi}, çocuklarının küresel iş piyasasında rekabet edebilmesini isteyen veliler tarafından memnuniyetle karşılandı.",
+   "konu": "eğitim"
+  },
+  "not": "addition (ekleme) ile edition (baskı) karıştırılmasın. Kalıp: the addition of X to Y (X'in Y'ye eklenmesi)."
+ },
+ {
+  "id": "1|contentious|sıfat",
+  "o": {
+   "en": "The topic of school uniforms is {contentious}; parents and teachers argue about it every year.",
+   "tr": "Okul üniforması {tartışmalı} bir konu; veliler ve öğretmenler her yıl bu konuyu yeniden tartışıyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "The exact location of the ancient city's original harbour remains highly ---- among archaeologists, who are sharply divided between two competing theories based on very limited evidence.",
+   "a": "contentious",
+   "d": [
+    [
+     "apparent",
+     "1|apparent|sıfat"
+    ],
+    [
+     "accurate",
+     "1|accurate|sıfat"
+    ],
+    [
+     "inevitable",
+     "1|inevitable|sıfat"
+    ],
+    [
+     "susceptible",
+     "1|susceptible|sıfat"
+    ]
+   ],
+   "tr": "Antik kentin asıl limanının tam yeri hâlâ son derece {tartışmalı}: Arkeologlar, çok sınırlı kanıtlara dayanan iki rakip kuram arasında keskin biçimde bölünmüş durumda.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|resilient|sıfat",
+  "o": {
+   "en": "{Resilient} people do not give up easily when life becomes difficult.",
+   "tr": "{Dirençli} insanlar hayat zorlaştığında kolay kolay pes etmez.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Economists found that towns with a wide range of local industries were far more ---- during the crisis, recovering quickly, whereas those that depended on a single factory struggled for years.",
+   "a": "resilient",
+   "d": [
+    [
+     "dominant",
+     "1|dominant|sıfat"
+    ],
+    [
+     "controversial",
+     "1|controversial|sıfat"
+    ],
+    [
+     "apparent",
+     "1|apparent|sıfat"
+    ],
+    [
+     "detrimental",
+     "1|detrimental|sıfat"
+    ]
+   ],
+   "tr": "Ekonomistler, çok çeşitli yerel sanayi kollarına sahip kasabaların kriz sırasında çok daha {dayanıklı} olduğunu ve hızla toparlandığını, tek bir fabrikaya bağımlı olanların ise yıllarca zorlandığını saptadı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|fragile|sıfat",
+  "o": {
+   "en": "Old books are {fragile}, so readers must turn the pages gently.",
+   "tr": "Eski kitaplar {kırılgan} olduğu için okuyucular sayfaları nazikçe çevirmelidir.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "After decades of civil conflict, the peace between the two communities remains ----, and observers fear that even a minor incident could lead to renewed fighting.",
+   "a": "fragile",
+   "d": [
+    [
+     "persistent",
+     "1|persistent|sıfat"
+    ],
+    [
+     "abundant",
+     "1|abundant|sıfat"
+    ],
+    [
+     "exhaustive",
+     "1|exhaustive|sıfat"
+    ],
+    [
+     "explicit",
+     "1|explicit|sıfat"
+    ]
+   ],
+   "tr": "Onlarca yıl süren iç çatışmanın ardından iki topluluk arasındaki barış hâlâ {kırılgan}; gözlemciler küçük bir olayın bile çatışmaların yeniden başlamasına yol açabileceğinden endişe ediyor.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|robust|sıfat",
+  "o": {
+   "en": "These old stone houses are {robust}; they have survived many earthquakes.",
+   "tr": "Bu eski taş evler {sağlam}; pek çok depreme dayandılar.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Because the link between education and income has been confirmed by many large studies in different countries, economists regard the evidence for it as unusually ----.",
+   "a": "robust",
+   "d": [
+    [
+     "superficial",
+     "1|superficial|sıfat"
+    ],
+    [
+     "scarce",
+     "1|scarce|sıfat"
+    ],
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "sporadic",
+     "1|sporadic|sıfat"
+    ]
+   ],
+   "tr": "Eğitim ile gelir arasındaki bağlantı farklı ülkelerde yapılan pek çok büyük araştırmayla doğrulandığı için ekonomistler bu bağlantıya ilişkin kanıtları alışılmadık ölçüde {güçlü} buluyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|coherent|sıfat",
+  "o": {
+   "en": "His story to the police was not {coherent}; first he said one thing, then the opposite.",
+   "tr": "Polise anlattıkları {tutarlı} değildi; önce bir şey söyledi, sonra tam tersini.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "Critics complained that the government's policy was not ----, since it encouraged people to use public transport while at the same time cutting the funds needed to run buses and trains.",
+   "a": "coherent",
+   "d": [
+    [
+     "negligible",
+     "1|negligible|sıfat"
+    ],
+    [
+     "temporary",
+     "1|temporary|sıfat"
+    ],
+    [
+     "intermittent",
+     "1|intermittent|sıfat"
+    ],
+    [
+     "preliminary",
+     "1|preliminary|sıfat"
+    ]
+   ],
+   "tr": "Eleştirmenler hükümetin politikasının {tutarlı} olmadığından yakındı; çünkü politika bir yandan insanları toplu taşımayı kullanmaya teşvik ederken öte yandan otobüs ve trenlerin işletilmesi için gereken fonları kesiyordu.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|contradictory|sıfat",
+  "o": {
+   "en": "The weather reports were {contradictory}: one said sun, the other said rain.",
+   "tr": "Hava durumu raporları {çelişkiliydi}: Biri güneş diyordu, öteki yağmur.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Studies on the effects of social media on teenagers' well-being have produced ---- results, with some showing clear harm and others finding no effect at all.",
+   "a": "contradictory",
+   "d": [
+    [
+     "profound",
+     "1|profound|sıfat"
+    ],
+    [
+     "equivalent",
+     "1|equivalent|sıfat"
+    ],
+    [
+     "gradual",
+     "1|gradual|sıfat"
+    ],
+    [
+     "mutual",
+     "1|mutual|sıfat"
+    ]
+   ],
+   "tr": "Sosyal medyanın ergenlerin iyi oluşu üzerindeki etkilerine dair araştırmalar {çelişkili} sonuçlar ortaya koydu: Bazıları açık bir zarar gösterirken bazıları hiçbir etki bulmadı.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|compatible|sıfat",
+  "o": {
+   "en": "My new flatmate and I are very {compatible}; we both like quiet evenings.",
+   "tr": "Yeni ev arkadaşımla çok {uyumluyuz}; ikimiz de sakin akşamları seviyoruz.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Some economists argue that rapid economic growth is not ---- with protecting the environment, while others believe that new technologies will allow countries to achieve both goals at once.",
+   "a": "compatible",
+   "d": [
+    [
+     "implicit",
+     "1|implicit|sıfat"
+    ],
+    [
+     "ambiguous",
+     "1|ambiguous|sıfat"
+    ],
+    [
+     "abundant",
+     "1|abundant|sıfat"
+    ],
+    [
+     "deficient",
+     "1|deficient|sıfat"
+    ]
+   ],
+   "tr": "Bazı ekonomistler hızlı ekonomik büyümenin çevreyi korumakla {uyumlu} olmadığını savunurken diğerleri yeni teknolojilerin ülkelerin iki hedefe aynı anda ulaşmasını sağlayacağına inanıyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|incompatible|sıfat",
+  "o": {
+   "en": "Working night shifts is often {incompatible} with family life, because parents rarely see their children.",
+   "tr": "Gece vardiyasında çalışmak çoğu zaman aile yaşamıyla {uyumsuzdur}; çünkü anne babalar çocuklarını nadiren görür.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Legal scholars point out that a rule allowing employers to read their workers' private messages would be ---- with the right to privacy, which most modern constitutions clearly protect.",
+   "a": "incompatible",
+   "d": [
+    [
+     "consistent",
+     "1|consistent|sıfat"
+    ],
+    [
+     "equivalent",
+     "1|equivalent|sıfat"
+    ],
+    [
+     "obscure",
+     "1|obscure|sıfat"
+    ],
+    [
+     "ambiguous",
+     "1|ambiguous|sıfat"
+    ]
+   ],
+   "tr": "Hukukçular, işverenlere çalışanların özel mesajlarını okuma izni veren bir kuralın, modern anayasaların çoğunun açıkça koruduğu özel hayatın gizliliği hakkıyla {uyumsuz} olacağına dikkat çekiyor.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|conspicuous|sıfat",
+  "o": {
+   "en": "In his bright red coat, he was very {conspicuous} in the crowd.",
+   "tr": "Parlak kırmızı paltosuyla kalabalığın içinde çok {göze çarpıyordu}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "In the late nineteenth century, many newly rich families spent their money in highly ---- ways, building huge houses and giving expensive parties mainly so that others would notice their wealth.",
+   "a": "conspicuous",
+   "d": [
+    [
+     "meticulous",
+     "1|meticulous|sıfat"
+    ],
+    [
+     "sporadic",
+     "1|sporadic|sıfat"
+    ],
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "rigorous",
+     "1|rigorous|sıfat"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılın sonlarında yeni zenginleşen pek çok aile, asıl olarak başkaları servetlerini fark etsin diye devasa evler yaptırıp pahalı davetler vererek parasını son derece {göze çarpan} biçimlerde harcıyordu.",
+   "konu": "toplum"
+  },
+  "not": "conspicuous consumption: gösterişçi tüketim; sosyoloji ve ekonomide sık geçen bir terim."
+ },
+ {
+  "id": "1|climate|isim",
+  "o": {
+   "en": "Southern Spain has a warm {climate}, so many northern Europeans spend the winter there.",
+   "tr": "İspanya'nın güneyi sıcak bir {iklime} sahip olduğu için pek çok Kuzey Avrupalı kışı orada geçirir.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Many historians believe that a gradual change in the region's ----, which brought longer droughts and poorer harvests, forced early farming communities to move closer to the river valleys.",
+   "a": "climate",
+   "d": [
+    [
+     "order",
+     "1|order|isim"
+    ],
+    [
+     "control",
+     "1|control|isim"
+    ],
+    [
+     "level",
+     "1|level|isim"
+    ],
+    [
+     "communication",
+     "1|communication|isim"
+    ]
+   ],
+   "tr": "Pek çok tarihçiye göre bölgenin {ikliminde} yaşanan, daha uzun kuraklıklara ve daha kötü hasatlara yol açan aşamalı bir değişim, ilk tarım topluluklarını nehir vadilerine yaklaşmaya zorladı.",
+   "konu": "tarih"
+  },
+  "not": "climate (iklim): bir yerin uzun dönemli hava koşulları. weather (hava durumu) ise günlük havadır."
+ },
+ {
+  "id": "1|elusive|sıfat",
+  "o": {
+   "en": "For many young people, a secure job remains {elusive}, despite years of trying.",
+   "tr": "Pek çok genç için güvenceli bir iş, yıllardır uğraşmalarına rağmen hâlâ {ulaşılması zor} bir hedef.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Despite decades of research, the exact causes of the collapse of several Bronze Age civilisations in the eastern Mediterranean remain ----, as scholars still disagree about the role of drought, war and trade.",
+   "a": "elusive",
+   "d": [
+    [
+     "transient",
+     "1|transient|sıfat"
+    ],
+    [
+     "superficial",
+     "1|superficial|sıfat"
+    ],
+    [
+     "compelling",
+     "1|compelling|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ]
+   ],
+   "tr": "Onlarca yıllık araştırmaya rağmen Doğu Akdeniz'deki birkaç Tunç Çağı uygarlığının çöküşünün kesin nedenleri hâlâ {tam olarak anlaşılamıyor}; çünkü akademisyenler kuraklığın, savaşın ve ticaretin rolü konusunda görüş birliğine varabilmiş değil.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|stringent|sıfat",
+  "o": {
+   "en": "The airport has {stringent} security rules, so checks take a long time.",
+   "tr": "Havalimanında {sıkı} güvenlik kuralları uygulanıyor, bu yüzden kontroller uzun sürüyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "After several factories were found to be polluting the river, the government introduced more ---- environmental regulations, including heavy fines for companies that failed to meet the new standards.",
+   "a": "stringent",
+   "d": [
+    [
+     "superficial",
+     "1|superficial|sıfat"
+    ],
+    [
+     "marginal",
+     "1|marginal|sıfat"
+    ],
+    [
+     "transient",
+     "1|transient|sıfat"
+    ],
+    [
+     "sporadic",
+     "1|sporadic|sıfat"
+    ]
+   ],
+   "tr": "Birkaç fabrikanın nehri kirlettiği ortaya çıkınca hükümet, yeni standartlara uymayan şirketlere ağır para cezaları da içeren daha {sıkı} çevre düzenlemeleri getirdi.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|redundant|sıfat",
+  "o": {
+   "en": "The word 'free' in 'free gift' is {redundant}, because every gift is free.",
+   "tr": "'Free gift' (bedava hediye) ifadesindeki 'free' sözcüğü {gereksizdir}, çünkü her hediye zaten bedavadır.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Once most public services moved online, many of the paper forms that citizens had previously filled in at local offices became ----, and the offices themselves were gradually closed.",
+   "a": "redundant",
+   "d": [
+    [
+     "robust",
+     "1|robust|sıfat"
+    ],
+    [
+     "predominant",
+     "1|predominant|sıfat"
+    ],
+    [
+     "meticulous",
+     "1|meticulous|sıfat"
+    ],
+    [
+     "rigorous",
+     "1|rigorous|sıfat"
+    ]
+   ],
+   "tr": "Kamu hizmetlerinin çoğu internete taşınınca vatandaşların daha önce yerel bürolarda doldurduğu kâğıt formların birçoğu {gereksiz} hâle geldi ve büroların kendileri de yavaş yavaş kapatıldı.",
+   "konu": "kent"
+  },
+  "not": "İşçiler için be made redundant: işten çıkarılmak (pozisyonu gereksiz sayıldığı için)."
+ },
+ {
+  "id": "1|pervasive|sıfat",
+  "o": {
+   "en": "In the old factory town, the smell of smoke was {pervasive}; it reached every street.",
+   "tr": "Eski fabrika kasabasında duman kokusu {her yere yayılmıştı}; ulaşmadığı tek bir sokak yoktu.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Smartphones have become so ---- in modern society that they now shape almost every area of daily life, from the way people work and shop to the way they meet friends.",
+   "a": "pervasive",
+   "d": [
+    [
+     "obscure",
+     "1|obscure|sıfat"
+    ],
+    [
+     "fragile",
+     "1|fragile|sıfat"
+    ],
+    [
+     "ambiguous",
+     "1|ambiguous|sıfat"
+    ],
+    [
+     "preliminary",
+     "1|preliminary|sıfat"
+    ]
+   ],
+   "tr": "Akıllı telefonlar modern toplumda öylesine {yaygın} hâle geldi ki artık insanların çalışma ve alışveriş biçiminden arkadaşlarıyla tanışma biçimine kadar gündelik yaşamın neredeyse her alanını şekillendiriyor.",
+   "konu": "medya"
+  },
+  "not": ""
+ }
+]

@@ -219,7 +219,7 @@ with sync_playwright() as pw:
     p.click("[data-calis]"); p.wait_for_selector(".calis")
     assert p.locator(".cumle mark.vurgu").count() >= 1, "Cümle içi tanışma cümleyle başlamadı"
     foto(p, "31-cumle-tanis")
-    tc = cevapla(p, limit=30); print("Cümle içi soru tipleri:", tc)
+    tc = cevapla(p, limit=60); print("Cümle içi soru tipleri:", tc)  # tur 20 cevap; tanışmalar da adım sayılır
     assert "işaretli kelimenin anlamı?" in tc, "cümlede anlam sorusu gelmedi"
     r = p.evaluate("""(once) => ({ klasikAyni: JSON.stringify(S.cards) === once, cm: Object.keys(S.cm).length,
       hepsiCumleli: Object.keys(S.cm).every(id => KART.get(id).ex), cn: bugun().cn, n: bugun().n })""", klasik_once)

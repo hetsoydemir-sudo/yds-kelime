@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "1|contention|isim",
+  "o": {
+   "en": "The writer's main {contention} is that homework does not help young children.",
+   "tr": "Yazarın temel {savı}, ev ödevinin küçük çocuklara bir yararı olmadığıdır.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "The historian's central ----, that the decline of the empire began long before its final military defeat, is supported by evidence from tax records showing falling revenues over nearly a century.",
+   "a": "contention",
+   "d": [
+    [
+     "hindrance",
+     "1|hindrance|isim"
+    ],
+    [
+     "resentment",
+     "1|resentment|isim"
+    ],
+    [
+     "aftermath",
+     "1|aftermath|isim"
+    ],
+    [
+     "validity",
+     "1|validity|isim"
+    ]
+   ],
+   "tr": "Tarihçinin, imparatorluğun çöküşünün son askerî yenilgisinden çok önce başladığı yönündeki temel {savı}, yaklaşık bir yüzyıl boyunca gelirlerin düştüğünü gösteren vergi kayıtlarındaki kanıtlarla destekleniyor.",
+   "konu": "tarih"
+  },
+  "not": "contention burada 'sav, iddia' demektir (her contention is that…). 'a point of contention' ise 'anlaşmazlık konusu' anlamına gelir."
+ },
+ {
+  "id": "1|allegation|isim",
+  "o": {
+   "en": "The factory owner denied the {allegation} that workers were forced to stay late without pay.",
+   "tr": "Fabrika sahibi, işçilerin ücret almadan geç saatlere kadar çalışmaya zorlandığı yönündeki {iddiayı} reddetti.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Because the newspaper could not provide any evidence to support its ---- of corruption against a local official, a court ordered it to publish a correction and pay damages.",
+   "a": "allegation",
+   "d": [
+    [
+     "retaliation",
+     "1|retaliation|isim"
+    ],
+    [
+     "resentment",
+     "1|resentment|isim"
+    ],
+    [
+     "expenditure",
+     "1|expenditure|isim"
+    ],
+    [
+     "legitimacy",
+     "1|legitimacy|isim"
+    ]
+   ],
+   "tr": "Gazete, yerel bir yetkiliye yönelttiği yolsuzluk {iddiasını} destekleyecek hiçbir kanıt sunamadığı için mahkeme, gazetenin bir düzeltme yayımlamasına ve tazminat ödemesine karar verdi.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|misconception|isim",
+  "o": {
+   "en": "It is a common {misconception} that adults cannot learn languages; in fact, many do.",
+   "tr": "Yetişkinlerin dil öğrenemeyeceği yaygın bir {yanlış kanıdır}; aslında pek çoğu öğrenir.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Contrary to the popular ---- that people in the Middle Ages believed the Earth was flat, historians have shown that most educated Europeans of that period knew perfectly well that it was round.",
+   "a": "misconception",
+   "d": [
+    [
+     "drawback",
+     "1|drawback|isim"
+    ],
+    [
+     "threshold",
+     "1|threshold|isim"
+    ],
+    [
+     "intervention",
+     "1|intervention|isim"
+    ],
+    [
+     "tendency",
+     "1|tendency|isim"
+    ]
+   ],
+   "tr": "Orta Çağ insanlarının Dünya'nın düz olduğuna inandığı yönündeki yaygın {yanlış kanının} aksine tarihçiler, o dönemin eğitimli Avrupalılarının çoğunun Dünya'nın yuvarlak olduğunu gayet iyi bildiğini göstermiştir.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|perception|isim",
+  "o": {
+   "en": "Light colours change our {perception} of a room, making it seem bigger.",
+   "tr": "Açık renkler bir odaya ilişkin {algımızı} değiştirir ve odanın daha büyük görünmesini sağlar.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Researchers found that the public ---- of the city as dangerous did not change even after official figures showed a steady fall in crime, largely because local television news focused on violent incidents.",
+   "a": "perception",
+   "d": [
+    [
+     "controversy",
+     "1|controversy|isim"
+    ],
+    [
+     "incentive",
+     "1|incentive|isim"
+    ],
+    [
+     "variation",
+     "1|variation|isim"
+    ],
+    [
+     "limitation",
+     "1|limitation|isim"
+    ]
+   ],
+   "tr": "Araştırmacılar, resmî rakamlar suçta istikrarlı bir düşüş gösterdikten sonra bile halkın, kentin tehlikeli olduğu yönündeki {algısının} değişmediğini saptadı; bunun başlıca nedeni, yerel televizyon haberlerinin şiddet olaylarına odaklanmasıydı.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|susceptibility|isim",
+  "o": {
+   "en": "Because of young children's {susceptibility} to advertising, some countries limit TV adverts for them.",
+   "tr": "Küçük çocukların reklamlardan etkilenmeye {yatkınlığı} nedeniyle bazı ülkeler onlara yönelik televizyon reklamlarını sınırlıyor.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Psychologists suggest that people's ---- to false information increases when they feel anxious or isolated, which may explain why rumours spread so rapidly during periods of social crisis.",
+   "a": "susceptibility",
+   "d": [
+    [
+     "insight",
+     "1|insight|isim"
+    ],
+    [
+     "reluctance",
+     "1|reluctance|isim"
+    ],
+    [
+     "integrity",
+     "1|integrity|isim"
+    ],
+    [
+     "accountability",
+     "1|accountability|isim"
+    ]
+   ],
+   "tr": "Psikologlar, insanların kaygılı ya da yalnız hissettiklerinde yanlış bilgiden etkilenmeye {yatkınlıklarının} arttığını öne sürüyor; bu da toplumsal kriz dönemlerinde söylentilerin neden bu kadar hızlı yayıldığını açıklayabilir.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|level|isim",
+  "o": {
+   "en": "Her English is at a good {level}, so she can read newspapers easily.",
+   "tr": "İngilizcesi iyi bir {düzeyde}, bu yüzden gazeteleri kolayca okuyabiliyor.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Surveys conducted in several countries indicate that people with a higher ---- of education are more likely to vote, to volunteer and to trust public institutions than those who left school early.",
+   "a": "level",
+   "d": [
+    [
+     "risk",
+     "1|risk|isim"
+    ],
+    [
+     "practice",
+     "1|practice|isim"
+    ],
+    [
+     "history",
+     "1|history|isim"
+    ],
+    [
+     "evidence",
+     "1|evidence|isim"
+    ]
+   ],
+   "tr": "Birkaç ülkede yapılan anketler, eğitim {düzeyi} daha yüksek olan kişilerin okulu erken bırakanlara göre oy vermeye, gönüllü çalışmalara katılmaya ve kamu kurumlarına güvenmeye daha yatkın olduğunu gösteriyor.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|resilience|isim",
+  "o": {
+   "en": "After losing her job, she showed great {resilience} and started her own business.",
+   "tr": "İşini kaybettikten sonra büyük bir {dayanıklılık} gösterdi ve kendi işini kurdu.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Communities with strong social networks tend to show greater ---- after natural disasters, recovering more quickly as neighbours share resources and help one another rebuild homes and businesses.",
+   "a": "resilience",
+   "d": [
+    [
+     "adversity",
+     "1|adversity|isim"
+    ],
+    [
+     "impairment",
+     "1|impairment|isim"
+    ],
+    [
+     "requirement",
+     "1|requirement|isim"
+    ],
+    [
+     "sovereignty",
+     "1|sovereignty|isim"
+    ]
+   ],
+   "tr": "Güçlü sosyal ağlara sahip topluluklar doğal afetlerden sonra genellikle daha fazla {dayanıklılık} gösterir; komşular kaynaklarını paylaşıp evlerin ve iş yerlerinin yeniden yapılmasına yardım ettiği için daha hızlı toparlanırlar.",
+   "konu": "toplum"
+  },
+  "not": "resilience: zorluktan sonra toparlanabilme; endurance: zorluğa uzun süre katlanabilme. İkisi de 'dayanıklılık' diye çevrilebilir."
+ },
+ {
+  "id": "1|endurance|isim",
+  "o": {
+   "en": "The miners needed great {endurance} to work long hours underground.",
+   "tr": "Madencilerin yer altında uzun saatler çalışabilmek için büyük bir {dayanma gücüne} ihtiyacı vardı.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Long-distance traders who crossed the Sahara in earlier centuries needed remarkable physical ----, since their caravans often travelled for weeks through extreme heat with very limited water.",
+   "a": "endurance",
+   "d": [
+    [
+     "scarcity",
+     "1|scarcity|isim"
+    ],
+    [
+     "surplus",
+     "1|surplus|isim"
+    ],
+    [
+     "displacement",
+     "1|displacement|isim"
+    ],
+    [
+     "hindrance",
+     "1|hindrance|isim"
+    ]
+   ],
+   "tr": "Geçmiş yüzyıllarda Sahra'yı aşan uzun mesafe tüccarlarının olağanüstü bir fiziksel {dayanma gücüne} ihtiyacı vardı; çünkü kervanları çoğu zaman haftalarca aşırı sıcakta ve çok az suyla yol alıyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|deterioration|isim",
+  "o": {
+   "en": "Years without repairs led to the {deterioration} of the old houses in the city centre.",
+   "tr": "Yıllarca onarım yapılmaması, kent merkezindeki eski evlerin durumunun {kötüleşmesine} yol açtı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Doctors and social workers have reported a marked ---- in the mental health of young people during periods of economic crisis, when family incomes fall and job prospects disappear.",
+   "a": "deterioration",
+   "d": [
+    [
+     "awareness",
+     "1|awareness|isim"
+    ],
+    [
+     "incentive",
+     "1|incentive|isim"
+    ],
+    [
+     "controversy",
+     "1|controversy|isim"
+    ],
+    [
+     "significance",
+     "1|significance|isim"
+    ]
+   ],
+   "tr": "Doktorlar ve sosyal hizmet uzmanları, aile gelirlerinin düştüğü ve iş olanaklarının ortadan kalktığı ekonomik kriz dönemlerinde gençlerin ruh sağlığında belirgin bir {kötüleşme} olduğunu bildirdi.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|depletion|isim",
+  "o": {
+   "en": "Too much fishing has caused the {depletion} of fish in the lake.",
+   "tr": "Aşırı avlanma, göldeki balıkların {tükenmesine} yol açtı.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The rapid ---- of underground water reserves, caused by decades of intensive farming, has forced many rural families to abandon their land and move to nearby cities in search of work.",
+   "a": "depletion",
+   "d": [
+    [
+     "assessment",
+     "1|assessment|isim"
+    ],
+    [
+     "reliability",
+     "1|reliability|isim"
+    ],
+    [
+     "deprivation",
+     "1|deprivation|isim"
+    ],
+    [
+     "rationale",
+     "1|rationale|isim"
+    ]
+   ],
+   "tr": "Onlarca yıl süren yoğun tarımın neden olduğu yeraltı su rezervlerinin hızla {tükenmesi}, pek çok kırsal aileyi topraklarını bırakıp iş bulmak için yakındaki kentlere taşınmaya zorladı.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|extinction|isim",
+  "o": {
+   "en": "Hunting brought many animals close to {extinction}, so the government banned it.",
+   "tr": "Avlanma pek çok hayvanı {yok olmanın} eşiğine getirdi; bu yüzden hükümet avlanmayı yasakladı.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "Linguists warn that many minority languages now face ----, because children in these communities increasingly grow up speaking only the dominant national language used in schools and the media.",
+   "a": "extinction",
+   "d": [
+    [
+     "innovation",
+     "1|innovation|isim"
+    ],
+    [
+     "training",
+     "1|training|isim"
+    ],
+    [
+     "injury",
+     "1|injury|isim"
+    ],
+    [
+     "therapy",
+     "1|therapy|isim"
+    ]
+   ],
+   "tr": "Dilbilimciler, pek çok azınlık dilinin artık {yok olma} tehlikesiyle karşı karşıya olduğu konusunda uyarıyor; çünkü bu topluluklardaki çocuklar giderek yalnızca okullarda ve medyada kullanılan baskın ulusal dili konuşarak büyüyor.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|intervention|isim",
+  "o": {
+   "en": "The teacher's quick {intervention} stopped the argument between the two boys.",
+   "tr": "Öğretmenin hızlı {müdahalesi}, iki çocuk arasındaki tartışmayı durdurdu.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Many economists argued that direct government ---- in the housing market was necessary after rents rose so sharply that ordinary workers could no longer afford to live near their workplaces.",
+   "a": "intervention",
+   "d": [
+    [
+     "revenue",
+     "1|revenue|isim"
+    ],
+    [
+     "threshold",
+     "1|threshold|isim"
+    ],
+    [
+     "integrity",
+     "1|integrity|isim"
+    ],
+    [
+     "abundance",
+     "1|abundance|isim"
+    ]
+   ],
+   "tr": "Kiralar, sıradan çalışanların artık iş yerlerine yakın oturmaya gücü yetmeyecek kadar sert yükselince pek çok iktisatçı, devletin konut piyasasına doğrudan {müdahalesinin} gerekli olduğunu savundu.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|work|isim",
+  "o": {
+   "en": "Many people think this novel is the writer's greatest {work}.",
+   "tr": "Pek çok kişi bu romanın yazarın en büyük {eseri} olduğunu düşünüyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Although the composer was largely ignored during his lifetime, his ---- are now performed regularly in concert halls around the world, and scholars study the letters in which he described them.",
+   "a": "works",
+   "d": [
+    [
+     "experiences",
+     "1|experience|isim"
+    ],
+    [
+     "types",
+     "1|type|isim"
+    ],
+    [
+     "levels",
+     "1|level|isim"
+    ],
+    [
+     "technologies",
+     "1|technology|isim"
+    ]
+   ],
+   "tr": "Besteci yaşadığı dönemde büyük ölçüde görmezden gelinmiş olsa da {eserleri} bugün dünyanın dört bir yanındaki konser salonlarında düzenli olarak seslendiriliyor; araştırmacılar da bestecinin bu yapıtları anlattığı mektupları inceliyor.",
+   "konu": "sanat"
+  },
+  "not": "work 'iş' anlamında sayılamaz (a work denmez, a job denir); 'eser' anlamında sayılabilir: a work, his works."
+ },
+ {
+  "id": "1|implementation|isim",
+  "o": {
+   "en": "Everyone liked the new city plan, but its {implementation} was slow because money was short.",
+   "tr": "Herkes yeni kent planını beğendi ama para kısıtlı olduğu için planın {uygulanması} yavaş ilerledi.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Although the education reform was carefully designed by experts, its ---- in rural schools proved difficult, since many teachers had not received any training in the new methods they were expected to use.",
+   "a": "implementation",
+   "d": [
+    [
+     "drawback",
+     "1|drawback|isim"
+    ],
+    [
+     "inclination",
+     "1|inclination|isim"
+    ],
+    [
+     "revenue",
+     "1|revenue|isim"
+    ],
+    [
+     "misconception",
+     "1|misconception|isim"
+    ]
+   ],
+   "tr": "Eğitim reformu uzmanlar tarafından özenle tasarlanmış olsa da kırsal okullarda {uygulanması} zor oldu; çünkü pek çok öğretmen, kullanması beklenen yeni yöntemler konusunda hiçbir eğitim almamıştı.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|enforcement|isim",
+  "o": {
+   "en": "The smoking ban failed because there was almost no {enforcement} in restaurants.",
+   "tr": "Sigara yasağı restoranlarda neredeyse hiç {uygulanmadığı} için başarısız oldu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Environmental laws in some countries are quite strict on paper, but weak ---- means that factories which pollute rivers rarely face fines or other penalties.",
+   "a": "enforcement",
+   "d": [
+    [
+     "resilience",
+     "1|resilience|isim"
+    ],
+    [
+     "achievement",
+     "1|achievement|isim"
+    ],
+    [
+     "assertion",
+     "1|assertion|isim"
+    ],
+    [
+     "adversity",
+     "1|adversity|isim"
+    ]
+   ],
+   "tr": "Bazı ülkelerde çevre yasaları kâğıt üzerinde oldukça katıdır, ancak {uygulama} zayıf olduğu için nehirleri kirleten fabrikalar nadiren para cezası ya da başka yaptırımlarla karşılaşır.",
+   "konu": "hukuk"
+  },
+  "not": "implementation: bir planı uygulamaya koyma; enforcement: kurallara uyulmasını sağlama (denetim, ceza). İkisi de 'uygulama' diye çevrilebilir."
+ },
+ {
+  "id": "1|scrutiny|isim",
+  "o": {
+   "en": "The journalist's report was under close {scrutiny}, so every fact was checked twice.",
+   "tr": "Gazetecinin haberi {sıkı bir inceleme} altında olduğu için her bilgi iki kez kontrol edildi.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Public officials who manage large budgets should be subject to careful ---- by independent auditors, since without regular checks, the misuse of public funds can easily go unnoticed for years.",
+   "a": "scrutiny",
+   "d": [
+    [
+     "autonomy",
+     "1|autonomy|isim"
+    ],
+    [
+     "discrepancy",
+     "1|discrepancy|isim"
+    ],
+    [
+     "apprehension",
+     "1|apprehension|isim"
+    ],
+    [
+     "feasibility",
+     "1|feasibility|isim"
+    ]
+   ],
+   "tr": "Büyük bütçeleri yöneten kamu görevlileri bağımsız denetçilerin {titiz incelemesine} tabi olmalıdır; çünkü düzenli denetim olmadığında kamu kaynaklarının kötüye kullanılması yıllarca kolayca fark edilmeden kalabilir.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|endeavour|isim",
+  "o": {
+   "en": "Building the school was a shared {endeavour}: the whole village gave time and money.",
+   "tr": "Okulun yapılması ortak bir {çabaydı}: bütün köy zamanını ve parasını verdi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Compiling the first comprehensive dictionary of the language was a huge ----, requiring scholars to collect and define thousands of words over several decades before it was finally published.",
+   "a": "endeavour",
+   "d": [
+    [
+     "misconception",
+     "1|misconception|isim"
+    ],
+    [
+     "threshold",
+     "1|threshold|isim"
+    ],
+    [
+     "revenue",
+     "1|revenue|isim"
+    ],
+    [
+     "hypothesis",
+     "1|hypothesis|isim"
+    ]
+   ],
+   "tr": "Dilin ilk kapsamlı sözlüğünü hazırlamak büyük bir {girişimdi}; sözlük nihayet yayımlanmadan önce akademisyenlerin birkaç on yıl boyunca binlerce kelimeyi toplayıp tanımlamasını gerektirdi.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|breakthrough|isim",
+  "o": {
+   "en": "The invention of the printing press was a {breakthrough} that changed education forever.",
+   "tr": "Matbaanın icadı, eğitimi kalıcı olarak değiştiren {büyük bir buluştu}.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "After years of failed negotiations, the agreement signed by the two neighbouring countries was widely seen as a diplomatic ----, since it finally settled a border dispute that had lasted for generations.",
+   "a": "breakthrough",
+   "d": [
+    [
+     "controversy",
+     "1|controversy|isim"
+    ],
+    [
+     "deterioration",
+     "1|deterioration|isim"
+    ],
+    [
+     "constraint",
+     "1|constraint|isim"
+    ],
+    [
+     "assumption",
+     "1|assumption|isim"
+    ]
+   ],
+   "tr": "Yıllarca sonuçsuz kalan müzakerelerin ardından iki komşu ülkenin imzaladığı anlaşma, kuşaklardır süren bir sınır anlaşmazlığını nihayet çözdüğü için genel olarak diplomatik bir {atılım} olarak görüldü.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|advancement|isim",
+  "o": {
+   "en": "Thanks to the {advancement} of medicine, people today live much longer than before.",
+   "tr": "Tıptaki {ilerleme} sayesinde insanlar bugün eskisinden çok daha uzun yaşıyor.",
+   "konu": "nüfus"
+  },
+  "s": {
+   "en": "In many societies, rapid technological ---- has created new jobs in the digital economy while making certain traditional skills, such as repairing typewriters or keeping accounts by hand, much less valuable than before.",
+   "a": "advancement",
+   "d": [
+    [
+     "constraint",
+     "1|constraint|isim"
+    ],
+    [
+     "inequality",
+     "1|inequality|isim"
+    ],
+    [
+     "impairment",
+     "1|impairment|isim"
+    ],
+    [
+     "resilience",
+     "1|resilience|isim"
+    ]
+   ],
+   "tr": "Pek çok toplumda hızlı teknolojik {ilerleme}, dijital ekonomide yeni işler yaratırken daktilo tamiri ya da elle hesap tutma gibi bazı geleneksel becerileri eskisine göre çok daha az değerli hâle getirdi.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|emergence|isim",
+  "o": {
+   "en": "The {emergence} of the internet changed the way people shop and talk to each other.",
+   "tr": "İnternetin {ortaya çıkışı}, insanların alışveriş yapma ve birbiriyle konuşma biçimini değiştirdi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Historians link the ---- of a large urban middle class in nineteenth-century Europe to industrialisation, which created new professions and allowed more families to afford education for their children.",
+   "a": "emergence",
+   "d": [
+    [
+     "attempt",
+     "1|attempt|isim"
+    ],
+    [
+     "efficiency",
+     "1|efficiency|isim"
+    ],
+    [
+     "aspect",
+     "1|aspect|isim"
+    ],
+    [
+     "sign",
+     "1|sign|isim"
+    ]
+   ],
+   "tr": "Tarihçiler, on dokuzuncu yüzyıl Avrupa'sında kalabalık bir kentli orta sınıfın {ortaya çıkışını}, yeni meslekler yaratan ve daha çok ailenin çocuklarını okutabilmesini sağlayan sanayileşmeye bağlar.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|incidence|isim",
+  "o": {
+   "en": "The {incidence} of flu is higher in winter, when people stay indoors.",
+   "tr": "Grip {görülme sıklığı}, insanların kapalı mekânlarda vakit geçirdiği kış aylarında daha yüksektir.",
+   "konu": "nüfus"
+  },
+  "s": {
+   "en": "Studies of urban neighbourhoods have shown that the ---- of childhood asthma is significantly higher in areas close to busy motorways, where children are regularly exposed to polluted air.",
+   "a": "incidence",
+   "d": [
+    [
+     "welfare",
+     "1|welfare|isim"
+    ],
+    [
+     "integrity",
+     "1|integrity|isim"
+    ],
+    [
+     "assessment",
+     "1|assessment|isim"
+    ],
+    [
+     "intervention",
+     "1|intervention|isim"
+    ]
+   ],
+   "tr": "Kentsel mahalleler üzerine yapılan çalışmalar, çocukluk çağı astımının {görülme sıklığının}, çocukların düzenli olarak kirli havaya maruz kaldığı yoğun otoyollara yakın bölgelerde belirgin biçimde daha yüksek olduğunu göstermiştir.",
+   "konu": "kent"
+  },
+  "not": "incidence 'görülme sıklığı'dır (the incidence of asthma); incident ise 'olay' demektir. Yazılışları benzer, karıştırma."
+ },
+ {
+  "id": "1|threshold|isim",
+  "o": {
+   "en": "Families earning below this income {threshold} receive free school meals.",
+   "tr": "Geliri bu {eşiğin} altında kalan aileler ücretsiz okul yemeği alır.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In some countries, a national referendum can be held only if the number of signatures on a petition rises above a certain ----, a rule intended to stop small groups from forcing frequent votes.",
+   "a": "threshold",
+   "d": [
+    [
+     "tendency",
+     "1|tendency|isim"
+    ],
+    [
+     "abundance",
+     "1|abundance|isim"
+    ],
+    [
+     "assessment",
+     "1|assessment|isim"
+    ],
+    [
+     "disparity",
+     "1|disparity|isim"
+    ]
+   ],
+   "tr": "Bazı ülkelerde ulusal bir referandum ancak bir dilekçedeki imza sayısı belirli bir {eşiği} aşarsa yapılabilir; bu kuralın amacı, küçük grupların sık sık oylama yapılmasını dayatmasını önlemektir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|control|isim",
+  "o": {
+   "en": "The teacher lost {control} of the class when the students started shouting.",
+   "tr": "Öğrenciler bağırmaya başlayınca öğretmen sınıfın {kontrolünü} kaybetti.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "During the colonial period, foreign trading companies gained ---- over much of the fertile land and trade in many colonies, leaving local farmers with little say in what they could grow or sell.",
+   "a": "control",
+   "d": [
+    [
+     "experience",
+     "1|experience|isim"
+    ],
+    [
+     "evidence",
+     "1|evidence|isim"
+    ],
+    [
+     "variety",
+     "1|variety|isim"
+    ],
+    [
+     "history",
+     "1|history|isim"
+    ]
+   ],
+   "tr": "Sömürge döneminde yabancı ticaret şirketleri birçok sömürgede verimli toprakların ve ticaretin büyük bölümünün {denetimini} ele geçirdi; bu da yerel çiftçilere ne yetiştirip ne satacakları konusunda pek söz hakkı bırakmadı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|allocation|isim",
+  "o": {
+   "en": "The {allocation} of school places depends on how close families live to the school.",
+   "tr": "Okul kontenjanlarının {tahsisi}, ailelerin okula ne kadar yakın oturduğuna bağlıdır.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Critics argued that the government's ---- of public funds was unfair, as wealthy districts received new parks and libraries while poorer neighbourhoods waited years for basic road repairs.",
+   "a": "allocation",
+   "d": [
+    [
+     "justification",
+     "1|justification|isim"
+    ],
+    [
+     "displacement",
+     "1|displacement|isim"
+    ],
+    [
+     "retaliation",
+     "1|retaliation|isim"
+    ],
+    [
+     "scarcity",
+     "1|scarcity|isim"
+    ]
+   ],
+   "tr": "Eleştirmenler, kamu kaynaklarının hükümet tarafından adaletsiz biçimde {tahsis edildiğini} savundu; çünkü varlıklı semtlere yeni parklar ve kütüphaneler yapılırken yoksul mahalleler temel yol onarımları için yıllarca bekledi.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|expenditure|isim",
+  "o": {
+   "en": "The family reduced its {expenditure} on food and clothes after the father lost his job.",
+   "tr": "Baba işini kaybedince aile yiyecek ve giyime yaptığı {harcamayı} azalttı.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Countries which devote a larger share of their public ---- to early childhood education, rather than spending the money later on support for older pupils who fall behind, often gain more in the long run.",
+   "a": "expenditure",
+   "d": [
+    [
+     "resentment",
+     "1|resentment|isim"
+    ],
+    [
+     "shortage",
+     "1|shortage|isim"
+    ],
+    [
+     "displacement",
+     "1|displacement|isim"
+    ],
+    [
+     "justification",
+     "1|justification|isim"
+    ]
+   ],
+   "tr": "Kamu {harcamalarının} daha büyük bir bölümünü, parayı ileride derslerden geri kalan büyük öğrencilere destek için kullanmak yerine okul öncesi eğitime ayıran ülkeler, uzun vadede çoğu zaman daha kazançlı çıkar.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|revenue|isim",
+  "o": {
+   "en": "The museum's {revenue} rose after it started selling tickets online.",
+   "tr": "Biletleri internetten satmaya başlayınca müzenin {geliri} arttı.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "When tourism collapsed during the pandemic, many coastal towns that depended on visitors lost much of their tax ----, forcing local councils to cut services such as public transport and street cleaning.",
+   "a": "revenue",
+   "d": [
+    [
+     "welfare",
+     "1|welfare|isim"
+    ],
+    [
+     "abundance",
+     "1|abundance|isim"
+    ],
+    [
+     "implementation",
+     "1|implementation|isim"
+    ],
+    [
+     "integrity",
+     "1|integrity|isim"
+    ]
+   ],
+   "tr": "Salgın sırasında turizm çökünce ziyaretçilere bağımlı pek çok kıyı kasabası vergi {gelirlerinin} büyük bölümünü kaybetti ve yerel yönetimler toplu taşıma ve sokak temizliği gibi hizmetleri kısmak zorunda kaldı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|communication|isim",
+  "o": {
+   "en": "Good {communication} between parents and teachers helps children do better at school.",
+   "tr": "Anne babalar ile öğretmenler arasındaki iyi {iletişim}, çocukların okulda daha başarılı olmasına yardımcı olur.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Before the electric telegraph was developed in the nineteenth century, long-distance ---- depended on letters carried by ships or horses, so news from distant colonies could take months to arrive.",
+   "a": "communication",
+   "d": [
+    [
+     "order",
+     "1|order|isim"
+    ],
+    [
+     "practice",
+     "1|practice|isim"
+    ],
+    [
+     "experience",
+     "1|experience|isim"
+    ],
+    [
+     "history",
+     "1|history|isim"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda elektrikli telgraf geliştirilmeden önce uzak mesafeli {iletişim}, gemilerle ya da atlarla taşınan mektuplara dayanıyordu; bu yüzden uzak sömürgelerden haberlerin gelmesi aylar sürebiliyordu.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|surplus|isim",
+  "o": {
+   "en": "The bakery had a {surplus} of bread, so it gave the extra to poor families.",
+   "tr": "Fırında ekmek {fazlası} vardı, bu yüzden artan ekmekler yoksul ailelere verildi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Anthropologists believe that once early farming communities were able to produce a food ----, some of their members no longer needed to farm and could become craftsmen, traders or officials.",
+   "a": "surplus",
+   "d": [
+    [
+     "shortage",
+     "1|shortage|isim"
+    ],
+    [
+     "hindrance",
+     "1|hindrance|isim"
+    ],
+    [
+     "displacement",
+     "1|displacement|isim"
+    ],
+    [
+     "aftermath",
+     "1|aftermath|isim"
+    ]
+   ],
+   "tr": "Antropologlar, ilk tarım toplulukları gıda {fazlası} üretebilir hâle gelince bazı üyelerinin artık çiftçilik yapmasına gerek kalmadığını ve zanaatkâr, tüccar ya da yönetici olabildiğini düşünüyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|liability|isim",
+  "o": {
+   "en": "The company accepted {liability} for the factory accident and paid the injured worker.",
+   "tr": "Şirket fabrikadaki kazanın {sorumluluğunu} üstlendi ve yaralanan işçiye ödeme yaptı.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Under the new regulations, landlords bear legal ---- for any injuries caused by unsafe wiring or broken stairs in the buildings they rent out, even if they rarely visit the property themselves.",
+   "a": "liability",
+   "d": [
+    [
+     "justification",
+     "1|justification|isim"
+    ],
+    [
+     "retaliation",
+     "1|retaliation|isim"
+    ],
+    [
+     "validity",
+     "1|validity|isim"
+    ],
+    [
+     "endurance",
+     "1|endurance|isim"
+    ]
+   ],
+   "tr": "Yeni düzenlemelere göre ev sahipleri, mülke kendileri nadiren uğrasalar bile kiraya verdikleri binalarda güvensiz elektrik tesisatı ya da kırık merdivenler yüzünden meydana gelen her türlü yaralanmanın yasal {sorumluluğunu} taşır.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|accountability|isim",
+  "o": {
+   "en": "Voters want more {accountability}, so ministers must explain how they spend public money.",
+   "tr": "Seçmenler daha fazla {hesap verebilirlik} istiyor; bu yüzden bakanlar kamu parasını nasıl harcadıklarını açıklamak zorunda.",
+   "konu": "siyaset"
+  },
+  "s": {
+   "en": "Supporters of the reform argued that publishing the exam results of every school would increase ----, since head teachers would have to explain to parents why their pupils were performing poorly.",
+   "a": "accountability",
+   "d": [
+    [
+     "coherence",
+     "1|coherence|isim"
+    ],
+    [
+     "discrepancy",
+     "1|discrepancy|isim"
+    ],
+    [
+     "deprivation",
+     "1|deprivation|isim"
+    ],
+    [
+     "reluctance",
+     "1|reluctance|isim"
+    ]
+   ],
+   "tr": "Reformu destekleyenler, okul müdürleri öğrencilerinin neden düşük başarı gösterdiğini velilere açıklamak zorunda kalacağı için her okulun sınav sonuçlarının yayımlanmasının {hesap verebilirliği} artıracağını savundu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|region|isim",
+  "o": {
+   "en": "This {region} of the country is famous for its olive oil and warm summers.",
+   "tr": "Ülkenin bu {bölgesi} zeytinyağı ve sıcak yazlarıyla ünlüdür.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Young people from the mountainous northern ---- of the country often move to the capital for university, and many never return because there are few skilled jobs in their home towns.",
+   "a": "region",
+   "d": [
+    [
+     "history",
+     "1|history|isim"
+    ],
+    [
+     "variety",
+     "1|variety|isim"
+    ],
+    [
+     "level",
+     "1|level|isim"
+    ],
+    [
+     "practice",
+     "1|practice|isim"
+    ]
+   ],
+   "tr": "Ülkenin dağlık kuzey {bölgesinden} gelen gençler çoğu zaman üniversite için başkente taşınıyor ve memleketlerinde nitelikli iş az olduğu için birçoğu bir daha geri dönmüyor.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|legitimacy|isim",
+  "o": {
+   "en": "A king who ignored the law soon lost his {legitimacy} in the eyes of the people.",
+   "tr": "Yasaları hiçe sayan bir kral, halkın gözünde kısa sürede {meşruiyetini} yitirdi.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Political philosophers have long debated what gives a government its ----, with some arguing that it comes from the consent of the people and others pointing to tradition or the rule of law.",
+   "a": "legitimacy",
+   "d": [
+    [
+     "resentment",
+     "1|resentment|isim"
+    ],
+    [
+     "allocation",
+     "1|allocation|isim"
+    ],
+    [
+     "aftermath",
+     "1|aftermath|isim"
+    ],
+    [
+     "displacement",
+     "1|displacement|isim"
+    ]
+   ],
+   "tr": "Siyaset felsefecileri, bir hükümete {meşruiyetini} neyin kazandırdığını uzun zamandır tartışıyor; kimileri bunun halkın rızasından kaynaklandığını savunurken kimileri geleneği ya da hukukun üstünlüğünü işaret ediyor.",
+   "konu": "felsefe"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|credibility|isim",
+  "o": {
+   "en": "After several false stories, the newspaper lost its {credibility} with readers.",
+   "tr": "Birkaç asılsız haberin ardından gazete, okurlarının gözündeki {güvenilirliğini} yitirdi.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "A witness who changes important details of her story each time she is questioned may lose her ---- in court, even if most of what she says turns out to be true.",
+   "a": "credibility",
+   "d": [
+    [
+     "reluctance",
+     "1|reluctance|isim"
+    ],
+    [
+     "apprehension",
+     "1|apprehension|isim"
+    ],
+    [
+     "rationale",
+     "1|rationale|isim"
+    ],
+    [
+     "hypothesis",
+     "1|hypothesis|isim"
+    ]
+   ],
+   "tr": "Her sorgulandığında anlattıklarının önemli ayrıntılarını değiştiren bir tanık, söylediklerinin çoğu sonunda doğru çıksa bile mahkemede {inanılırlığını} yitirebilir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|integrity|isim",
+  "o": {
+   "en": "People respect the shopkeeper for his {integrity}: he never cheats his customers.",
+   "tr": "İnsanlar dükkân sahibine {dürüstlüğü} nedeniyle saygı duyar: müşterilerini asla kandırmaz.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Researchers who receive funding from a company to evaluate that same company's education programmes may find their ---- questioned, even if their study follows every accepted scientific rule.",
+   "a": "integrity",
+   "d": [
+    [
+     "welfare",
+     "1|welfare|isim"
+    ],
+    [
+     "counterpart",
+     "1|counterpart|isim"
+    ],
+    [
+     "revenue",
+     "1|revenue|isim"
+    ],
+    [
+     "threshold",
+     "1|threshold|isim"
+    ]
+   ],
+   "tr": "Bir şirketin eğitim programlarını değerlendirmek için aynı şirketten fon alan araştırmacılar, çalışmaları kabul görmüş bütün bilimsel kurallara uysa bile {dürüstlüklerinin} sorgulandığını görebilir.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|autonomy|isim",
+  "o": {
+   "en": "The university has full {autonomy}, so it chooses its own courses and teachers.",
+   "tr": "Üniversitenin tam {özerkliği} var; bu yüzden derslerini ve öğretim elemanlarını kendisi seçiyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Psychologists have found that employees who are given greater ---- over how and when they complete their tasks tend to feel more motivated and are less likely to leave their jobs.",
+   "a": "autonomy",
+   "d": [
+    [
+     "reliability",
+     "1|reliability|isim"
+    ],
+    [
+     "apprehension",
+     "1|apprehension|isim"
+    ],
+    [
+     "rationale",
+     "1|rationale|isim"
+    ],
+    [
+     "deficiency",
+     "1|deficiency|isim"
+    ]
+   ],
+   "tr": "Psikologlar, görevlerini nasıl ve ne zaman tamamlayacakları konusunda daha fazla {özerklik} tanınan çalışanların kendilerini daha istekli hissettiğini ve işlerinden ayrılma olasılıklarının daha düşük olduğunu saptamıştır.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|sovereignty|isim",
+  "o": {
+   "en": "After many years under foreign rule, the country finally gained {sovereignty}.",
+   "tr": "Uzun yıllar yabancı yönetim altında kaldıktan sonra ülke sonunda {egemenliğini} kazandı.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Some critics argue that joining international trade agreements limits national ----, because governments must accept rules made elsewhere even when their own citizens strongly disagree with them.",
+   "a": "sovereignty",
+   "d": [
+    [
+     "inequality",
+     "1|inequality|isim"
+    ],
+    [
+     "adversity",
+     "1|adversity|isim"
+    ],
+    [
+     "impairment",
+     "1|impairment|isim"
+    ],
+    [
+     "inclination",
+     "1|inclination|isim"
+    ]
+   ],
+   "tr": "Bazı eleştirmenler, hükümetler kendi vatandaşları şiddetle karşı çıksa bile başka yerlerde konulan kuralları kabul etmek zorunda kaldığı için uluslararası ticaret anlaşmalarına katılmanın ulusal {egemenliği} kısıtladığını savunuyor.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|retaliation|isim",
+  "o": {
+   "en": "In {retaliation} for the tax on its exports, the country taxed its neighbour's goods.",
+   "tr": "Ülke, ihracatına konan vergiye {misilleme} olarak komşusunun mallarına vergi koydu.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Many workers were afraid to report unsafe conditions at the factory, fearing ---- from managers who had previously dismissed employees for raising similar complaints.",
+   "a": "retaliation",
+   "d": [
+    [
+     "endurance",
+     "1|endurance|isim"
+    ],
+    [
+     "allocation",
+     "1|allocation|isim"
+    ],
+    [
+     "validity",
+     "1|validity|isim"
+    ],
+    [
+     "surplus",
+     "1|surplus|isim"
+    ]
+   ],
+   "tr": "Pek çok işçi, daha önce benzer şikâyetlerde bulunan çalışanları işten çıkarmış olan yöneticilerin {misillemesinden} korktuğu için fabrikadaki güvensiz koşulları bildirmekten çekindi.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|sleep|isim",
+  "o": {
+   "en": "Students who get enough {sleep} usually remember their lessons better.",
+   "tr": "{Uykusunu} alan öğrenciler derslerini genellikle daha iyi hatırlar.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Studies suggest that night-shift workers often fail to get enough ---- during the day, as traffic noise and daylight make rest difficult, which can harm both their health and family life.",
+   "a": "sleep",
+   "d": [
+    [
+     "order",
+     "1|order|isim"
+    ],
+    [
+     "history",
+     "1|history|isim"
+    ],
+    [
+     "climate",
+     "1|climate|isim"
+    ],
+    [
+     "variety",
+     "1|variety|isim"
+    ]
+   ],
+   "tr": "Araştırmalar, trafik gürültüsü ve gün ışığı dinlenmeyi zorlaştırdığı için gece vardiyasında çalışanların gündüzleri çoğu zaman yeterli {uyku} alamadığını ve bunun hem sağlıklarına hem de aile yaşamlarına zarar verebileceğini gösteriyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|deprivation|isim",
+  "o": {
+   "en": "During the long war, many families lived in {deprivation}, with little food and no heating.",
+   "tr": "Uzun süren savaş boyunca pek çok aile, az yiyecekle ve ısınma imkânı olmadan {mahrumiyet} içinde yaşadı.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Sociologists have shown that long-term ---- in poor neighbourhoods, such as the lack of decent housing, schools and health services, can affect children's development for the rest of their lives.",
+   "a": "deprivation",
+   "d": [
+    [
+     "discrepancy",
+     "1|discrepancy|isim"
+    ],
+    [
+     "reluctance",
+     "1|reluctance|isim"
+    ],
+    [
+     "assessment",
+     "1|assessment|isim"
+    ],
+    [
+     "accountability",
+     "1|accountability|isim"
+    ]
+   ],
+   "tr": "Sosyologlar, yoksul mahallelerde düzgün konut, okul ve sağlık hizmetlerinin bulunmaması gibi uzun süreli {yoksunlukların}, çocukların gelişimini ömür boyu etkileyebileceğini göstermiştir.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|displacement|isim",
+  "o": {
+   "en": "The new dam caused the {displacement} of thousands of villagers from their homes.",
+   "tr": "Yeni baraj, binlerce köylünün {yerinden yurdundan edilmesine} yol açtı.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Rising rents in historic city centres have led to the ---- of many long-time residents, who are gradually replaced by wealthier newcomers and short-term tourist rentals.",
+   "a": "displacement",
+   "d": [
+    [
+     "scrutiny",
+     "1|scrutiny|isim"
+    ],
+    [
+     "allocation",
+     "1|allocation|isim"
+    ],
+    [
+     "endurance",
+     "1|endurance|isim"
+    ],
+    [
+     "hindrance",
+     "1|hindrance|isim"
+    ]
+   ],
+   "tr": "Tarihî kent merkezlerinde yükselen kiralar, uzun süredir orada yaşayan pek çok kişinin {yerinden edilmesine} yol açtı; bu kişilerin yerini yavaş yavaş daha varlıklı yeni gelenler ve kısa süreli turistik kiralık evler alıyor.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|counterpart|isim",
+  "o": {
+   "en": "Our town's mayor met her {counterpart} from a German town to plan a student exchange.",
+   "tr": "Kasabamızın belediye başkanı, bir öğrenci değişimi planlamak için bir Alman kasabasındaki {muadiliyle} görüştü.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Studies of wages have shown that women in many professions still earn less than their male ----, even when they have the same qualifications and work the same number of hours.",
+   "a": "counterparts",
+   "d": [
+    [
+     "thresholds",
+     "1|threshold|isim"
+    ],
+    [
+     "tendencies",
+     "1|tendency|isim"
+    ],
+    [
+     "disparities",
+     "1|disparity|isim"
+    ],
+    [
+     "assessments",
+     "1|assessment|isim"
+    ]
+   ],
+   "tr": "Ücretler üzerine yapılan araştırmalar, pek çok meslekte kadınların aynı niteliklere sahip olup aynı sayıda saat çalıştıklarında bile erkek {muadillerinden} hâlâ daha az kazandığını göstermiştir.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|history|isim",
+  "o": {
+   "en": "She loves {history}, especially stories about ancient Rome and Egypt.",
+   "tr": "{Tarihe}, özellikle de antik Roma ve Mısır hikâyelerine bayılıyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "The museum's new exhibition traces the ---- of the city from a small fishing village in the Middle Ages to a major industrial port in the nineteenth century.",
+   "a": "history",
+   "d": [
+    [
+     "climate",
+     "1|climate|isim"
+    ],
+    [
+     "order",
+     "1|order|isim"
+    ],
+    [
+     "level",
+     "1|level|isim"
+    ],
+    [
+     "variety",
+     "1|variety|isim"
+    ]
+   ],
+   "tr": "Müzenin yeni sergisi, Orta Çağ'da küçük bir balıkçı köyü olan kentin on dokuzuncu yüzyılda büyük bir sanayi limanına dönüşmesine uzanan {tarihini} adım adım anlatıyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|aftermath|isim",
+  "o": {
+   "en": "In the {aftermath} of the flood, neighbours helped each other clean their houses.",
+   "tr": "Sel {sonrasında} komşular evlerini temizlemek için birbirlerine yardım etti.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In the ---- of the 1929 stock market crash, millions of people across the industrialised world lost their jobs, and many governments began to take a more active role in managing the economy.",
+   "a": "aftermath",
+   "d": [
+    [
+     "scrutiny",
+     "1|scrutiny|isim"
+    ],
+    [
+     "surplus",
+     "1|surplus|isim"
+    ],
+    [
+     "justification",
+     "1|justification|isim"
+    ],
+    [
+     "legitimacy",
+     "1|legitimacy|isim"
+    ]
+   ],
+   "tr": "1929 borsa çöküşünü {izleyen dönemde} sanayileşmiş dünyada milyonlarca insan işini kaybetti ve pek çok hükümet ekonominin yönetiminde daha etkin bir rol üstlenmeye başladı.",
+   "konu": "ekonomi"
+  },
+  "not": "aftermath çoğunlukla olumsuz bir olayın (savaş, afet, kriz) ardından gelen dönem için kullanılır: in the aftermath of the war."
+ },
+ {
+  "id": "1|inclination|isim",
+  "o": {
+   "en": "People have a natural {inclination} to trust those who look like them.",
+   "tr": "İnsanlarda, kendilerine benzeyenlere güvenme yönünde doğal bir {eğilim} vardır.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Voters with little interest in politics often show a strong ---- to follow the opinions of their family and friends, rather than forming their own views through reading or debate.",
+   "a": "inclination",
+   "d": [
+    [
+     "resilience",
+     "1|resilience|isim"
+    ],
+    [
+     "intervention",
+     "1|intervention|isim"
+    ],
+    [
+     "achievement",
+     "1|achievement|isim"
+    ],
+    [
+     "advancement",
+     "1|advancement|isim"
+    ]
+   ],
+   "tr": "Siyasete pek ilgi duymayan seçmenler, okuyarak ya da tartışarak kendi görüşlerini oluşturmak yerine çoğu zaman ailelerinin ve arkadaşlarının görüşlerini izleme yönünde güçlü bir {eğilim} gösterir.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|apprehension|isim",
+  "o": {
+   "en": "She felt some {apprehension} before her first day at the new school.",
+   "tr": "Yeni okuldaki ilk gününden önce biraz {endişe} duydu.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Many older residents viewed the arrival of large numbers of newcomers with some ----, worrying that the character of their quiet neighbourhood would change and that rents would rise.",
+   "a": "apprehension",
+   "d": [
+    [
+     "credibility",
+     "1|credibility|isim"
+    ],
+    [
+     "autonomy",
+     "1|autonomy|isim"
+    ],
+    [
+     "rationale",
+     "1|rationale|isim"
+    ],
+    [
+     "deficiency",
+     "1|deficiency|isim"
+    ]
+   ],
+   "tr": "Pek çok yaşlı sakin, çok sayıda yeni gelenin yerleşmesini biraz {kaygıyla} karşıladı; sessiz mahallelerinin dokusunun değişeceğinden ve kiraların yükseleceğinden endişe ediyorlardı.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|resentment|isim",
+  "o": {
+   "en": "He felt {resentment} when his brother got the job he had wanted.",
+   "tr": "İstediği işi kardeşi alınca içinde bir {kızgınlık} duydu.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Historians note that the taxes Britain imposed on its American colonies in the 1760s without their consent created deep ---- among local merchants, which later fed demands for independence.",
+   "a": "resentment",
+   "d": [
+    [
+     "retaliation",
+     "1|retaliation|isim"
+    ],
+    [
+     "legitimacy",
+     "1|legitimacy|isim"
+    ],
+    [
+     "endurance",
+     "1|endurance|isim"
+    ],
+    [
+     "scarcity",
+     "1|scarcity|isim"
+    ]
+   ],
+   "tr": "Tarihçiler, Britanya'nın 1760'larda Amerikan kolonilerine onların rızasını almadan koyduğu vergilerin yerel tüccarlar arasında derin bir {kızgınlık} yarattığını ve bunun daha sonra bağımsızlık taleplerini beslediğini belirtir.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|reluctance|isim",
+  "o": {
+   "en": "Despite his {reluctance}, he agreed to give a speech at the wedding.",
+   "tr": "{İsteksizliğine} rağmen düğünde bir konuşma yapmayı kabul etti.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Surveys show that many young graduates express ---- to move to rural areas for work, even when well-paid jobs are available there, mainly because they fear a lack of social and cultural life.",
+   "a": "reluctance",
+   "d": [
+    [
+     "autonomy",
+     "1|autonomy|isim"
+    ],
+    [
+     "deprivation",
+     "1|deprivation|isim"
+    ],
+    [
+     "rationale",
+     "1|rationale|isim"
+    ],
+    [
+     "assessment",
+     "1|assessment|isim"
+    ]
+   ],
+   "tr": "Anketler, pek çok genç mezunun, orada iyi maaşlı işler bulunsa bile çalışmak için kırsal bölgelere taşınma konusunda {isteksizlik} gösterdiğini ve bunun başlıca nedeninin sosyal ve kültürel yaşamdan yoksun kalma kaygısı olduğunu ortaya koyuyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|ambiguity|isim",
+  "o": {
+   "en": "The {ambiguity} of the message confused everyone: nobody knew what it really meant.",
+   "tr": "Mesajın {muğlaklığı} herkesin kafasını karıştırdı: kimse gerçekte ne anlama geldiğini bilmiyordu.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Because of the ---- in the wording of the contract, the two companies interpreted the delivery deadline differently, and the dispute eventually had to be settled by an independent judge.",
+   "a": "ambiguity",
+   "d": [
+    [
+     "insight",
+     "1|insight|isim"
+    ],
+    [
+     "integrity",
+     "1|integrity|isim"
+    ],
+    [
+     "magnitude",
+     "1|magnitude|isim"
+    ],
+    [
+     "credibility",
+     "1|credibility|isim"
+    ]
+   ],
+   "tr": "Sözleşmenin ifadesindeki {belirsizlik} yüzünden iki şirket teslim tarihini farklı yorumladı ve anlaşmazlığın sonunda bağımsız bir yargıç tarafından çözülmesi gerekti.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "1|order|isim",
+  "o": {
+   "en": "The books on the shelf are in alphabetical {order}, so finding one is easy.",
+   "tr": "Raftaki kitaplar alfabetik {sırayla} dizili, bu yüzden istediğini bulmak kolay.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Unlike Latin, which uses word endings to show who did what, modern English relies heavily on word ----, so changing the position of words can completely change a sentence's meaning.",
+   "a": "order",
+   "d": [
+    [
+     "history",
+     "1|history|isim"
+    ],
+    [
+     "variety",
+     "1|variety|isim"
+    ],
+    [
+     "level",
+     "1|level|isim"
+    ],
+    [
+     "practice",
+     "1|practice|isim"
+    ]
+   ],
+   "tr": "Kimin ne yaptığını göstermek için sözcük sonlarını kullanan Latinceden farklı olarak modern İngilizce büyük ölçüde sözcük {sırasına} dayanır; bu yüzden sözcüklerin yerini değiştirmek bir cümlenin anlamını tamamen değiştirebilir.",
+   "konu": "dil"
+  },
+  "not": "order burada 'sıra' anlamında (in alphabetical order). 'Düzen' (law and order) ve 'emir' (give an order) anlamları da vardır."
+ },
+ {
+  "id": "1|coherence|isim",
+  "o": {
+   "en": "Her essay lacked {coherence}; the ideas jumped from one topic to another.",
+   "tr": "Denemesinde {tutarlılık} yoktu; fikirler bir konudan ötekine atlıyordu.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Experts praised the government's new migration strategy for its ----, noting that, unlike earlier policies, its housing, education and employment measures all worked together towards the same goals.",
+   "a": "coherence",
+   "d": [
+    [
+     "discrepancy",
+     "1|discrepancy|isim"
+    ],
+    [
+     "deficiency",
+     "1|deficiency|isim"
+    ],
+    [
+     "depletion",
+     "1|depletion|isim"
+    ],
+    [
+     "scarcity",
+     "1|scarcity|isim"
+    ]
+   ],
+   "tr": "Uzmanlar, hükümetin yeni göç stratejisini {tutarlılığı} nedeniyle övdü; önceki politikaların aksine konut, eğitim ve istihdam alanındaki önlemlerin hepsinin aynı hedefler doğrultusunda birlikte işlediğini belirttiler.",
+   "konu": "göç"
+  },
+  "not": ""
+ }
+]
