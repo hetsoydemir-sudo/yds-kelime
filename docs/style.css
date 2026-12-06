@@ -209,6 +209,9 @@ input, select, textarea { font-size: max(16px, 1em); }
 .ipucu { font-size: .86rem; color: var(--muted); }
 .ornek-kutu { font-size: .9rem; background: var(--surface2); border: 1px solid var(--line); border-radius: var(--r-sm); padding: 10px 12px; color: var(--muted); }
 .ornek-kutu b { color: var(--ink); font-weight: 620; }
+.baglac-bilgi { display: grid; gap: 10px; }
+.bb-anlam { font-size: 1.05rem; line-height: 1.4; }
+.bb-anlam b { font-weight: 620; }
 .boslukta { font-family: var(--head); font-size: clamp(1.7rem, 7.5vw, 2.3rem); font-weight: 600; letter-spacing: -.01em; }
 .boslukta .bosluk { display: inline-block; min-width: 2.6em; border-bottom: 3px solid var(--accent); margin: 0 .12em; text-align: center; color: var(--accent); }
 

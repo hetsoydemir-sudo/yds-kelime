@@ -839,6 +839,8 @@ function soruEkran(k, tip) {
   const dugmeler = $$('.secenek');
   const kutu = $('.secenekler');
   const anlamVar = $$('.sec-anlam').length > 0;
+  // İşlev ve yapı sorularında şıklar Türkçe karşılığı göstermez: cevaptan sonra bağlacın kartı açılır
+  const baglacSoru = tip === 'islev' || tip === 'yapi';
   let cevapAni = 0;
   const anlamlariAc = () => { $$('.sec-anlam').forEach(e => e.classList.remove('gizli')); kutu.classList.remove('acilir'); };
   const devamDugmesi = () => { $('[data-alt]').innerHTML = `<button class="btn birincil tam" data-devam>Devam</button>`; $('[data-devam]').onclick = devam; };
@@ -854,7 +856,7 @@ function soruEkran(k, tip) {
     etkilesim();
     cevapAni = Date.now();
     kutu.classList.add('kilit');
-    if (anlamVar) kutu.classList.add('acilir');
+    if (anlamVar || baglacSoru) kutu.classList.add('acilir');
     const o = s.secenekler[i];
     const sure = (Date.now() - bas) / 1000;
     dugmeler.forEach((b, j) => {
@@ -876,20 +878,33 @@ function soruEkran(k, tip) {
       if (anlamVar && !S.ipucu?.sik) {
         S.ipucu = { ...(S.ipucu || {}), sik: 1 }; kaydet();
         $('.kart').insertAdjacentHTML('beforeend', `<p class="kucuk-not ipucu-sik">İpucu: cevaptan sonra şıklara dokunursan anlamları açılır.</p>`);
-      } else OT.zaman = setTimeout(() => { otoGecis = true; devam(); }, g === 2 || yukseldi ? 1300 : 750);
+      } else OT.zaman = setTimeout(() => { otoGecis = true; devam(); }, baglacSoru ? 2200 : g === 2 || yukseldi ? 1300 : 750);
+      if (baglacSoru) { $('.kart').insertAdjacentHTML('beforeend', `<div class="ayrac"></div>${baglacBilgi(k)}`); bilgiyeKaydir(); }
     } else {
       anlamlariAc();
-      const ek = tip === 'yapi' ? `<div class="ornek-kutu" lang="en">${YAPI[k.y].ornek}</div>` :
-        tip === 'islev' ? `<div class="ipucu">${kac(k.en)} → ${kac(k.fn.join(' / '))} · ${kac(anlam(k))}</div>` :
+      const ek = baglacSoru ? baglacBilgi(k) :
         tip === 'es' || tip === 'es2' ? `<div class="ipucu"><b lang="en">${kac(k.en)}</b> — ${kac(anlam(k))}</div>${esHtml(k)}` :
         `<div class="ipucu"><b lang="en">${kac(k.en)}</b> — ${kac(anlam(k))}</div>`;
       $('.kart').insertAdjacentHTML('beforeend', `<div class="ayrac"></div>${ek}`);
+      if (baglacSoru) bilgiyeKaydir();
       devamDugmesi();
       S.settings.tts && tip !== 'yapi' && tip !== 'islev' && oku(k.en);
     }
   };
   dugmeler.forEach((b, i) => b.onclick = () => sec(i));
   klavye = e => { const n = parseInt(e.key, 10); if (n >= 1 && n <= dugmeler.length) sec(n - 1); else if ((e.key === 'Enter' || e.key === ' ') && $('[data-devam]')) $('[data-devam]').click(); };
+}
+
+// Küçük ekranda şıkların altına eklenen bilgi görünür olsun
+const bilgiyeKaydir = () => $('.baglac-bilgi')?.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+// Bağlacın Türkçe karşılığı, işlevi ve arkasından gelen yapı (+ yapı örneği)
+function baglacBilgi(k) {
+  const cip = [k.fn && `İşlev: ${k.fn.join(' / ')}`, k.y && `Arkasından: ${YAPI[k.y].ad}`].filter(Boolean);
+  // Yapı örneği yalnız bu bağlacın kendi örneğiyse (başka bağlacın örneği kafa karıştırır)
+  const ornek = k.y && YAPI[k.y].ornek.toLowerCase().includes('<b>' + k.en.toLowerCase()) ? YAPI[k.y].ornek : '';
+  return `<div class="baglac-bilgi"><div class="bb-anlam"><b lang="en">${kac(k.en)}</b> = ${kac(anlam(k))}</div>
+    ${cip.length ? `<div class="kart-ust">${cip.map(c => `<span class="cip">${kac(c)}</span>`).join('')}</div>` : ''}
+    ${ornek ? `<div class="ornek-kutu" lang="en">${ornek}</div>` : ''}</div>`;
 }
 
 function cevirEkran(k) {

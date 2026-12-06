@@ -9,3 +9,6 @@ veri/listeler/*.docx
 # Claude çalışma notları ve test ekran görüntüleri yerel kalır
 CLAUDE.md
 .ekran/
+# Cümle üretim girdileri (veri/cumle_kartlari.py ve parti bölme betiği yeniden üretir)
+veri/cumle_kartlari.json
+veri/cumle_girdi/

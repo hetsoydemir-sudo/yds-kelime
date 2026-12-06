@@ -328,6 +328,14 @@ with sync_playwright() as pw:
     p.wait_for_timeout(700); p.locator(".secenek").nth(0).click(); p.wait_for_timeout(100)
     assert p.evaluate("OT.cevap") == once + 1, "koruma süresi geçince cevap alınmadı"
     p.evaluate("clearTimeout(OT.zaman)"); p.click("[data-kapat]"); p.wait_for_timeout(300)
+    # Bağlaç işlev/yapı sorusunda cevaptan sonra Türkçe karşılık görünür (kuzenin geri bildirimi)
+    for tip in ("islev", "yapi"):
+        p.evaluate("""(tip) => { const k = KART.get('7|although|karşıtlık (zıtlık)'); OT = { mod: 'usta', q: [{ id: k.id, tur: 'soru' }, { id: k.id, tur: 'soru' }], cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0, takilan: [] }; ekran = 'calis'; soruEkran(k, tip); }""", tip)
+        p.wait_for_timeout(450); p.locator(".secenek").first.click(); p.wait_for_timeout(200)
+        r = p.inner_text(".bb-anlam") if p.locator(".bb-anlam").count() else ""
+        print(f"bağlaç {tip} sonrası:", r); assert "rağmen" in r
+        p.evaluate("clearTimeout(OT.zaman)")
+    p.wait_for_timeout(450); p.click("[data-kapat]"); p.wait_for_timeout(300)
     # Eş anlamlı kartı aç: satırlar ve görünüm
     p.evaluate("goster('calis', {ekstra: 1})"); p.wait_for_timeout(300)
     print("çalışma ekranında güncelleme bildirimi gizli mi:", not p.locator("#toast.acik").count()); assert not p.locator("#toast.acik").count()
