@@ -1,0 +1,5 @@
+# Geliştirme araçları (site kendisi bağımlılıksız düz HTML/JS)
+# Kurulum: uv venv --python 3.14 && uv pip install -r requirements.txt
+pymupdf==2.2        # veri/ayristir.py: kaynak PDF → ham.json
+playwright==1.65.3  # test/: uçtan uca tarayıcı testi (sistemdeki Chrome ile, ayrı tarayıcı indirmez)
+pillow==13.0.0      # veri/ikon.py: uygulama simgeleri

@@ -1,0 +1,17 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  // tek satırlık dev veri dosyaları aramayı boğmasın
+  "search.exclude": {
+    "docs/data.json": true,
+    "veri/ham.json": true,
+    "veri/listeler.json": true,
+    ".ekran": true
+  },
+  "files.exclude": {
+    "**/__pycache__": true
+  },
+  "files.associations": {
+    "*.webmanifest": "json"
+  }
+}

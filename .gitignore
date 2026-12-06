@@ -6,3 +6,6 @@ veri/kaynak.pdf
 veri/ham.json
 # Kuzenin kelime listelerinin Word dosyaları (öğretmen materyali) depoya girmez
 veri/listeler/*.docx
+# Claude çalışma notları ve test ekran görüntüleri yerel kalır
+CLAUDE.md
+.ekran/

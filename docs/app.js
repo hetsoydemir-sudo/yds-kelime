@@ -7,7 +7,13 @@ const GUN = 864e5, DK = 6e4, SAAT = 36e5;
 const TUR_BOYU = 20;                       // bir turdaki cevap sayısı
 const CEKIRDEK = { k: 850, p: 250, b: 150 }; // grup başına çekirdek deste
 const KARISIM = { k: 0.65, p: 0.23, b: 0.12 };
-const VARSAYILAN = { theme: null, ex1: '2027-02-28', ex2: '2027-03-28', ad1: 'YÖKDİL', ad2: 'YDS', tts: true, hedef: 15 };
+const VARSAYILAN = { theme: null, ex1: '2027-02-28', ex2: '2027-03-28', ad1: 'YÖKDİL', ad2: 'YDS', tts: true, hedef: 15, mod: 'klasik' };
+// Çalışma modları: her birinin kendi tekrar takvimi (hafızası) var. Klasik → S.cards, Cümle içi → S.cm
+const MODLAR = {
+  klasik: { ad: 'Klasik', aciklama: 'Anlamını seç, İngilizcesini bul, gerçek YDS şıkları' },
+  cumle: { ad: 'Cümle içi', aciklama: 'Kelime cümlede: bağlamdan tahmin, YDS biçiminde boşluk' },
+};
+const ALISTIRMALAR = { usta: 'Bağlaç ustası', es: 'Eş anlam', eslestir: 'Eşleştirme', zor: 'Zorlandıklarım' };
 
 const TEMALAR = [
   { id: 'kagit', ad: 'Kâğıt', bg: '#f4efe4', sf: '#fffdf7', ink: '#2a2520', ac: '#27467a', f: 'var(--serif)' },
@@ -41,6 +47,13 @@ const SVG = {
   bag: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 15 15 9"/><path d="M10.5 6.5 12 5a4.2 4.2 0 0 1 6 6l-1.5 1.5M13.5 17.5 12 19a4.2 4.2 0 0 1-6-6l1.5-1.5"/></svg>',
   yaprak: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.5 3.5C11 3.5 4.5 8 4.5 15c0 1.6.4 3 1 4.2C7 15 10 12 14 10c-3.5 2.6-6 5.8-7.3 9.6.9.6 2.3.9 3.8.9 7 0 10-7 10-17z"/></svg>',
   yildiz: '<svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 2.8 1.1-6.1-4.5-4.3 6.1-.8z"/></svg>',
+  hedef: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/></svg>',
+  yildizCizgi: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3.5 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
+  modlar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg>',
+  esanlam: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 9.5c2.3-1.6 4.7-1.6 7 0s4.7 1.6 7 0M5 15c2.3-1.6 4.7-1.6 7 0s4.7 1.6 7 0"/></svg>',
+  eslestir: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="6" height="5" rx="1.5"/><rect x="3" y="14" width="6" height="5" rx="1.5"/><rect x="15" y="5" width="6" height="5" rx="1.5"/><rect x="15" y="14" width="6" height="5" rx="1.5"/><path d="M9 7.5h2.5l1 9H15M9 16.5h2.5l1-9H15"/></svg>',
+  klasik: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 9h6M9 13h4"/></svg>',
+  cumle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h9M4 17h12"/><path d="M15.5 12h4.5" stroke-dasharray="1.5 2.5"/></svg>',
   tik: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg>',
   paylas: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15V3M8 7l4-4 4 4"/><path d="M5 11v8a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-8"/></svg>',
   kupa: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg>',
@@ -122,24 +135,37 @@ function planla(c, g, now = Date.now(), bulanik = true) {
 }
 
 /* ───────────────────────── Durum ───────────────────────── */
-let VERI = null, KARTLAR = [], KART = new Map(), SET_IDX = new Map(), T8_FIIL = [], LISTELER = [];
+let VERI = null, KARTLAR = [], KART = new Map(), EN_KART = new Map(), SET_IDX = new Map(), T8_FIIL = [], LISTELER = [];
 let S = null;            // kalıcı durum
 let OT = null;           // çalışma oturumu (bellekte)
 let kaydetZaman = null;
 
 function durumYukle() {
   try { S = JSON.parse(localStorage.getItem(ANAHTAR)) || {}; } catch { S = {}; }
-  S.v = 1; S.cards ||= {}; S.days ||= {}; S.settings = { ...VARSAYILAN, ...(S.settings || {}) };
+  S.v = 1; S.cards ||= {}; S.cm ||= {}; S.yz ||= {}; S.days ||= {}; S.settings = { ...VARSAYILAN, ...(S.settings || {}) };
 }
+/* Etkin çalışma modu ve onun hafızası. Cümle içi, cümleleri hazır olmadan seçilemez. */
+let CUMLE_SAY = 0;
+const modAd = () => (S.settings.mod === 'cumle' && CUMLE_SAY ? 'cumle' : 'klasik');
+const H = () => (modAd() === 'cumle' ? S.cm : S.cards);
+const hafiza = m => (m === 'cumle' ? S.cm : S.cards);
+// Günlük yeni kart sayacı moda göre ayrı tutulur (Klasik: n, Cümle içi: cn)
+const yeniAnahtar = () => (modAd() === 'cumle' ? 'cn' : 'n');
+const bugunYeni = () => bugun()[yeniAnahtar()] || 0;
+function yeniArtir() { const b = bugun(), a = yeniAnahtar(); b[a] = (b[a] || 0) + 1; }
+// Yıldız (iki modda ortak): {id: {v: 1|0, u}}; kaldırma da zamanıyla saklanır ki yedek birleştirmede geri gelmesin
+const yildizli = id => S.yz[id]?.v === 1;
+function yildizDegistir(id) { S.yz[id] = { v: yildizli(id) ? 0 : 1, u: Date.now() }; kaydet(); return yildizli(id); }
+const yildizBtn = id => `<button class="ikon-btn yildiz-btn ${yildizli(id) ? 'acik' : ''}" data-yildiz="${kac(id)}" aria-label="Zorlandıklarıma ekle" aria-pressed="${yildizli(id)}">${SVG.yildizCizgi}</button>`;
 function kaydet(hemen = false) {
   S.u = Date.now();
   clearTimeout(kaydetZaman);
   const yaz = () => { try { localStorage.setItem(ANAHTAR, JSON.stringify(S)); } catch (e) { toast('Kaydedilemedi: depolama dolu olabilir'); } };
   hemen ? yaz() : (kaydetZaman = setTimeout(yaz, 250));
 }
+// Alıştırma cevapları takvime yazılmaz ama serinin 40 cevap kuralına sayılır
+function alistirmaSay() { const b = bugun(); b.a = (b.a || 0) + 1; }
 function bugun() { const k = gunAnahtari(); return (S.days[k] ||= { sec: 0, n: 0, r: 0, ok: 0 }); }
-const durum = id => S.cards[id];
-function kartGuncelle(id, n) { S.cards[id] = n; kaydet(); }
 
 /* Etkin çalışma süresi: etkileşimler arası en çok 45 sn sayılır */
 let sonEtk = 0;
@@ -154,9 +180,10 @@ async function veriYukle() {
   const r = await fetch('data.json');
   VERI = await r.json();
   KARTLAR = VERI.kartlar;
-  for (const k of KARTLAR) KART.set(k.id, k);
+  for (const k of KARTLAR) { KART.set(k.id, k); const n = esNorm(k.en); EN_KART.has(n) ? EN_KART.get(n).push(k) : EN_KART.set(n, [k]); }
   for (const s of VERI.setler) for (const id of s.ids) if (!SET_IDX.has(id)) SET_IDX.set(id, s);
   T8_FIIL = [...new Set(KARTLAR.filter(x => x.t === 8 && x.gap).map(x => x.gap[1]))];
+  CUMLE_SAY = KARTLAR.filter(k => k.ex).length;
   // Kuzenin listeleri: her karta hangi listelerde olduğu ve listedeki sırası
   LISTELER = VERI.listeler || [];
   LISTELER.forEach((L, li) => {
@@ -188,6 +215,11 @@ const esHtml = k => {
   const cok = gr.length > 1;
   return `<div class="es-satir"><span class="etiket">Yakın anlamlılar</span>${gr.map(g => `<div class="es-grup">${cok ? `<span class="es-tr">${kac(g.tr.split(/[,;]/)[0])}</span>` : ''}<span lang="en">${g.en.slice(0, 4).map(kac).join(' · ')}</span></div>`).join('')}</div>`;
 };
+// Eş anlam alıştırması: kartın bütün yakın anlamlıları (tekrarsız) ve karşılaştırma için sade biçimi
+const esNorm = s => s.toLowerCase().replace(/\([^)]*\)/g, ' ').replace(/\s+/g, ' ').trim();
+// İpucu ve düz yönün doğru şıkkı: kelimenin kendisini içeren ya da onun içinde geçenler cevabı ele verir (consider ↔ take into consideration)
+const esIpucu = k => { const h = esNorm(k.en); return esKelimeler(k).filter(e => { const n = esNorm(e); return !n.includes(h) && !h.includes(n); }); };
+const esKelimeler = k => { const gor = new Set(), out = []; for (const g of k.es || []) for (const e of g.en || []) { const n = esNorm(e); if (n && n !== esNorm(k.en) && !gor.has(n)) { gor.add(n); out.push(e); } } return out; };
 // Aynı eş anlam grubundaki kartlar birbirine çeldirici olmaz (grup numarasıyla; yazım farkı sorun olmaz)
 const esMi = (k, x) => !!(k.eg && x.eg && k.eg.some(g => x.eg.includes(g)));
 // Öğretmenin listede yan yana yazdığı kelimeler çoğu zaman eş anlamlıdır
@@ -197,34 +229,47 @@ const tur = k => POS_AD[k.pos] || TABLO_AD[k.t] || '';
 const cekirdekMi = k => k.r < CEKIRDEK[k.g];
 const ogrenildi = c => c && (c.st === 'k' || (c.st === 'r' && c.s >= 10));
 const basladi = c => c && (c.st === 'l' || c.st === 'r' || c.st === 'k');
+// Kelime basamağı (1–4): öğreniyor / tekrarda / oturdu (≥10 g) / sağlam (≥30 g ya da elendi)
+function basamak(c) { if (!basladi(c)) return 0; if (c.st === 'k') return 4; if (c.st !== 'r') return 1; return c.s >= 30 ? 4 : c.s >= 10 ? 3 : 2; }
+const basamakHtml = n => (n ? `<span class="basamak b${n}" role="img" title="${n}. basamak" aria-label="${n}. basamak"><i></i><i></i><i></i><i></i></span>` : '');
+// Modun kart havuzu: Klasik çekirdek deste + listeler; Cümle içi cümlesi hazır kartlar
+const havuzda = (k, m = modAd()) => (m === 'cumle' ? !!k.ex : cekirdekMi(k) || !!k.ls);
 
 /* ───────────────────────── Planlama: bugün ne var? ───────────────────────── */
-function bugunVadeli() {
+function bugunVadeli(h = H()) {
   const son = gunBasi() + GUN;
   const out = [];
-  for (const k of KARTLAR) { const c = S.cards[k.id]; if (basladi(c) && c.due < son) out.push(k); }
-  return out.sort((a, b) => S.cards[a.id].due - S.cards[b.id].due);
+  for (const k of KARTLAR) { const c = h[k.id]; if (basladi(c) && c.due < son) out.push(k); }
+  return out.sort((a, b) => h[a.id].due - h[b.id].due);
+}
+function vadeliSay(h) {
+  const son = gunBasi() + GUN; let n = 0;
+  for (const id in h) { const c = h[id]; if (basladi(c) && c.due < son && KART.has(id)) n++; }
+  return n;
 }
 function siradakiSinav() {
   for (const k of ['ex1', 'ex2']) { const t = S.settings[k]; if (t && gunFarki(t) >= 0) return { k, gun: gunFarki(t) }; }
   return null;
 }
-function gunlukYeniLimit(vadeliSay) {
-  const kalan = KARTLAR.filter(k => (cekirdekMi(k) || k.ls) && !basladi(S.cards[k.id])).length;
+function gunlukYeniLimit(yigin) {
+  const h = H();
+  const kalan = KARTLAR.filter(k => havuzda(k) && !basladi(h[k.id])).length;
   const s = siradakiSinav();
   let limit;
-  if (kalan === 0) limit = 10;
+  if (kalan === 0) limit = modAd() === 'cumle' ? 0 : 10;
   else { const gun = s ? Math.max(7, s.gun - 5) : 45; limit = clamp(Math.ceil(kalan / gun), 6, 30); }
-  // Tekrar yığını büyürse yeni kart gelişi yavaşlar
-  if (vadeliSay > 110) limit = Math.min(limit, 3);
-  else if (vadeliSay > 75) limit = Math.round(limit * 0.5);
+  // Tekrar yığını büyürse yeni kart gelişi yavaşlar (yığın: iki modun tekrarlarının toplamı)
+  if (yigin > 110) limit = Math.min(limit, 3);
+  else if (yigin > 75) limit = Math.round(limit * 0.5);
   return limit;
 }
 function yeniKartlar(adet, liste = null) {
   const aday = { k: [], p: [], b: [] }, sayi = { k: 0, p: 0, b: 0 }, listeAday = [];
-  const isaretli = k => (S.cards[k.id]?.fl ? 1 : 0);
+  const h = H(), cumle = modAd() === 'cumle';
+  const isaretli = k => (h[k.id]?.fl ? 1 : 0);
   for (const k of KARTLAR) {
-    const c = S.cards[k.id];
+    if (cumle && !k.ex) continue;
+    const c = h[k.id];
     if (basladi(c)) sayi[k.g]++;
     else if (c?.tn) continue;
     else if (k.ls && (!liste || k.ls.includes(liste))) listeAday.push(k);
@@ -245,9 +290,11 @@ function yeniKartlar(adet, liste = null) {
 }
 function bugunOzet() {
   const vadeli = bugunVadeli();
-  const limit = gunlukYeniLimit(vadeli.length);
-  const yeniKalan = Math.max(0, limit - bugun().n);
-  return { vadeli, limit, yeniKalan };
+  const diger = modAd() === 'cumle' ? S.cards : S.cm;
+  const yigin = vadeli.length + vadeliSay(diger);
+  const limit = gunlukYeniLimit(yigin);
+  const yeniKalan = Math.max(0, limit - bugunYeni());
+  return { vadeli, limit, yeniKalan, yigin };
 }
 
 /* ───────────────────────── Soru üretimi ───────────────────────── */
@@ -276,6 +323,14 @@ function cevreden(k, adet, filtre) {
 function soruTipiSec(k, c, mod) {
   const yapiOlur = k.y && !k.ya;
   if (mod === 'usta') return k.fn && (!yapiOlur || Math.random() < 0.5) ? 'islev' : 'yapi';
+  // Eş anlam: önce ters yön (yakın anlamlılar verilir, kelime bulunur); oturmuş kartta iki yön karışık
+  if (mod === 'es') return c?.st === 'r' && (c.ok || 0) >= 2 && Math.random() < 0.5 ? 'es2' : 'es';
+  if (mod === 'zor') {
+    const r = Math.random();
+    if (SET_IDX.has(k.id) && r < 0.3) return 'set';
+    if ((k.gap || k.fn) && r < 0.5) return k.gap ? 'bosluk' : 'islev';
+    return r < 0.75 ? 'en2tr' : 'tr2en';
+  }
   if (c?.st === 'k') return SET_IDX.has(k.id) ? 'set' : 'tr2en';
   const reps = c?.reps || 0, basari = c?.ok || 0;
   const ozel = [];
@@ -292,15 +347,31 @@ function soruTipiSec(k, c, mod) {
 }
 function soruKur(k, tip) {
   const s = { tip, k, harfli: false };
+  // Şıkların kartı (x) saklanır: cevaptan sonra her şıkkın anlamı gösterilir
   if (tip === 'en2tr') {
-    s.secenekler = karistir([{ m: anlam(k), d: true }, ...cevreden(k, 4).map(x => ({ m: anlam(x) }))]);
+    s.secenekler = karistir([{ m: anlam(k), d: true, x: k }, ...cevreden(k, 4).map(x => ({ m: anlam(x), x }))]);
   } else if (tip === 'tr2en') {
-    s.secenekler = karistir([{ m: k.en, en: true, d: true }, ...cevreden(k, 4).map(x => ({ m: x.en, en: true }))]);
+    s.secenekler = karistir([{ m: k.en, en: true, d: true, x: k }, ...cevreden(k, 4).map(x => ({ m: x.en, en: true, x }))]);
   } else if (tip === 'set') {
     const set = SET_IDX.get(k.id);
     s.set = set; s.harfli = true;
     s.harfler = set.L;
-    s.secenekler = set.ids.map(id => ({ m: KART.get(id).en, en: true, d: id === k.id }));
+    s.secenekler = set.ids.map(id => ({ m: KART.get(id).en, en: true, d: id === k.id, x: KART.get(id) }));
+  } else if (tip === 'es' || tip === 'es2') {
+    const esler = esIpucu(k), tum = esKelimeler(k);
+    const yasak = new Set([k.en, ...tum].map(esNorm));
+    // İpucundaki kelimeler kart olarak da varsa onların anlamıyla örtüşen çeldirici de ikinci doğru olur (rise: increase ↔ boost)
+    const esKart = tum.flatMap(e => EN_KART.get(esNorm(e)) || []);
+    // Çeldirici: aynı türden, anlamı ve eş anlam grubu örtüşmeyen, kendisi ipucunda geçmeyen kartlar
+    const cel = cevreden(k, 4, x => !yasak.has(esNorm(x.en)) && !esKelimeler(x).some(e => yasak.has(esNorm(e)))
+      && !esKart.some(h => h.id !== x.id && (anlamOrtak(tumAnlam(h), tumAnlam(x)) || esMi(h, x))));
+    if (tip === 'es') {
+      s.ipucu = karistir(esler.slice()).slice(0, 4);
+      s.secenekler = karistir([{ m: k.en, en: true, d: true, x: k }, ...cel.map(x => ({ m: x.en, en: true, x }))]);
+    } else {
+      const dogru = esler[Math.floor(Math.random() * Math.min(esler.length, 4))];
+      s.secenekler = karistir([{ m: dogru, en: true, d: true }, ...cel.map(x => ({ m: x.en, en: true, x }))]);
+    }
   } else if (tip === 'bosluk') {
     const [kok, cevap] = k.gap;
     const alt = new Set(k.alt || []);
@@ -348,7 +419,7 @@ function goster(ad, ...arg) {
   ekran = ad; klavye = null;
   if (guncelleme && ad !== 'ana') $('#toast')?.classList.remove('acik'); // çalışırken alttaki düğmeleri örtmesin
   speechSynthesis?.cancel?.();
-  ({ ana: anaEkran, calis: calisBasla, eleme: elemeEkran, kurulum: kurulumEkran, karsilama: karsilamaEkran, usta: ustaBasla, liste: listeEkran })[ad](...arg);
+  ({ ana: anaEkran, calis: calisBasla, eleme: elemeEkran, kurulum: kurulumEkran, karsilama: karsilamaEkran, alistirma: alistirmaBasla, modlar: modlarEkran, liste: listeEkran })[ad](...arg);
   window.scrollTo(0, 0);
 }
 
@@ -358,7 +429,7 @@ function halkaSvg(oran) {
 }
 function seriHesapla() {
   // Bir gün "tamam": 10 dk ya da 40 cevap. Her takvim haftasında 1 kaçırılan gün affedilir.
-  const tamam = g => { const d = S.days[g]; return d && (d.sec >= 600 || d.ok + d.r >= 40); };
+  const tamam = g => { const d = S.days[g]; return d && (d.sec >= 600 || d.ok + d.r + (d.a || 0) >= 40); };
   let seri = 0, gun = new Date(gunBasi() + 8 * SAAT), affedilen = new Set(), ilk = true;
   for (let i = 0; i < 400; i++) {
     const k = `${gun.getFullYear()}-${pad(gun.getMonth() + 1)}-${pad(gun.getDate())}`;
@@ -377,7 +448,7 @@ function haftaNo(d) { const t = new Date(d); t.setHours(0, 0, 0, 0); t.setDate(t
 function gunOnce(d) { const t = new Date(d.getTime() - GUN); return `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`; }
 function kapsama() {
   let top = 0, bil = 0;
-  for (const k of KARTLAR) { const w = Math.min(40, k.dc + k.c); top += w; if (ogrenildi(S.cards[k.id])) bil += w; }
+  for (const k of KARTLAR) { const w = Math.min(40, k.dc + k.c); top += w; if (ogrenildi(H()[k.id])) bil += w; }
   return top ? bil / top : 0;
 }
 
@@ -385,10 +456,13 @@ function anaEkran() {
   const o = bugunOzet();
   const b = bugun();
   const dk = Math.floor(b.sec / 60), hedef = S.settings.hedef;
-  const cekTop = KARTLAR.filter(cekirdekMi).length;
-  const cekBas = KARTLAR.filter(k => cekirdekMi(k) && basladi(S.cards[k.id])).length;
-  const ogr = KARTLAR.filter(k => ogrenildi(S.cards[k.id])).length;
-  const elemeKalan = KARTLAR.filter(k => !S.cards[k.id]).length;
+  const h = H(), mod = modAd();
+  // Cümle içi modunda deste: cümlesi hazır kartlar
+  const desteMi = mod === 'cumle' ? (k => !!k.ex) : cekirdekMi;
+  const cekTop = KARTLAR.filter(desteMi).length;
+  const cekBas = KARTLAR.filter(k => desteMi(k) && basladi(h[k.id])).length;
+  const ogr = KARTLAR.filter(k => ogrenildi(h[k.id])).length;
+  const elemeKalan = KARTLAR.filter(k => (mod !== 'cumle' || k.ex) && !h[k.id]).length;
   const seri = seriHesapla();
   const kap = Math.round(kapsama() * 100);
   const sinavlar = ['ex1', 'ex2'].map((k, i) => {
@@ -408,7 +482,7 @@ function anaEkran() {
   const enCok = Math.max(hedef, ...gunler.map(g => g.dk));
   const isBitti = o.vadeli.length === 0 && o.yeniKalan === 0;
   const yedekGun = S.backupAt ? Math.floor((Date.now() - S.backupAt) / GUN) : null;
-  const yedekUyar = Object.keys(S.cards).length > 30 && (yedekGun === null || yedekGun >= 7);
+  const yedekUyar = Object.keys(S.cards).length + Object.keys(S.cm).length > 30 && (yedekGun === null || yedekGun >= 7);
 
   app().innerHTML = `
   <div class="ana">
@@ -420,6 +494,7 @@ function anaEkran() {
     <section class="yuzey kahraman">
       <div class="halka">${halkaSvg(dk / hedef)}<div class="ic"><b>${dk}</b><span>/ ${hedef} dk</span></div></div>
       <div class="bugun">
+        <span class="etiket mod-etiket">${MODLAR[mod].ad}</span>
         <h2>${isBitti ? 'Bugünlük tamam' : selam()}</h2>
         <p>${isBitti ? 'Yarın yeni tekrarlar gelecek.' : 'Kısa turlar halinde çalış, kaldığın yerden devam edersin.'}</p>
         <div class="sayilar">
@@ -437,9 +512,9 @@ function anaEkran() {
         <span class="k-ikon">${SVG.eleme}</span><b>Hızlı eleme</b>
         <span>${elemeKalan ? `Bildiklerini ayıkla · ${sayiTR(elemeKalan)} kart` : 'Bütün kartlar elendi'}</span>
       </button>
-      <button class="yuzey karo" data-usta>
-        <span class="k-ikon">${SVG.bag}</span><b>Bağlaç ustası</b>
-        <span>although mı, despite mı? İşlev ve yapı alıştırması</span>
+      <button class="yuzey karo" data-modlar>
+        <span class="k-ikon">${SVG.modlar}</span><b>Modlar</b>
+        <span>${MODLAR[mod].ad} · ${Object.keys(ALISTIRMALAR).length} alıştırma</span>
       </button>
     </div>
     ${LISTELER.length ? `<section class="yuzey listelerim">
@@ -453,7 +528,7 @@ function anaEkran() {
     </section>` : ''}
     <section class="yuzey istat">
       <div>
-        <div class="istat-satir"><b>Çekirdek deste</b><span>${sayiTR(cekBas)} / ${sayiTR(cekTop)}</span></div>
+        <div class="istat-satir"><b>${mod === 'cumle' ? 'Cümleli kartlar' : 'Çekirdek deste'}</b><span>${sayiTR(cekBas)} / ${sayiTR(cekTop)}</span></div>
         <div class="cubuk"><i style="width:${(cekBas / cekTop) * 100}%"></i></div>
       </div>
       <div>
@@ -472,7 +547,7 @@ function anaEkran() {
   $('[data-calis]', a)?.addEventListener('click', () => goster('calis'));
   $('[data-ekstra]', a)?.addEventListener('click', () => goster('calis', { ekstra: 10 }));
   $('[data-eleme]', a).onclick = () => goster('eleme');
-  $('[data-usta]', a).onclick = () => goster('usta');
+  $('[data-modlar]', a).onclick = () => goster('modlar');
   $('[data-yedekle]', a)?.addEventListener('click', yedekPaylas);
   $$('[data-liste]', a).forEach(b => b.onclick = () => goster('liste', b.dataset.liste));
   guncellemeGoster();
@@ -484,7 +559,7 @@ function listeDurum(id) {
   const vadeli = new Set(bugunVadeli().map(k => k.id));
   const d = { top: ks.length, yeni: 0, ogr: 0, oturdu: 0, bil: 0, elenmemis: 0, vade: 0 };
   for (const k of ks) {
-    const c = S.cards[k.id];
+    const c = H()[k.id];
     d[kartDurumu(c).s]++;
     if (!c) d.elenmemis++;
     if (vadeli.has(k.id)) d.vade++;
@@ -525,7 +600,7 @@ function listeEkran(id) {
     <div class="liste-govde" data-govde>
       ${L.bolumler.map(b => `<section class="bolum">
         <div class="etiket bolum-ad">${kac(b.ad)}</div>
-        <div class="liste">${b.ids.map(i => { const k = KART.get(i); if (!k) return ''; const ds = kartDurumu(S.cards[k.id]); return `
+        <div class="liste">${b.ids.map(i => { const k = KART.get(i); if (!k) return ''; const ds = kartDurumu(H()[k.id]); return `
           <button class="kelime-satir" data-oku="${kac(k.en)}" data-d="${ds.s}" data-ara-metin="${kac((k.en + ' ' + anlam(k) + ' ' + k.tr).toLocaleLowerCase('tr'))}">
             <i class="nokta ${ds.s}" title="${ds.ad}"></i>
             <span class="ks-en" lang="en">${kac(k.en)}</span>
@@ -565,10 +640,11 @@ function selam() {
 function kuyrukKur(ekstra = 0, liste = null) {
   const o = bugunOzet();
   // Liste oturumu en az 10 yeni kart getirir; tekrar yığını büyükse günlük sınır geçerli olur
-  const adet = ekstra || (liste && o.vadeli.length <= 75 ? Math.max(o.yeniKalan, 10) : o.yeniKalan);
+  const adet = ekstra || (liste && o.yigin <= 75 ? Math.max(o.yeniKalan, 10) : o.yeniKalan);
   const yeniler = yeniKartlar(adet, liste);
   // Tanışılıp henüz sorulmamış kartlar (oturum yarıda kaldıysa): yeniden tanıştırmadan ilk soruya
-  const yarim = KARTLAR.filter(k => S.cards[k.id]?.st === 'n' && S.cards[k.id].tn && (!liste || k.ls?.includes(liste))).slice(0, 10);
+  const h = H();
+  const yarim = KARTLAR.filter(k => h[k.id]?.st === 'n' && h[k.id].tn && (!liste || k.ls?.includes(liste))).slice(0, 10);
   const q = yarim.map(k => ({ id: k.id, tur: 'soru', ilk: true }));
   let i = 0, j = 0;
   const v = liste ? o.vadeli.filter(k => k.ls?.includes(liste)) : o.vadeli;
@@ -579,15 +655,40 @@ function kuyrukKur(ekstra = 0, liste = null) {
   return q;
 }
 function calisBasla(opt = {}) {
-  OT = { mod: 'normal', liste: opt.liste || null, q: kuyrukKur(opt.ekstra, opt.liste), cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0 };
+  OT = { mod: 'normal', liste: opt.liste || null, q: kuyrukKur(opt.ekstra, opt.liste), cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0, takilan: [] };
   if (!OT.q.length) { ozetEkran(true); return; }
   siradaki();
 }
-function ustaBasla() {
-  const havuz = KARTLAR.filter(k => k.fn || (k.y && !k.ya));
-  // Önce sık geçenler, biraz karışık
-  const sec = karistir(havuz.filter(k => k.r < 90)).slice(0, TUR_BOYU);
-  OT = { mod: 'usta', q: sec.map(k => ({ id: k.id, tur: 'soru' })), cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0 };
+/* Alıştırmalar tekrar takvimine yazmaz; yanlışlar aynı turda yeniden gelir. Dakikaya ve seriye sayılır. */
+// Zorlandıklarım: yıldızlananlar ve iki modda unutulup henüz sağlamlaşmamış (kararlılık < 21 g) kartlar
+const unutuldu = c => (c && c.lapses && c.st !== 'k' && !(c.st === 'r' && c.s >= 21) ? c.lapses : 0);
+function zorKartlar() {
+  const out = [];
+  for (const k of KARTLAR) {
+    const y = yildizli(k.id), u = Math.max(unutuldu(S.cards[k.id]), unutuldu(S.cm[k.id]));
+    if (y || u) out.push({ k, p: (y ? 100 : 0) + u, y, u });
+  }
+  return out.sort((a, b) => b.p - a.p);
+}
+const esHavuz = () => KARTLAR.filter(k => esIpucu(k).length >= 2);
+function alistirmaBasla(tur = 'usta') {
+  if (tur === 'eslestir') { eslestirBasla(); return; }
+  const h = H();
+  let sec = [];
+  if (tur === 'usta') {
+    // Önce sık geçenler, biraz karışık
+    sec = karistir(KARTLAR.filter(k => (k.fn || (k.y && !k.ya)) && k.r < 90)).slice(0, TUR_BOYU);
+  } else if (tur === 'es') {
+    // Önce başlanmış kelimeler, sonra listedeki sırayla yenileri
+    const es = esHavuz();
+    const bas = karistir(es.filter(k => basladi(h[k.id])));
+    const yeni = es.filter(k => !basladi(h[k.id])).sort((a, b) => (a.lo ?? 1e9) - (b.lo ?? 1e9) || a.r - b.r);
+    sec = karistir([...bas, ...yeni].slice(0, TUR_BOYU));
+  } else if (tur === 'zor') {
+    sec = karistir(zorKartlar().slice(0, 40).map(x => x.k)).slice(0, TUR_BOYU);
+  }
+  OT = { mod: tur, q: sec.map(k => ({ id: k.id, tur: 'soru' })), cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0, takilan: [] };
+  if (!OT.q.length) { ozetEkran(true); return; }
   siradaki();
 }
 function siradaki() {
@@ -595,29 +696,37 @@ function siradaki() {
   const it = OT.q[0];
   const k = KART.get(it.id);
   if (it.tur === 'tanis') tanisEkran(k);
-  else soruEkran(k, soruTipiSec(k, S.cards[k.id], OT.mod));
+  else soruEkran(k, soruTipiSec(k, H()[k.id], OT.mod));
 }
-function ilerlemeHtml() {
-  const n = OT.cevap - OT.turBas;
+function ilerlemeHtml(kid, n = OT.cevap - OT.turBas, top = TUR_BOYU) {
   return `<div class="calis-ust">
     <button class="ikon-btn" data-kapat aria-label="Çık">${SVG.kapat}</button>
-    <div class="ilerleme"><i style="width:${(n / TUR_BOYU) * 100}%"></i></div>
-    <span class="sayac">${n}/${TUR_BOYU}</span>
+    <div class="ilerleme"><i style="width:${(n / top) * 100}%"></i></div>
+    <span class="sayac">${n}/${top}</span>
+    ${kid ? yildizBtn(kid) : ''}
   </div>`;
 }
 function kartUst(k, ekTip, tanis = false) {
   const lid = tanis && k.ls ? (OT?.liste && k.ls.includes(OT.liste) ? OT.liste : k.ls[0]) : null;
+  const bs = tanis ? 0 : basamak(H()[k.id]);
   return `<div class="kart-ust">
     <span class="cip">${kac(tur(k))}</span>
-    ${k.do ? `<span class="cip vurgu">${SVG.yildiz}YDS'de soruldu</span>` : ''}
+    ${k.do ? `<span class="cip vurgu">${SVG.hedef}YDS'de soruldu</span>` : ''}
     ${lid ? `<span class="cip liste-cip">${kac(LISTE(lid).kisa)}</span>` : ''}
-    ${ekTip ? `<span class="soru-tipi sag">${ekTip}</span>` : `<span class="soru-tipi sag">${k.n ? `sınavda ${k.n} kez · ${k.s} oturum` : 'listeden'}</span>`}
+    <span class="soru-tipi sag">${ekTip || (k.n ? `sınavda ${k.n} kez · ${k.s} oturum` : 'listeden')}${basamakHtml(bs)}</span>
   </div>`;
 }
-function calisCerceve(icerik, alt) {
-  app().innerHTML = `<div class="calis">${ilerlemeHtml()}<main class="kart-alan">${icerik}</main><footer class="alt">${alt}</footer></div>`;
+// Oturumdan çıkış: liste oturumu listeye, alıştırma Modlar ekranına, çalışma ana sayfaya döner
+function oturumdanCik() {
+  clearTimeout(OT?.zaman);
+  const l = OT?.liste, alis = OT && OT.mod !== 'normal';
+  OT = null;
+  l ? goster('liste', l) : alis ? goster('modlar') : goster('ana');
+}
+function calisCerceve(icerik, alt, kid) {
+  app().innerHTML = `<div class="calis">${ilerlemeHtml(kid)}<main class="kart-alan">${icerik}</main><footer class="alt">${alt}</footer></div>`;
   tazele();
-  $('[data-kapat]').onclick = () => { clearTimeout(OT?.zaman); const l = OT?.liste; OT = null; l ? goster('liste', l) : goster('ana'); };
+  $('[data-kapat]').onclick = oturumdanCik;
 }
 
 function tanisEkran(k) {
@@ -638,7 +747,7 @@ function tanisEkran(k) {
         <div class="ipucu">${k.n ? `YDS'de ${k.n} kez geçti${k.dc ? `, ${k.dc} kez doğru cevap oldu` : ''}.` : 'Son 12 YDS\'de geçmedi; listeden geliyor.'}</div>
       </div>
     </article>`,
-    `<button class="btn birincil tam" data-ac>Anlamını göster</button>`);
+    `<button class="btn birincil tam" data-ac>Anlamını göster</button>`, k.id);
   const ot = OT;
   if (S.settings.tts) setTimeout(() => { if (OT === ot && OT.q[0]?.id === k.id) oku(k.en, $('.ses')); }, 250);
   const ac = () => {
@@ -664,8 +773,8 @@ function tanisKarar(k) {
   $('[data-ogren]').onclick = () => {
     klavye = null;
     etkilesim();
-    OT.q.shift(); OT.yeni++; bugun().n++;
-    S.cards[k.id] = { ...(S.cards[k.id] || {}), st: 'n', tn: 1, u: Date.now() };
+    OT.q.shift(); OT.yeni++; yeniArtir();
+    H()[k.id] = { ...(H()[k.id] || {}), st: 'n', tn: 1, u: Date.now() };
     // ilk soru birkaç kart sonra
     OT.q.splice(Math.min(3, OT.q.length), 0, { id: k.id, tur: 'soru', ilk: true });
     kaydet(); siradaki();
@@ -673,7 +782,7 @@ function tanisKarar(k) {
   $('[data-biliyorum]').onclick = () => {
     klavye = null;
     etkilesim();
-    OT.q.shift(); bugun().n++;
+    OT.q.shift(); yeniArtir();
     biliniyorIsaretle(k.id);
     kaydet(); siradaki();
   };
@@ -681,7 +790,7 @@ function tanisKarar(k) {
 function biliniyorIsaretle(id) {
   const now = Date.now();
   const yokla = Math.random() < 0.15; // bir kısmını birkaç gün içinde yokla
-  S.cards[id] = { st: 'k', due: gunBasi(now) + (yokla ? 2 + Math.floor(Math.random() * 5) : 90) * GUN, u: now, ...(yokla ? { pr: 1 } : {}) };
+  H()[id] = { st: 'k', due: gunBasi(now) + (yokla ? 2 + Math.floor(Math.random() * 5) : 90) * GUN, u: now, ...(yokla ? { pr: 1 } : {}) };
 }
 
 function soruEkran(k, tip) {
@@ -689,9 +798,9 @@ function soruEkran(k, tip) {
   if (it.ilk && tip !== 'en2tr' && OT.mod === 'normal') tip = 'en2tr';
   if (tip === 'cevir') { cevirEkran(k); return; }
   const s = soruKur(k, tip);
-  const c = S.cards[k.id];
+  const c = H()[k.id];
   let ust, govde;
-  const yoklama = c?.st === 'k' ? 'yoklama · ' : '';
+  const yoklama = c?.st === 'k' && OT.mod === 'normal' ? 'yoklama · ' : '';
   if (tip === 'en2tr') {
     ust = kartUst(k, yoklama + 'anlamını seç');
     govde = `<div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>`;
@@ -708,22 +817,44 @@ function soruEkran(k, tip) {
   } else if (tip === 'yapi') {
     ust = kartUst(k, 'arkasından ne gelir?');
     govde = `<div class="kelime"><span lang="en">${kac(k.en)}</span><span style="color:var(--muted);font-weight:400">+ …</span></div>`;
+  } else if (tip === 'es') {
+    ust = kartUst(k, 'bunlarla yakın anlamlı olan?');
+    govde = `<div class="es-ipucu" lang="en">${s.ipucu.map(e => `<span>${kac(e)}</span>`).join('')}</div>`;
+  } else if (tip === 'es2') {
+    ust = kartUst(k, 'yakın anlamlısı hangisi?');
+    govde = `<div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div><div class="ipucu">${kac(anlam(k))}</div>`;
   }
+  // Yanlış şıkların anlamı: İngilizce şıkta Türkçesi, Türkçe şıkta İngilizcesi
+  const sikAnlam = o => (!o.x || o.d ? '' : o.en ? anlam(o.x) : o.x.en);
   const harf = 'ABCDE';
   calisCerceve(`
     <article class="yuzey kart">
       ${ust}
       ${govde}
       <div class="secenekler">
-        ${s.secenekler.map((o, i) => `<button class="secenek" data-i="${i}"${o.en ? ' lang="en"' : ''}><span class="harf">${s.harfli ? (s.harfler || harf)[i] : i + 1}</span><span>${kac(o.m)}</span></button>`).join('')}
+        ${s.secenekler.map((o, i) => { const a = sikAnlam(o); return `<button class="secenek" data-i="${i}"${o.en ? ' lang="en"' : ''}><span class="harf">${s.harfli ? (s.harfler || harf)[i] : i + 1}</span><span class="sec-metin">${kac(o.m)}${a ? `<small class="sec-anlam gizli" lang="${o.en ? 'tr' : 'en'}">${kac(a)}</small>` : ''}</span></button>`; }).join('')}
       </div>
-    </article>`, `<div data-alt></div>`);
+    </article>`, `<div data-alt></div>`, k.id);
   const bas = Date.now();
   const dugmeler = $$('.secenek');
+  const kutu = $('.secenekler');
+  const anlamVar = $$('.sec-anlam').length > 0;
+  let cevapAni = 0;
+  const anlamlariAc = () => { $$('.sec-anlam').forEach(e => e.classList.remove('gizli')); kutu.classList.remove('acilir'); };
+  const devamDugmesi = () => { $('[data-alt]').innerHTML = `<button class="btn birincil tam" data-devam>Devam</button>`; $('[data-devam]').onclick = devam; };
+  // Cevaptan sonra bir şıkka dokunmak şıkların anlamlarını açar ve kendiliğinden geçişi durdurur.
+  // pointerdown'da yakalanır: parmak kalkmadan yeni soru çizilip dokunuş ona gitmesin.
+  const anlamIstegi = () => {
+    if (!kutu.classList.contains('kilit') || !kutu.classList.contains('acilir') || Date.now() - cevapAni < 300) return;
+    clearTimeout(OT.zaman); anlamlariAc(); devamDugmesi();
+  };
+  kutu.addEventListener('pointerdown', anlamIstegi);
   const sec = i => {
-    if ($('.secenekler').classList.contains('kilit')) return;
+    if (kutu.classList.contains('kilit')) { anlamIstegi(); return; }
     etkilesim();
-    $('.secenekler').classList.add('kilit');
+    cevapAni = Date.now();
+    kutu.classList.add('kilit');
+    if (anlamVar) kutu.classList.add('acilir');
     const o = s.secenekler[i];
     const sure = (Date.now() - bas) / 1000;
     dugmeler.forEach((b, j) => {
@@ -732,21 +863,28 @@ function soruEkran(k, tip) {
       else b.classList.add('soluk');
     });
     const dogru = !!o.d;
-    const g = !dogru ? 1 : sure > (tip === 'set' || tip === 'yapi' ? 12 : 8) ? 2 : 3;
-    sonucIsle(k, g, dogru);
+    const g = !dogru ? 1 : sure > (tip === 'set' || tip === 'yapi' || tip === 'es' ? 12 : 8) ? 2 : 3;
+    const sonuc = sonucIsle(k, g, dogru);
     const altEl = $('[data-alt]');
     if (dogru) {
-      if (tip === 'en2tr' || tip === 'tr2en' || tip === 'set') S.settings.tts && oku(k.en);
-      altEl.innerHTML = `<button class="geri-bildirim iyi" data-devam>${SVG.tik}${g === 2 ? 'Doğru · biraz düşündün' : 'Doğru'}</button>`;
-      OT.zaman = setTimeout(devam, g === 2 ? 1300 : 750);
+      if (tip !== 'bosluk' && tip !== 'islev' && tip !== 'yapi') S.settings.tts && oku(k.en);
+      const yukseldi = sonuc && sonuc.once > 0 && sonuc.sonra > sonuc.once;
+      const metin = (g === 2 ? 'Doğru · biraz düşündün' : 'Doğru') + (yukseldi ? ` · ${sonuc.sonra}. basamak` : '');
+      altEl.innerHTML = `<button class="geri-bildirim iyi" data-devam>${SVG.tik}<span>${metin}</span>${yukseldi ? basamakHtml(sonuc.sonra) : ''}</button>`;
       $('[data-devam]').onclick = devam;
+      // İlk kez: şıklara dokunulabileceği bir kez söylenir, o soruda kendiliğinden geçilmez
+      if (anlamVar && !S.ipucu?.sik) {
+        S.ipucu = { ...(S.ipucu || {}), sik: 1 }; kaydet();
+        $('.kart').insertAdjacentHTML('beforeend', `<p class="kucuk-not ipucu-sik">İpucu: cevaptan sonra şıklara dokunursan anlamları açılır.</p>`);
+      } else OT.zaman = setTimeout(() => { otoGecis = true; devam(); }, g === 2 || yukseldi ? 1300 : 750);
     } else {
+      anlamlariAc();
       const ek = tip === 'yapi' ? `<div class="ornek-kutu" lang="en">${YAPI[k.y].ornek}</div>` :
         tip === 'islev' ? `<div class="ipucu">${kac(k.en)} → ${kac(k.fn.join(' / '))} · ${kac(anlam(k))}</div>` :
+        tip === 'es' || tip === 'es2' ? `<div class="ipucu"><b lang="en">${kac(k.en)}</b> — ${kac(anlam(k))}</div>${esHtml(k)}` :
         `<div class="ipucu"><b lang="en">${kac(k.en)}</b> — ${kac(anlam(k))}</div>`;
       $('.kart').insertAdjacentHTML('beforeend', `<div class="ayrac"></div>${ek}`);
-      altEl.innerHTML = `<button class="btn birincil tam" data-devam>Devam</button>`;
-      $('[data-devam]').onclick = devam;
+      devamDugmesi();
       S.settings.tts && tip !== 'yapi' && tip !== 'islev' && oku(k.en);
     }
   };
@@ -762,12 +900,12 @@ function cevirEkran(k) {
       <div class="ayrac"></div>
       <div class="anlam bekliyor" data-anlam>Anlamını düşün, sonra dokun.</div>
     </article>`,
-    `<button class="btn birincil tam" data-goster>Göster</button>`);
+    `<button class="btn birincil tam" data-goster>Göster</button>`, k.id);
   const goster_ = () => {
     etkilesim();
     $('[data-anlam]').textContent = anlam(k); $('[data-anlam]').classList.remove('bekliyor');
     $('[data-anlam]').insertAdjacentHTML('afterend', ikinciHtml(k) + esHtml(k));
-    const c = S.cards[k.id];
+    const c = H()[k.id];
     const et = [1, 2, 3, 4].map(g => planla(c, g, Date.now(), false).etiket);
     $('.alt').innerHTML = `<div class="notlar">
       <button class="not n1" data-g="1">Bilmiyorum<small>${et[0]}</small></button>
@@ -783,72 +921,206 @@ function cevirEkran(k) {
   klavye = e => { if (e.key === ' ' || e.key === 'Enter') goster_(); };
 }
 
+/** Cevabı işler. Çalışma modunda kartı planlar ve basamağın önceki/sonraki değerini döndürür. */
 function sonucIsle(k, g, dogru) {
   OT.cevap++; if (dogru) OT.dogru++;
-  const it = OT.q.shift();
-  if (OT.mod === 'usta') { if (!dogru) OT.q.splice(Math.min(4, OT.q.length), 0, { id: k.id, tur: 'soru' }); return; }
+  OT.q.shift();
+  OT.takilan ||= [];
+  if (!dogru && !OT.takilan.includes(k.id)) OT.takilan.push(k.id);
+  if (OT.mod !== 'normal') { alistirmaSay(); if (!dogru) OT.q.splice(Math.min(4, OT.q.length), 0, { id: k.id, tur: 'soru' }); return null; }
+  const h = H();
   const now = Date.now();
-  const c = S.cards[k.id];
+  const c = h[k.id];
   const b = bugun();
   if (c?.st === 'k') { // yoklama
-    if (dogru) { S.cards[k.id] = { ...c, due: gunBasi(now) + 120 * GUN, u: now }; delete S.cards[k.id].pr; }
+    if (dogru) { h[k.id] = { ...c, due: gunBasi(now) + 120 * GUN, u: now }; delete h[k.id].pr; }
     else {
-      S.cards[k.id] = { st: 'n', fl: 1, u: now };
+      h[k.id] = { st: 'n', fl: 1, u: now };
       // komşu elenmiş kartları yarın yokla
-      const komsu = KARTLAR.filter(x => x.g === k.g && S.cards[x.id]?.st === 'k' && Math.abs(x.r - k.r) < 40).sort((a, b) => Math.abs(a.r - k.r) - Math.abs(b.r - k.r)).slice(0, 5);
-      for (const x of komsu) S.cards[x.id] = { ...S.cards[x.id], due: gunBasi(now) + GUN, pr: 1, u: now };
+      const komsu = KARTLAR.filter(x => x.g === k.g && h[x.id]?.st === 'k' && Math.abs(x.r - k.r) < 40).sort((a, b) => Math.abs(a.r - k.r) - Math.abs(b.r - k.r)).slice(0, 5);
+      for (const x of komsu) h[x.id] = { ...h[x.id], due: gunBasi(now) + GUN, pr: 1, u: now };
       OT.q.splice(Math.min(2, OT.q.length), 0, { id: k.id, tur: 'tanis' });
     }
     dogru ? b.ok++ : b.r++;
-    kaydet(); return;
+    kaydet(); return null;
   }
+  const once = basamak(c);
   const { n } = planla(c && c.s ? c : null, g, now);
   if (c && !c.s) n.reps = 1; // tanışmadan sonraki ilk soru
-  S.cards[k.id] = n;
+  h[k.id] = n;
   dogru ? b.ok++ : b.r++;
   if (n.st === 'l') OT.q.splice(Math.min(g === 1 ? 3 : 7, OT.q.length), 0, { id: k.id, tur: 'soru' });
   kaydet();
+  return { once, sonra: basamak(n) };
 }
 function devam() { if (!OT) return; clearTimeout(OT.zaman); klavye = null; siradaki(); }
 
+function takilanHtml() {
+  const tk = (OT.takilan || []).map(id => KART.get(id)).filter(Boolean);
+  if (!tk.length) return '';
+  return `<section class="yuzey takilan">
+    <div class="istat-satir"><b>Takıldıkların</b><span>dokun: sesli · ☆: zorlandıklarım</span></div>
+    ${tk.slice(0, 8).map(k => `<div class="tk-satir">
+      <button class="tk-ses" data-oku="${kac(k.en)}"><span class="tk-en" lang="en">${kac(k.en)}</span><span class="tk-tr">${kac(anlam(k))}</span></button>
+      ${yildizBtn(k.id)}
+    </div>`).join('')}
+    ${tk.length > 8 ? `<p class="kucuk-not">+${tk.length - 8} kelime daha</p>` : ''}
+  </section>`;
+}
 function ozetEkran(bitti) {
   const n = OT.cevap - OT.turBas;
   const dk = Math.max(1, Math.round((Date.now() - OT.bas) / DK));
   const oran = OT.cevap ? Math.round((OT.dogru / OT.cevap) * 100) : 0;
-  const usta = OT.mod === 'usta';
+  const alis = OT.mod !== 'normal';
   const kalan = OT.q.length;
+  const bosMetin = OT.mod === 'zor' ? 'Henüz zorlandığın kelime yok. Çalışırken üstteki ☆ ile işaretleyebilirsin; unuttuğun kelimeler de buraya kendiliğinden gelir.'
+    : OT.mod === 'eslestir' ? 'Eşleştirme için önce birkaç kelime öğren.' : 'Bu alıştırma için henüz kelime yok.';
   kaydet(true);
   app().innerHTML = `
   <div class="ozet">
     <div class="rozet-buyuk">${bitti ? SVG.kupa : SVG.tik}</div>
-    <h2>${bitti ? (usta ? 'Alıştırma bitti' : OT.liste ? 'Bu listede şimdilik bu kadar' : OT.cevap ? 'Bugünlük tamam' : 'Şimdilik çalışılacak kart yok') : 'Tur bitti'}</h2>
-    <p>${bitti ? (usta ? 'İstersen yeni bir tur başlat.' : OT.liste ? 'Bu listenin tekrarları zamanı gelince gelecek.' : 'Tekrarlar zamanı gelince kendiliğinden gelecek.') : `${kalan} kart daha var. Kısa bir mola da iyi gelir.`}</p>
+    <h2>${alis ? (!OT.cevap ? ALISTIRMALAR[OT.mod] : bitti ? 'Alıştırma bitti' : 'Tur bitti') : bitti ? (OT.liste ? 'Bu listede şimdilik bu kadar' : OT.cevap ? 'Bugünlük tamam' : 'Şimdilik çalışılacak kart yok') : 'Tur bitti'}</h2>
+    <p>${alis ? (!OT.cevap ? bosMetin : bitti ? 'Takvime yazılmadı; istersen yeni bir tur başlat.' : `${kalan} soru daha var.`) : bitti ? (OT.liste ? 'Bu listenin tekrarları zamanı gelince gelecek.' : 'Tekrarlar zamanı gelince kendiliğinden gelecek.') : `${kalan} kart daha var. Kısa bir mola da iyi gelir.`}</p>
     ${OT.cevap ? `<div class="ozet-izgara">
-      <div class="yuzey"><b>${n || OT.cevap}</b><span>cevap</span></div>
-      <div class="yuzey"><b>%${oran}</b><span>doğru</span></div>
-      <div class="yuzey"><b>${usta ? dk : OT.yeni}</b><span>${usta ? 'dakika' : 'yeni kelime'}</span></div>
+      <div class="yuzey"><b>${n || OT.cevap}</b><span>${OT.mod === 'eslestir' ? 'kelime' : 'cevap'}</span></div>
+      <div class="yuzey"><b>%${oran}</b><span>${OT.mod === 'eslestir' ? 'ilk denemede' : 'doğru'}</span></div>
+      <div class="yuzey"><b>${alis ? dk : OT.yeni}</b><span>${alis ? 'dakika' : 'yeni kelime'}</span></div>
     </div>` : ''}
     <div class="btns">
-      ${!bitti ? `<button class="btn birincil tam" data-devam>Devam et</button>` : usta ? `<button class="btn birincil tam" data-yeni>Yeni tur</button>` : `<button class="btn birincil tam" data-ekstra>10 yeni kart daha</button>`}
-      ${bitti && !usta ? `<button class="btn ikincil tam" data-eleme>Hızlı eleme</button>` : ''}
-      <button class="btn sade tam" data-ana>${OT.liste ? 'Listeye dön' : 'Ana sayfa'}</button>
+      ${!bitti ? `<button class="btn birincil tam" data-devam>Devam et</button>` : alis ? (OT.cevap ? `<button class="btn birincil tam" data-yeni>Yeni tur</button>` : '') : `<button class="btn birincil tam" data-ekstra>10 yeni kart daha</button>`}
+      ${bitti && !alis ? `<button class="btn ikincil tam" data-eleme>Hızlı eleme</button>` : ''}
+      <button class="btn sade tam" data-ana>${OT.liste ? 'Listeye dön' : alis ? 'Modlara dön' : 'Ana sayfa'}</button>
     </div>
+    ${takilanHtml()}
   </div>`;
   tazele();
-  $('[data-devam]')?.addEventListener('click', () => { OT.turBas = OT.cevap; siradaki(); });
-  $('[data-yeni]')?.addEventListener('click', () => goster('usta'));
+  $('[data-devam]')?.addEventListener('click', () => { OT.turBas = OT.cevap; OT.takilan = []; siradaki(); });
+  const mod = OT.mod;
+  $('[data-yeni]')?.addEventListener('click', () => goster('alistirma', mod));
   const liste = OT.liste;
   $('[data-ekstra]')?.addEventListener('click', () => goster('calis', { ekstra: 10, liste }));
   $('[data-eleme]')?.addEventListener('click', () => goster('eleme', liste));
-  $('[data-ana]').onclick = () => { OT = null; liste ? goster('liste', liste) : goster('ana'); };
+  $('[data-ana]').onclick = () => { OT = null; liste ? goster('liste', liste) : alis ? goster('modlar') : goster('ana'); };
   klavye = e => { if (e.key === 'Enter') ($('[data-devam]') || $('[data-yeni]') || $('[data-ana]')).click(); };
+}
+
+/* ───────────────────────── Modlar ───────────────────────── */
+function modBilgi(m) {
+  const h = hafiza(m), son = gunBasi() + GUN;
+  let bas = 0, vade = 0;
+  for (const id in h) { const c = h[id]; if (!KART.has(id) || !basladi(c)) continue; bas++; if (c.due < son) vade++; }
+  return { bas, vade, hazir: m === 'klasik' || CUMLE_SAY > 0 };
+}
+function modlarEkran() {
+  const aktif = modAd();
+  const zor = zorKartlar(), zy = zor.filter(x => x.y).length, zu = zor.filter(x => x.u).length;
+  const eslesir = eslestirAday().length;
+  const modKart = m => { const b = modBilgi(m), sec = m === aktif; return `
+    <button class="yuzey karo mod-kart ${sec ? 'secili' : ''}" data-mod="${m}" ${b.hazir ? '' : 'disabled'} aria-pressed="${sec}">
+      <span class="mk-ust"><span class="k-ikon">${SVG[m]}</span>${sec ? `<span class="mk-tik">${SVG.tik}</span>` : ''}</span>
+      <b>${MODLAR[m].ad}</b>
+      <span>${MODLAR[m].aciklama}</span>
+      <span class="mk-say">${b.hazir ? `${sayiTR(b.vade)} tekrar · ${sayiTR(b.bas)} başladı` : 'Hazırlanıyor · cümleler yazılıyor'}</span>
+    </button>`; };
+  const karo = (t, ikon, alt, kapali) => `<button class="yuzey karo" data-alis="${t}" ${kapali ? 'disabled' : ''}><span class="k-ikon">${ikon}</span><b>${ALISTIRMALAR[t]}</b><span>${alt}</span></button>`;
+  app().innerHTML = `
+  <div class="ana modlar">
+    <div class="ust-bar">
+      <button class="ikon-btn" data-geri-ana aria-label="Geri">${SVG.kapat}</button>
+      <div class="logo" style="flex:1">Modlar<small>Seçtiğin mod ana sayfaya gelir</small></div>
+    </div>
+    <div class="bolum-bas"><span class="etiket">Çalışma modları</span><span class="kucuk-not">Her modun kendi tekrar takvimi var</span></div>
+    <div class="karolar">${modKart('klasik')}${modKart('cumle')}</div>
+    <div class="bolum-bas"><span class="etiket">Alıştırmalar</span><span class="kucuk-not">Takvime yazılmaz; dakikana ve serine sayılır</span></div>
+    <div class="karolar">
+      ${karo('usta', SVG.bag, 'although mı, despite mı? İşlev ve yapı')}
+      ${karo('es', SVG.esanlam, `${sayiTR(esHavuz().length)} kelime · yakın anlamlıyı bul`)}
+      ${karo('eslestir', SVG.eslestir, eslesir >= 5 ? 'Son öğrendiklerinle beşli eşleştir' : 'Önce birkaç kelime öğren', eslesir < 5)}
+      ${karo('zor', SVG.yildizCizgi, zor.length ? `☆ ${sayiTR(zy)} · unutulan ${sayiTR(zu)}` : 'Henüz yok · çalışırken ☆ ile işaretle')}
+    </div>
+  </div>`;
+  const a = app();
+  $('[data-geri-ana]', a).onclick = () => goster('ana');
+  $$('[data-mod]', a).forEach(b => b.onclick = () => { S.settings.mod = b.dataset.mod; kaydet(true); goster('ana'); });
+  $$('[data-alis]', a).forEach(b => b.onclick = () => goster('alistirma', b.dataset.alis));
+  tazele();
+}
+
+/* ───────────────────────── Eşleştirme ───────────────────────── */
+// Etkin modda öğrenilmekte olan kartlar, en son çalışılan önce
+function eslestirAday() {
+  const h = H();
+  return KARTLAR.filter(k => { const c = h[k.id]; return c && (c.st === 'l' || c.st === 'r'); })
+    .sort((a, b) => (h[b.id].last || 0) - (h[a.id].last || 0));
+}
+// Kısa anlam: ilk bir-iki öbek (uzunluk farkı cevabı ele vermesin)
+const kisaAnlam = k => { const p = anlam(k).split(/[;,]/).map(x => x.trim()).filter(Boolean); let t = p[0] || anlam(k); if (p[1] && (t + ', ' + p[1]).length <= 30) t += ', ' + p[1]; return t; };
+function eslestirBasla() {
+  const kalan = karistir(eslestirAday().slice(0, 40));
+  // Bir grupta aynı ya da örtüşen anlamlı, eş anlamlı kelimeler bulunmaz
+  const uyar = (x, grup) => grup.every(y => y.en.toLowerCase() !== x.en.toLowerCase() && !anlamOrtak(tumAnlam(x), tumAnlam(y)) && !esMi(x, y) && kisaAnlam(x) !== kisaAnlam(y));
+  const gruplar = [];
+  while (gruplar.length < 4 && kalan.length) {
+    const grup = [];
+    for (let i = 0; i < kalan.length && grup.length < 5;) { if (uyar(kalan[i], grup)) grup.push(...kalan.splice(i, 1)); else i++; }
+    if (grup.length < 3) break;
+    gruplar.push(grup);
+  }
+  OT = { mod: 'eslestir', gruplar, gi: 0, q: [], cevap: 0, dogru: 0, yeni: 0, bas: Date.now(), turBas: 0, takilan: [], hata: new Set(), top: gruplar.reduce((t, g) => t + g.length, 0) };
+  if (!gruplar.length) { ozetEkran(true); return; }
+  eslestirCiz();
+}
+function eslestirCiz() {
+  const grup = OT.gruplar[OT.gi];
+  const sol = karistir(grup.slice()), sag = karistir(grup.slice());
+  app().innerHTML = `<div class="calis">${ilerlemeHtml(null, OT.cevap, OT.top)}
+    <main class="kart-alan"><article class="yuzey kart eslestir-kart">
+      <div class="kart-ust"><span class="cip">${OT.gi + 1}. grup / ${OT.gruplar.length}</span><span class="soru-tipi sag">eşleştir</span></div>
+      <div class="es-izgara">
+        <div class="es-sutun">${sol.map(k => `<button class="es-oge" data-taraf="en" data-id="${kac(k.id)}" lang="en" aria-pressed="false">${kac(k.en)}</button>`).join('')}</div>
+        <div class="es-sutun">${sag.map(k => `<button class="es-oge" data-taraf="tr" data-id="${kac(k.id)}" aria-pressed="false">${kac(kisaAnlam(k)).replace(/\//g, "/<wbr>")}</button>`).join('')}</div>
+      </div>
+    </article></main>
+    <footer class="alt"><p class="kucuk-not" style="text-align:center;margin:0">Bir kelimeye, sonra anlamına dokun.</p></footer></div>`;
+  tazele();
+  $('[data-kapat]').onclick = oturumdanCik;
+  let secili = null, kilit = false;
+  $$('.es-oge').forEach(b => b.onclick = () => {
+    if (kilit || b.classList.contains('tamam')) return;
+    etkilesim();
+    const isaretle = (x, v) => { x.classList.toggle('secili', v); x.setAttribute('aria-pressed', v); };
+    if (!secili || secili.dataset.taraf === b.dataset.taraf) {
+      if (secili === b) { isaretle(b, false); secili = null; return; }
+      if (secili) isaretle(secili, false);
+      secili = b; isaretle(b, true);
+      if (b.dataset.taraf === 'en' && S.settings.tts) oku(KART.get(b.dataset.id).en);
+      return;
+    }
+    const a = secili; secili = null; isaretle(a, false);
+    if (a.dataset.id === b.dataset.id) {
+      for (const x of [a, b]) { x.classList.add('tamam'); x.disabled = true; }
+      OT.cevap++; if (!OT.hata.has(a.dataset.id)) OT.dogru++;
+      alistirmaSay();
+      $('.ilerleme i').style.width = `${(OT.cevap / OT.top) * 100}%`; $('.calis-ust .sayac').textContent = `${OT.cevap}/${OT.top}`;
+      if (!$('.es-oge:not(.tamam)')) {
+        kilit = true;
+        const ot = OT;
+        OT.zaman = setTimeout(() => { if (OT !== ot) return; OT.gi++; OT.gi < OT.gruplar.length ? eslestirCiz() : ozetEkran(true); }, 550);
+      }
+    } else {
+      // Yanlış eşleşme: iki kelime de takıldıkların listesine girer
+      for (const id of [a.dataset.id, b.dataset.id]) { OT.hata.add(id); if (!OT.takilan.includes(id)) OT.takilan.push(id); }
+      a.classList.add('yanlis'); b.classList.add('yanlis'); kilit = true;
+      setTimeout(() => { a.classList.remove('yanlis'); b.classList.remove('yanlis'); kilit = false; }, 450);
+    }
+  });
 }
 
 /* ───────────────────────── Hızlı eleme ───────────────────────── */
 let ELEME = null;
 function elemeEkran(listeId = null) {
   // Henüz hiç görülmemiş kartlar, çalışma sırasıyla (liste kelimeleri önce)
-  const liste = yeniKartlar(100000, listeId).filter(k => !S.cards[k.id]);
+  const liste = yeniKartlar(100000, listeId).filter(k => !H()[k.id]);
   ELEME = { liste, listeId, i: 0, elenen: 0, kalan: 0, gecmis: [] };
   elemeCiz();
 }
@@ -863,7 +1135,7 @@ function elemeCiz() {
   ELEME.kilit = false;
   const kartHtml = (k, arka) => `<article class="yuzey eleme-kart ${arka ? 'arka' : ''}" ${arka ? '' : 'data-surukle'}>
       <span class="damga sag">Biliyorum</span><span class="damga sol">Öğreneceğim</span>
-      <div class="kart-ust" style="justify-content:center"><span class="cip">${kac(tur(k))}</span>${k.do ? `<span class="cip vurgu">${SVG.yildiz}YDS'de soruldu</span>` : ''}</div>
+      <div class="kart-ust" style="justify-content:center"><span class="cip">${kac(tur(k))}</span>${k.do ? `<span class="cip vurgu">${SVG.hedef}YDS'de soruldu</span>` : ''}</div>
       <div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span></div>
       <div class="anlam" data-anlam>${arka ? '' : 'Anlamı için dokun'}</div>
     </article>`;
@@ -889,7 +1161,7 @@ function elemeCiz() {
   $('[data-geri]').onclick = () => {
     if (ELEME.kilit) return;
     const g = ELEME.gecmis.pop(); if (!g) return;
-    if (g.onceki === undefined) delete S.cards[g.id]; else S.cards[g.id] = g.onceki;
+    if (g.onceki === undefined) delete H()[g.id]; else H()[g.id] = g.onceki;
     g.sag ? ELEME.elenen-- : ELEME.kalan--;
     ELEME.i--; kaydet(); elemeCiz();
   };
@@ -899,9 +1171,9 @@ function elemeCiz() {
     if (!ELEME || ELEME.kilit) return; // çift dokunma aynı kartı iki kez saymasın
     ELEME.kilit = true; klavye = null;
     etkilesim();
-    ELEME.gecmis.push({ id: k.id, onceki: S.cards[k.id], sag });
+    ELEME.gecmis.push({ id: k.id, onceki: H()[k.id], sag });
     if (sag) { biliniyorIsaretle(k.id); ELEME.elenen++; }
-    else { S.cards[k.id] = { st: 'n', fl: 1, u: Date.now() }; ELEME.kalan++; }
+    else { H()[k.id] = { st: 'n', fl: 1, u: Date.now() }; ELEME.kalan++; }
     kaydet();
     kart.style.transition = 'transform .28s ease-out, opacity .28s';
     kart.style.transform = `translateX(${sag ? 130 : -130}%) rotate(${sag ? 14 : -14}deg)`;
@@ -1013,7 +1285,7 @@ function ayarlarAc() {
 }
 
 /* ───────────────────────── Yedek / aktarım ───────────────────────── */
-function yedekVerisi() { return JSON.stringify({ uygulama: 'yds-kelime', v: 1, tarih: new Date().toISOString(), cards: S.cards, days: S.days, settings: S.settings }); }
+function yedekVerisi() { return JSON.stringify({ uygulama: 'yds-kelime', v: 1, tarih: new Date().toISOString(), cards: S.cards, cm: S.cm, yz: S.yz, days: S.days, settings: S.settings }); }
 async function yedekPaylas() {
   const ad = `yds-ilerleme-${gunAnahtari()}.json`;
   const dosya = new File([yedekVerisi()], ad, { type: 'application/json' });
@@ -1036,16 +1308,21 @@ async function iceAktar(metin) {
     d = JSON.parse(metin);
     if (d.uygulama !== 'yds-kelime') throw new Error('Bu dosya bu uygulamaya ait değil');
   } catch (e) { toast('Yedek okunamadı: ' + e.message); return; }
-  // Birleştir: her kartta en son güncellenen kazanır
+  // Birleştir: her kartta (iki modun hafızasında ve yıldızlarda) en son güncellenen kazanır
   let yeni = 0;
-  for (const [id, c] of Object.entries(d.cards || {})) {
-    if (!KART.has(id)) continue;
-    const m = S.cards[id];
-    if (!m || (c.u || 0) > (m.u || 0)) { S.cards[id] = c; yeni++; }
-  }
+  const birlestir = (hedef, kaynak) => {
+    for (const [id, c] of Object.entries(kaynak || {})) {
+      if (!KART.has(id)) continue;
+      const m = hedef[id];
+      if (!m || (c.u || 0) > (m.u || 0)) { hedef[id] = c; yeni++; }
+    }
+  };
+  birlestir(S.cards, d.cards); birlestir(S.cm, d.cm);
+  for (const [id, y] of Object.entries(d.yz || {})) { const m = S.yz[id]; if (KART.has(id) && (!m || (y.u || 0) > (m.u || 0))) S.yz[id] = y; }
   for (const [g, v] of Object.entries(d.days || {})) {
     const m = S.days[g];
-    S.days[g] = m ? { sec: Math.max(m.sec, v.sec), n: Math.max(m.n, v.n), r: Math.max(m.r, v.r), ok: Math.max(m.ok, v.ok) } : v;
+    if (!m) { S.days[g] = v; continue; }
+    for (const a of new Set([...Object.keys(m), ...Object.keys(v)])) m[a] = Math.max(m[a] || 0, v[a] || 0);
   }
   kaydet(true);
   toast(`${sayiTR(yeni)} kart güncellendi`);
@@ -1162,8 +1439,9 @@ async function swKaydet() {
 let klavye = null;
 let sonGun = null;
 // Yeni çizilen düğmelere ilk 350 ms gelen dokunuş yok sayılır (çift dokunma bir sonraki soruyu cevaplamasın)
-let KORUMA_MS = 350, cizimAni = 0;
-const tazele = () => { cizimAni = Date.now(); };
+// Kendiliğinden geçişten sonra yeni ekran daha uzun korunur: eski şıkka geç dokunuş yeni soruyu cevaplamasın
+let KORUMA_MS = 350, cizimAni = 0, korumaSuresi = 350, otoGecis = false;
+const tazele = () => { cizimAni = Date.now(); korumaSuresi = otoGecis && KORUMA_MS ? 900 : KORUMA_MS; otoGecis = false; };
 function baslat() {
   if (iOS && !bagimsiz() && !sessionStorage.getItem('yds.tarayici')) { goster('kurulum'); return; }
   if (!S.hosgeldin) { goster('karsilama'); return; }
@@ -1179,12 +1457,18 @@ async function init() {
   sonGun = gunAnahtari();
   document.addEventListener('keydown', e => { if (klavye && !e.repeat && !e.metaKey && !e.ctrlKey && !/INPUT|TEXTAREA|SELECT/.test(e.target.tagName)) klavye(e); });
   document.addEventListener('click', e => {
-    if (Date.now() - cizimAni < KORUMA_MS && e.target.closest('#app .calis button, #app .calis [data-kart], #app .ozet button')) { e.stopPropagation(); e.preventDefault(); }
+    if (Date.now() - cizimAni < korumaSuresi && e.target.closest('#app .calis button, #app .calis [data-kart], #app .ozet button, #app .modlar button')) { e.stopImmediatePropagation(); e.preventDefault(); }
   }, true);
   document.addEventListener('click', e => {
     const b = e.target.closest('[data-oku]'); if (b) { e.stopPropagation(); oku(b.dataset.oku, b); }
   }, true);
-  document.addEventListener('pointerdown', () => { if (ekran === 'calis' || ekran === 'eleme' || ekran === 'usta') etkilesim(); }, { passive: true });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-yildiz]'); if (!b) return;
+    e.stopPropagation(); e.preventDefault();
+    const id = b.dataset.yildiz, acik = yildizDegistir(id);
+    $$(`[data-yildiz="${CSS.escape(id)}"]`).forEach(x => { x.classList.toggle('acik', acik); x.setAttribute('aria-pressed', acik); });
+  }, true);
+  document.addEventListener('pointerdown', () => { if (ekran === 'calis' || ekran === 'eleme' || ekran === 'alistirma') etkilesim(); }, { passive: true });
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'hidden') { speechSynthesis?.cancel?.(); kaydet(true); sonEtk = 0; }
     else if (gunAnahtari() !== sonGun) { sonGun = gunAnahtari(); if (ekran === 'ana') anaEkran(); }

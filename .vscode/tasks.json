@@ -1,0 +1,48 @@
+{
+  // Komut Paleti → "Tasks: Run Task"
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Yerel sunucu (localhost:8765)",
+      "type": "shell",
+      "command": "${workspaceFolder}/.venv/bin/python -I -u -m http.server 8765",
+      "options": { "cwd": "${workspaceFolder}/docs" },
+      "isBackground": true,
+      "problemMatcher": {
+        "owner": "sunucu",
+        "pattern": { "regexp": "^__hic__$" },
+        "background": { "activeBegins": true, "beginsPattern": "^Serving HTTP", "endsPattern": "^Serving HTTP" }
+      }
+    },
+    {
+      "label": "Tarayıcı testi (iPhone/iPad)",
+      "type": "shell",
+      "command": ".venv/bin/python -I test/tarayici_testi.py .ekran",
+      "dependsOn": "Yerel sunucu (localhost:8765)",
+      "problemMatcher": [],
+      "group": { "kind": "test", "isDefault": true }
+    },
+    {
+      "label": "Yük simülasyonu (84 gün)",
+      "type": "shell",
+      "command": ".venv/bin/python -I test/yuk_simulasyonu.py",
+      "dependsOn": "Yerel sunucu (localhost:8765)",
+      "problemMatcher": []
+    },
+    {
+      "label": "Veriyi yeniden üret (data.json)",
+      "type": "shell",
+      "command": ".venv/bin/python -I veri/hazirla.py",
+      "problemMatcher": []
+    },
+    {
+      "label": "Yayınla (GitHub Pages)",
+      "type": "shell",
+      "command": "./yayinla.sh \"${input:not}\"",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    { "id": "not", "type": "promptString", "description": "Değişiklik notu" }
+  ]
+}
