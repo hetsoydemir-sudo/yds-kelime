@@ -1,0 +1,827 @@
+[
+ {
+  "id": "9|see that|",
+  "o": {
+   "en": "Looking out of the window, I {saw that} the street was full of water.",
+   "tr": "Pencereden bakınca sokağın suyla dolu {olduğunu gördüm}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Comparing aerial photographs taken fifty years apart, the geographers could clearly ---- that the river had shifted its course by several hundred metres, leaving some old villages far from the water.",
+   "a": "see",
+   "d": [
+    [
+     "suppose",
+     "9|suppose that|"
+    ],
+    [
+     "attempt",
+     "9|attempt to do|"
+    ],
+    [
+     "encourage",
+     "9|encourage sb to do|"
+    ],
+    [
+     "appear",
+     "9|appear to do|"
+    ]
+   ],
+   "tr": "Elli yıl arayla çekilmiş hava fotoğraflarını karşılaştıran coğrafyacılar, nehrin yatağının birkaç yüz metre {kaydığını} ve bazı eski köylerin sudan uzakta kaldığını açıkça {görebiliyordu}.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|argue that|",
+  "o": {
+   "en": "My brother {argues that} cats are better pets than dogs, but I disagree.",
+   "tr": "Erkek kardeşim kedilerin köpeklerden daha iyi evcil hayvan {olduğunu savunuyor}, ama ben aynı fikirde değilim.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Some economists ---- that tipping gives waiters a reason to provide better service, but critics reject this view, noting that tip size has little to do with service quality.",
+   "a": "argue",
+   "d": [
+    [
+     "prove",
+     "9|prove that|"
+    ],
+    [
+     "aim",
+     "9|aim to do|"
+    ],
+    [
+     "keep",
+     "9|keep doing|"
+    ],
+    [
+     "are likely",
+     "9|be likely to do|"
+    ]
+   ],
+   "tr": "Bazı iktisatçılar bahşişin garsonlara daha iyi hizmet vermeleri için bir neden {sunduğunu savunuyor}; eleştirmenler ise bahşiş miktarının hizmetin kalitesiyle pek ilgisi olmadığını belirterek bu görüşe karşı çıkıyor.",
+   "konu": "ekonomi"
+  },
+  "not": "argue that: bir görüşü savunmak, öne sürmek. Prove olmaz: kesinlik bildirir; eleştirmenlerin bu görüşe karşı çıkmasıyla çelişir."
+ },
+ {
+  "id": "9|prove that|",
+  "o": {
+   "en": "The shop assistant didn't believe her, but the receipt {proved that} she had paid.",
+   "tr": "Tezgâhtar ona inanmadı ama fiş, parayı {ödediğini kanıtladı}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "The first radio messages to cross the Atlantic, sent in the early 1900s, ---- that signals could travel between continents without wires, something many experts had thought impossible.",
+   "a": "proved",
+   "d": [
+    [
+     "argued",
+     "9|argue that|"
+    ],
+    [
+     "attempted",
+     "9|attempt to do|"
+    ],
+    [
+     "appeared",
+     "9|appear to do|"
+    ],
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ]
+   ],
+   "tr": "1900'lerin başında gönderilen ve Atlas Okyanusu'nu aşan ilk radyo mesajları, sinyallerin kıtalar arasında kablo olmadan {iletilebileceğini kanıtladı}; oysa pek çok uzman bunu imkânsız sayıyordu.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|aim to do|",
+  "o": {
+   "en": "The new market {aims to} bring farmers and city families together.",
+   "tr": "Yeni pazar, çiftçilerle kentteki aileleri {bir araya getirmeyi amaçlıyor}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Run by retired teachers, the reading scheme ---- to give every child in the district an hour of one-to-one support each week, and it has already recruited enough volunteers to do so.",
+   "a": "aims",
+   "d": [
+    [
+     "requires",
+     "9|require sb to do|"
+    ],
+    [
+     "keeps",
+     "9|keep doing|"
+    ],
+    [
+     "supposes",
+     "9|suppose that|"
+    ],
+    [
+     "is unable",
+     "9|be unable to do|"
+    ]
+   ],
+   "tr": "Emekli öğretmenlerin yürüttüğü okuma programı, ilçedeki her çocuğa haftada bir saat birebir destek {vermeyi amaçlıyor} ve bunun için şimdiden yeterli sayıda gönüllü buldu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|require sb to do|",
+  "o": {
+   "en": "This hotel job {requires} workers {to speak} at least two languages.",
+   "tr": "Bu otel işi, çalışanların en az iki dil {konuşmasını gerektiriyor}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "In several European countries, the law ---- parents to register a baby's name soon after birth, and officials may reject names that could embarrass the child later in life.",
+   "a": "requires",
+   "d": [
+    [
+     "says",
+     "9|say that|"
+    ],
+    [
+     "aims",
+     "9|aim to do|"
+    ],
+    [
+     "ensures",
+     "9|ensure that|"
+    ],
+    [
+     "agrees",
+     "9|agree that|"
+    ]
+   ],
+   "tr": "Avrupa'nın bazı ülkelerinde yasa, anne babaların bebeğin adını doğumdan kısa süre sonra {kaydettirmesini zorunlu kılıyor}; yetkililer de çocuğu ileride utandırabilecek adları reddedebiliyor.",
+   "konu": "hukuk"
+  },
+  "not": "require + kişi + to do: '-mesini zorunlu kılmak'. Say bu kalıbı almaz ('tell sb to do' denir); ensure ise 'that' ister."
+ },
+ {
+  "id": "9|keep doing|",
+  "o": {
+   "en": "The football fans {kept singing}, although their team was losing.",
+   "tr": "Takımları kaybediyor olmasına rağmen taraftarlar {şarkı söylemeye devam etti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Psychologists have found that people who ---- hearing the same false claim tend to find it more believable over time, even when it contradicts something they already know.",
+   "a": "keep",
+   "d": [
+    [
+     "aim",
+     "9|aim to do|"
+    ],
+    [
+     "agree",
+     "9|agree that|"
+    ],
+    [
+     "are required",
+     "9|be required to do|"
+    ],
+    [
+     "are unable",
+     "9|be unable to do|"
+    ]
+   ],
+   "tr": "Psikologlar, aynı yanlış iddiayı {duymaya devam eden} insanların, iddia zaten bildikleri bir şeyle çelişse bile onu zamanla daha inandırıcı bulma eğiliminde olduğunu saptamıştır.",
+   "konu": "psikoloji"
+  },
+  "not": "keep + -ing: 'yapmaya devam etmek'. Aim, agree, be required ve be unable ise to'lu mastar ister."
+ },
+ {
+  "id": "9|be required to do|",
+  "o": {
+   "en": "Passengers {are required to} show their tickets before getting on the train.",
+   "tr": "Yolcular trene binmeden önce biletlerini {göstermek zorunda}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "In a number of countries, doctors trained abroad ---- to pass a language test before they can work in public hospitals, and some must also repeat part of their clinical training under supervision.",
+   "a": "are required",
+   "d": [
+    [
+     "are unable",
+     "9|be unable to do|"
+    ],
+    [
+     "are considered",
+     "9|be considered to do|"
+    ],
+    [
+     "require",
+     "9|require sb to do|"
+    ],
+    [
+     "suppose",
+     "9|suppose that|"
+    ]
+   ],
+   "tr": "Bazı ülkelerde yurt dışında eğitim almış doktorlar, kamu hastanelerinde çalışabilmek için bir dil sınavından {geçmek zorunda}; bazılarının ayrıca klinik eğitiminin bir bölümünü gözetim altında yeniden alması gerekiyor.",
+   "konu": "çalışma"
+  },
+  "not": "Edilgen 'be required to do': 'yapmak zorunda olmak'. Etken require ise nesne ister: 'require doctors to pass'."
+ },
+ {
+  "id": "9|suppose that|",
+  "o": {
+   "en": "I {supposed that} she came from Paris because her French was perfect.",
+   "tr": "Fransızcası kusursuz olduğu için Parisli {olduğunu varsaydım}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Visitors to some European cities often ---- that their old towns date from the Middle Ages, although many of the buildings were in fact rebuilt after the Second World War.",
+   "a": "suppose",
+   "d": [
+    [
+     "prove",
+     "9|prove that|"
+    ],
+    [
+     "realise",
+     "9|realise that|"
+    ],
+    [
+     "ensure",
+     "9|ensure that|"
+    ],
+    [
+     "keep",
+     "9|keep doing|"
+    ]
+   ],
+   "tr": "Bazı Avrupa kentlerini gezenler çoğu zaman bu kentlerin tarihî merkezlerinin Orta Çağ'dan {kaldığını varsayar}; oysa buralardaki binaların birçoğu aslında İkinci Dünya Savaşı'ndan sonra yeniden yapılmıştır.",
+   "konu": "kent"
+  },
+  "not": "suppose that: kanıt olmadan varsaymak. Realise ve prove söylenenin doğru olduğunu gösterir; yanlış çıkan bir düşünceye uymaz."
+ },
+ {
+  "id": "9|be considered to do|",
+  "o": {
+   "en": "Football {is considered to be} the most popular sport in the world.",
+   "tr": "Futbol, dünyanın en popüler sporu {olarak kabul ediliyor}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Carved on a stone pillar nearly four thousand years ago, the Code of Hammurabi ---- to be one of the oldest surviving collections of written laws in the world.",
+   "a": "is considered",
+   "d": [
+    [
+     "is required",
+     "9|be required to do|"
+    ],
+    [
+     "is unable",
+     "9|be unable to do|"
+    ],
+    [
+     "supposes",
+     "9|suppose that|"
+    ],
+    [
+     "keeps",
+     "9|keep doing|"
+    ]
+   ],
+   "tr": "Yaklaşık dört bin yıl önce bir taş sütuna kazınan Hammurabi Kanunları, dünyada günümüze ulaşmış en eski yazılı yasa derlemelerinden biri {olarak kabul edilir}.",
+   "konu": "hukuk"
+  },
+  "not": "be considered to be: '... olarak kabul edilmek'. 'Supposes to' yanlıştır; 'is supposed to' ise çoğunlukla '-mesi gerekiyor' demektir."
+ },
+ {
+  "id": "9|be unable to do|",
+  "o": {
+   "en": "After she broke her leg, my aunt {was unable to} climb the stairs for weeks.",
+   "tr": "Teyzem bacağını kırdıktan sonra haftalarca merdiven {çıkamadı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Asylum seekers in many countries ---- to work legally during the first months after they apply for protection, which can leave them dependent on state support and isolated from local communities.",
+   "a": "are unable",
+   "d": [
+    [
+     "are known",
+     "9|be known to do|"
+    ],
+    [
+     "are considered",
+     "9|be considered to do|"
+    ],
+    [
+     "keep",
+     "9|keep doing|"
+    ],
+    [
+     "suppose",
+     "9|suppose that|"
+    ]
+   ],
+   "tr": "Pek çok ülkede sığınmacılar, koruma başvurusunda bulunduktan sonraki ilk aylarda yasal olarak {çalışamıyor}; bu da onları devlet yardımına bağımlı ve yerel toplumdan kopuk bırakabiliyor.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|be known to do|",
+  "o": {
+   "en": "Our elderly neighbour {is known to} feed all the cats in the street.",
+   "tr": "Yaşlı komşumuzun sokaktaki bütün kedileri {beslediği bilinir}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Herders in the grasslands of Mongolia ---- to move their camps several times a year, following the seasons in search of fresh grazing for their animals.",
+   "a": "are known",
+   "d": [
+    [
+     "are unable",
+     "9|be unable to do|"
+    ],
+    [
+     "keep",
+     "9|keep doing|"
+    ],
+    [
+     "suppose",
+     "9|suppose that|"
+    ],
+    [
+     "force",
+     "9|force sb to do|"
+    ]
+   ],
+   "tr": "Moğolistan'ın bozkırlarındaki çobanların, hayvanlarına taze otlak bulmak için mevsimlere göre yılda birkaç kez kamplarını {taşıdığı bilinir}.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|mean that|",
+  "o": {
+   "en": "A red light {means that} you must stop.",
+   "tr": "Kırmızı ışık, durmanız {gerektiği anlamına gelir}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "In tonal languages such as Mandarin Chinese, pronouncing a syllable with the wrong pitch can ---- that the speaker ends up saying a completely different word.",
+   "a": "mean",
+   "d": [
+    [
+     "agree",
+     "9|agree that|"
+    ],
+    [
+     "realise",
+     "9|realise that|"
+    ],
+    [
+     "force",
+     "9|force sb to do|"
+    ],
+    [
+     "keep",
+     "9|keep doing|"
+    ]
+   ],
+   "tr": "Çince gibi tonlu dillerde bir heceyi yanlış tonla söylemek, konuşanın farkında olmadan bambaşka bir sözcük {söylediği anlamına gelebilir}.",
+   "konu": "dil"
+  },
+  "not": "mean that: '... anlamına gelmek'. Mean to do ise 'yapmaya niyetli olmak' demektir: 'I didn't mean to hurt you.'"
+ },
+ {
+  "id": "9|agree that|",
+  "o": {
+   "en": "Everyone at the meeting {agreed that} the new plan was better.",
+   "tr": "Toplantıdaki herkes yeni planın daha iyi {olduğu konusunda hemfikirdi}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Political philosophers have defended very different theories of justice, yet most of them ---- that all citizens should be treated as equals in at least some important respect.",
+   "a": "agree",
+   "d": [
+    [
+     "ensure",
+     "9|ensure that|"
+    ],
+    [
+     "hear",
+     "9|hear that|"
+    ],
+    [
+     "are known",
+     "9|be known to do|"
+    ],
+    [
+     "keep",
+     "9|keep doing|"
+    ]
+   ],
+   "tr": "Siyaset felsefecileri birbirinden çok farklı adalet kuramları savunmuştur; yine de çoğu, bütün yurttaşların en azından önemli bir bakımdan eşit muamele görmesi {gerektiği konusunda hemfikirdir}.",
+   "konu": "felsefe"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|ensure that|",
+  "o": {
+   "en": "A guard at the door {ensures that} only invited guests enter the building.",
+   "tr": "Kapıdaki görevli, binaya yalnızca davetli konukların {girmesini sağlıyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many universities mark exam papers without seeing students' names to ---- that an examiner's personal feelings about a student cannot influence the grade given.",
+   "a": "ensure",
+   "d": [
+    [
+     "agree",
+     "9|agree that|"
+    ],
+    [
+     "realise",
+     "9|realise that|"
+    ],
+    [
+     "force",
+     "9|force sb to do|"
+    ],
+    [
+     "seek",
+     "9|seek to do|"
+    ]
+   ],
+   "tr": "Pek çok üniversite, sınavı değerlendiren kişinin öğrenciye dair kişisel duygularının verilen notu {etkilememesini sağlamak} için kâğıtları öğrencilerin adlarını görmeden okur.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|realise that|",
+  "o": {
+   "en": "Halfway to school, I suddenly {realised that} I had left my homework at home.",
+   "tr": "Okula giderken yolda birden ödevimi evde {unuttuğumu fark ettim}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In one well-known experiment, few participants ---- that the researchers had secretly swapped the photos, and many went on to explain why they preferred a face they had actually rejected.",
+   "a": "realised",
+   "d": [
+    [
+     "ensured",
+     "9|ensure that|"
+    ],
+    [
+     "sought",
+     "9|seek to do|"
+    ],
+    [
+     "were believed",
+     "9|be believed to do|"
+    ],
+    [
+     "forced",
+     "9|force sb to do|"
+    ]
+   ],
+   "tr": "İyi bilinen bir deneyde katılımcıların pek azı, araştırmacıların fotoğrafları gizlice {değiştirdiğini fark etti}; birçoğu ise aslında reddettiği bir yüzü neden daha çok beğendiğini açıklamaya bile girişti.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|force sb to do|",
+  "o": {
+   "en": "The storm {forced} us {to stay} inside all day.",
+   "tr": "Fırtına bizi bütün gün evde {kalmaya zorladı}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "In ancient Athens, a practice called ostracism ---- a citizen to leave the city for ten years if enough voters wrote his name on pieces of broken pottery.",
+   "a": "forced",
+   "d": [
+    [
+     "ensured",
+     "9|ensure that|"
+    ],
+    [
+     "sought",
+     "9|seek to do|"
+    ],
+    [
+     "said",
+     "9|say that|"
+    ],
+    [
+     "highlighted",
+     "9|highlight that|"
+    ]
+   ],
+   "tr": "Antik Atina'da ostrakizm denen uygulama, yeterli sayıda seçmen bir yurttaşın adını kırık çömlek parçalarına yazarsa o yurttaşı kenti on yıllığına {terk etmeye zorluyordu}.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|claim to do|",
+  "o": {
+   "en": "The man {claimed to} be a doctor, but he had no medical training.",
+   "tr": "Adam doktor {olduğunu iddia etti} ama hiçbir tıp eğitimi almamıştı.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "Many medieval European ruling families ---- to be descended from the heroes of ancient Troy, a legend that made their right to rule seem older and grander.",
+   "a": "claimed",
+   "d": [
+    [
+     "were found",
+     "9|be found to do|"
+    ],
+    [
+     "were known",
+     "9|be known to do|"
+    ],
+    [
+     "ensured",
+     "9|ensure that|"
+    ],
+    [
+     "highlighted",
+     "9|highlight that|"
+    ]
+   ],
+   "tr": "Orta Çağ Avrupası'ndaki pek çok hükümdar ailesi, antik Truva'nın kahramanlarının soyundan {geldiğini iddia ediyordu}; bu efsane, onların hükmetme hakkını daha köklü ve görkemli gösteriyordu.",
+   "konu": "tarih"
+  },
+  "not": "claim to do: '(kendisinin) yaptığını/olduğunu iddia etmek'. Aynı anlam 'claimed that they were descended…' biçiminde de kurulur."
+ },
+ {
+  "id": "9|highlight that|",
+  "o": {
+   "en": "The teacher {highlighted that} the exam would cover every unit of the book.",
+   "tr": "Öğretmen, sınavın kitabın bütün ünitelerini {kapsayacağını vurguladı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Filmed over two years, the documentary ---- that in a few mountain villages, people still communicate across deep valleys using whistled versions of their language, a tradition now taught in some local schools.",
+   "a": "highlights",
+   "d": [
+    [
+     "realises",
+     "9|realise that|"
+    ],
+    [
+     "hears",
+     "9|hear that|"
+    ],
+    [
+     "seeks",
+     "9|seek to do|"
+    ],
+    [
+     "forces",
+     "9|force sb to do|"
+    ]
+   ],
+   "tr": "İki yıl boyunca çekilen belgesel, birkaç dağ köyünde insanların derin vadiler arasında hâlâ dillerinin ıslıkla konuşulan bir biçimiyle {iletişim kurduğunu vurguluyor}; bu gelenek artık bazı yerel okullarda öğretiliyor.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|hear that|",
+  "o": {
+   "en": "We {heard that} the old cinema is going to close next month.",
+   "tr": "Eski sinemanın gelecek ay {kapanacağını duyduk}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "When parents ---- that a local school has received a poor inspection report, many try to move their children elsewhere, which can leave the school with fewer pupils and even less money.",
+   "a": "hear",
+   "d": [
+    [
+     "ensure",
+     "9|ensure that|"
+    ],
+    [
+     "estimate",
+     "9|estimate that|"
+    ],
+    [
+     "seek",
+     "9|seek to do|"
+    ],
+    [
+     "are believed",
+     "9|be believed to do|"
+    ]
+   ],
+   "tr": "Bölgedeki bir okulun denetimden kötü bir rapor {aldığını duyan} velilerin birçoğu çocuğunu başka bir okula aldırmaya çalışır; bu da okulun öğrenci sayısını ve bütçesini daha da azaltabilir.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|be believed to do|",
+  "o": {
+   "en": "This old tree in the village square {is believed to} be five hundred years old.",
+   "tr": "Köy meydanındaki bu yaşlı ağacın beş yüz yaşında {olduğuna inanılıyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Historians cannot be completely sure, but playing cards ---- to have reached Europe from the Middle East in the late fourteenth century, perhaps through Mediterranean trade.",
+   "a": "are believed",
+   "d": [
+    [
+     "are found",
+     "9|be found to do|"
+    ],
+    [
+     "are known",
+     "9|be known to do|"
+    ],
+    [
+     "seek",
+     "9|seek to do|"
+    ],
+    [
+     "estimate",
+     "9|estimate that|"
+    ]
+   ],
+   "tr": "Tarihçiler tam olarak emin olamasa da oyun kâğıtlarının on dördüncü yüzyılın sonlarında, belki de Akdeniz ticareti yoluyla, Orta Doğu'dan Avrupa'ya {ulaştığına inanılıyor}.",
+   "konu": "tarih"
+  },
+  "not": "be believed to have done: 'yaptığına inanılıyor'. Tarihçiler emin değilse kesinlik bildiren 'are known' ya da 'are found' uymaz."
+ },
+ {
+  "id": "9|be found to do|",
+  "o": {
+   "en": "The old bridge {was found to} be unsafe, so the city closed it.",
+   "tr": "Eski köprünün güvenli {olmadığı anlaşıldı}; bu yüzden belediye köprüyü kapattı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "When a seventeenth-century landscape painting was examined with X-rays, it ---- to have been painted on top of an earlier portrait that the artist had apparently abandoned.",
+   "a": "was found",
+   "d": [
+    [
+     "was unable",
+     "9|be unable to do|"
+    ],
+    [
+     "sought",
+     "9|seek to do|"
+    ],
+    [
+     "decided",
+     "9|decide to do|"
+    ],
+    [
+     "claimed",
+     "9|claim to do|"
+    ]
+   ],
+   "tr": "On yedinci yüzyıldan kalma bir manzara resmi röntgenle incelendiğinde, ressamın görünüşe göre yarım bıraktığı daha eski bir portrenin üzerine {yapıldığı anlaşıldı}.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|seek to do|",
+  "o": {
+   "en": "The new manager {sought to} make the office a friendlier place.",
+   "tr": "Yeni müdür ofisi daha samimi bir yer {hâline getirmeye çalıştı}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "The first kindergartens, opened in Germany in the nineteenth century, ---- to teach young children through games, songs and simple activities, and their methods soon spread to many other countries.",
+   "a": "sought",
+   "d": [
+    [
+     "were unable",
+     "9|be unable to do|"
+    ],
+    [
+     "let",
+     "9|let sb do|"
+    ],
+    [
+     "ensured",
+     "9|ensure that|"
+    ],
+    [
+     "highlighted",
+     "9|highlight that|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda Almanya'da açılan ilk anaokulları, küçük çocuklara oyunlar, şarkılar ve basit etkinlikler aracılığıyla bir şeyler {öğretmeye çalıştı} ve yöntemleri kısa sürede başka pek çok ülkeye yayıldı.",
+   "konu": "eğitim"
+  },
+  "not": "seek to do (resmî): 'yapmaya çalışmak', try to do gibi. Seek + isim ise 'aramak' demektir: 'seek help'."
+ },
+ {
+  "id": "9|estimate that|",
+  "o": {
+   "en": "The farmer {estimated that} the apples would be ready in two weeks.",
+   "tr": "Çiftçi, elmaların iki hafta içinde hazır {olacağını tahmin etti}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "By counting the remains of houses, archaeologists ---- that several thousand people lived in the Stone Age settlement of Çatalhöyük in central Anatolia about nine thousand years ago.",
+   "a": "estimate",
+   "d": [
+    [
+     "ensure",
+     "9|ensure that|"
+    ],
+    [
+     "hear",
+     "9|hear that|"
+    ],
+    [
+     "seek",
+     "9|seek to do|"
+    ],
+    [
+     "are believed",
+     "9|be believed to do|"
+    ]
+   ],
+   "tr": "Arkeologlar, ev kalıntılarını sayarak yaklaşık dokuz bin yıl önce Orta Anadolu'daki Taş Devri yerleşimi Çatalhöyük'te birkaç bin kişinin {yaşadığını tahmin ediyor}.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|decide to do|",
+  "o": {
+   "en": "The café was too noisy, so we {decided to} go somewhere else.",
+   "tr": "Kafe çok gürültülüydü, bu yüzden başka bir yere {gitmeye karar verdik}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "After lengthy discussions with village elders, the museum ---- to return the carved wooden panels that had been taken from their community more than a century earlier.",
+   "a": "decided",
+   "d": [
+    [
+     "claimed",
+     "9|claim to do|"
+    ],
+    [
+     "let",
+     "9|let sb do|"
+    ],
+    [
+     "realised",
+     "9|realise that|"
+    ],
+    [
+     "estimated",
+     "9|estimate that|"
+    ]
+   ],
+   "tr": "Köyün ileri gelenleriyle yapılan uzun görüşmelerin ardından müze, yüzyılı aşkın bir süre önce bu topluluktan alınmış oymalı ahşap panelleri {iade etmeye karar verdi}.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|let sb do|",
+  "o": {
+   "en": "The bus driver {let} the old man {sit} in the front seat.",
+   "tr": "Otobüs şoförü yaşlı adamın ön koltukta {oturmasına izin verdi}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Since 1925, courts in England and Wales have not ---- journalists take photographs inside the courtroom, so newspapers usually rely on artists who sketch the trials from memory.",
+   "a": "let",
+   "d": [
+    [
+     "forced",
+     "9|force sb to do|"
+    ],
+    [
+     "heard",
+     "9|hear that|"
+    ],
+    [
+     "sought",
+     "9|seek to do|"
+    ],
+    [
+     "estimated",
+     "9|estimate that|"
+    ]
+   ],
+   "tr": "İngiltere ve Galler'de mahkemeler 1925'ten bu yana gazetecilerin duruşma salonunda fotoğraf {çekmesine izin vermiyor}; bu yüzden gazeteler genellikle duruşmaları sonradan hafızadan çizen ressamlara başvuruyor.",
+   "konu": "medya"
+  },
+  "not": "let sb do: to'suz yalın fiil alır ('let journalists take'). Force ise to ister: 'force sb to do'."
+ }
+]

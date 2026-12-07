@@ -497,9 +497,9 @@
  {
   "id": "1|aware|sıfat",
   "o": {
-   "en": "I was not {aware} that the museum was closed on Mondays.",
-   "tr": "Müzenin pazartesileri kapalı olduğunun {farkında} değildim.",
-   "konu": "kültür"
+   "en": "Many drivers are not {aware} of the new speed limit, so they still drive fast.",
+   "tr": "Pek çok sürücü yeni hız sınırının {farkında} değil, bu yüzden hâlâ hızlı gidiyor.",
+   "konu": "kent"
   },
   "s": {
    "en": "Because high blood pressure rarely causes obvious symptoms in its early stages, many people who have the condition are not even ----, which is why doctors recommend regular check-ups.",
@@ -860,9 +860,9 @@
  {
   "id": "1|foreign|sıfat",
   "o": {
-   "en": "Our school has many {foreign} students from Asia and Africa.",
-   "tr": "Okulumuzda Asya ve Afrika'dan gelmiş pek çok {yabancı} öğrenci var.",
-   "konu": "eğitim"
+   "en": "Living in a {foreign} country was hard at first because she did not know anyone.",
+   "tr": "Kimseyi tanımadığı için {yabancı} bir ülkede yaşamak başta ona zor geldi.",
+   "konu": "göç"
   },
   "s": {
    "en": "After the government cut taxes for overseas companies, ---- investment in the country's car industry rose sharply, creating many new jobs in factories near the coast.",
@@ -898,7 +898,7 @@
    "konu": "medya"
   },
   "s": {
-   "en": "Because few written records survive from the period, historians ---- know the names of ordinary people who lived in early medieval villages, although they know much more about kings and nobles.",
+   "en": "Before modern transport, many European villagers ---- travelled far beyond their nearest market town, since journeys on foot or by cart were slow, tiring and sometimes dangerous.",
    "a": "rarely",
    "d": [
     [
@@ -918,7 +918,7 @@
      "1|commonly|zarf"
     ]
    ],
-   "tr": "O döneme ait pek az yazılı kayıt günümüze ulaştığından tarihçiler, krallar ve soylular hakkında çok daha fazla şey bilseler de Erken Orta Çağ köylerinde yaşamış sıradan insanların adlarını {nadiren} bilir.",
+   "tr": "Modern ulaşım araçları ortaya çıkmadan önce yaya ya da at arabasıyla yapılan yolculuklar yavaş, yorucu ve kimi zaman tehlikeli olduğundan Avrupa'daki pek çok köylü, en yakın pazar kasabasının çok ötesine {nadiren} giderdi.",
    "konu": "tarih"
   },
   "not": ""
@@ -1289,9 +1289,9 @@
  {
   "id": "1|policy|isim",
   "o": {
-   "en": "The school has a strict {policy}: no phones in class.",
-   "tr": "Okulun katı bir {politikası} var: derste telefon yasak.",
-   "konu": "eğitim"
+   "en": "The shop's return {policy} lets customers bring things back within two weeks.",
+   "tr": "Mağazanın iade {politikası}, müşterilerin aldıkları ürünleri iki hafta içinde geri getirmesine izin veriyor.",
+   "konu": "ekonomi"
   },
   "s": {
    "en": "Faced with an ageing population and a shortage of workers, several European countries have changed their immigration ----, making it easier for skilled foreigners to obtain work permits.",

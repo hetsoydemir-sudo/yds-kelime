@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "7|as|zaman",
+  "o": {
+   "en": "{As} the bus climbed higher, the air became colder.",
+   "tr": "Otobüs {yükseldikçe} hava soğudu.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "---- the price of a product rises, most consumers buy less of it and look for cheaper alternatives, a pattern that economists call the law of demand.",
+   "a": "As",
+   "d": [
+    [
+     "Although",
+     "7|although|karşıtlık (zıtlık)"
+    ],
+    [
+     "Unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "As if",
+     "7|as if|benzetme"
+    ],
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ]
+   ],
+   "tr": "Bir ürünün fiyatı {arttıkça} tüketicilerin çoğu ondan daha az satın alır ve daha ucuz seçeneklere yönelir; iktisatçılar bu örüntüye talep yasası der.",
+   "konu": "ekonomi"
+  },
+  "not": "as (zaman): '-dıkça, -dığı sırada'; ardından tam cümle gelir. Although olmaz: fiyat artınca daha az almak beklenen bir durum, karşıtlık yok."
+ },
+ {
+  "id": "7|in other words|açıklama",
+  "o": {
+   "en": "The supermarket is open 24 hours a day. {In other words}, it never closes.",
+   "tr": "Süpermarket günün 24 saati açık. {Başka bir deyişle} hiç kapanmıyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Some poor urban neighbourhoods are described by researchers as 'food deserts'. ----, residents have no shop within easy reach that sells fresh, affordable food, and many depend on processed snacks and fast food.",
+   "a": "In other words",
+   "d": [
+    [
+     "As a result",
+     "7|as a result|sonuç"
+    ],
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ],
+    [
+     "Even so",
+     "7|even so|karşıtlık"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Araştırmacılar bazı yoksul kent mahallelerini 'gıda çölü' olarak tanımlıyor. {Başka bir deyişle} bu mahallelerde oturanların yakınında taze ve uygun fiyatlı yiyecek satan bir dükkân yok; birçoğu da hazır atıştırmalıklarla ve fast foodla besleniyor.",
+   "konu": "kent"
+  },
+  "not": "in other words: 'başka bir deyişle'; noktadan sonra virgülle önceki sözü daha açık anlatır. As a result olmaz: ikinci cümle bir sonuç değil, tanım."
+ },
+ {
+  "id": "7|otherwise|koşul",
+  "o": {
+   "en": "Wear a warm coat. {Otherwise}, you will catch a cold.",
+   "tr": "Kalın bir mont giy. {Aksi halde} üşütürsün.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Tenants who wish to leave a rented flat usually have to give the landlord at least a month's written notice; ----, they may lose part of the deposit they paid when moving in.",
+   "a": "otherwise",
+   "d": [
+    [
+     "as a result",
+     "7|as a result|sonuç"
+    ],
+    [
+     "in other words",
+     "7|in other words|açıklama"
+    ],
+    [
+     "for example",
+     "7|for example|örnekleme"
+    ],
+    [
+     "as long as",
+     "7|as long as|koşul"
+    ]
+   ],
+   "tr": "Kiralık bir daireden çıkmak isteyen kiracıların ev sahibine genellikle en az bir ay önceden yazılı bildirimde bulunması gerekir; {aksi halde} eve girerken ödedikleri depozitonun bir kısmını kaybedebilirler.",
+   "konu": "hukuk"
+  },
+  "not": "otherwise: 'aksi halde'; noktalı virgülden sonra virgülle, kurala uyulmazsa ne olacağını bildirir. As a result olmaz: koşulu değil, sonucu bildirir."
+ },
+ {
+  "id": "7|once|zaman/koşul",
+  "o": {
+   "en": "{Once} you finish your homework, you can watch TV.",
+   "tr": "Ödevini {bitirince} televizyon izleyebilirsin.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Across much of Europe, ---- migrants have obtained permanent residence, they are usually entitled to the same public health care and education services as citizens.",
+   "a": "once",
+   "d": [
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "whether",
+     "7|whether|seçenek"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ]
+   ],
+   "tr": "Avrupa'nın büyük bölümünde göçmenler, kalıcı oturma izni {aldıktan sonra} genellikle vatandaşlarla aynı kamu sağlık ve eğitim hizmetlerinden yararlanma hakkı kazanır.",
+   "konu": "göç"
+  },
+  "not": "once: '-ince, -dikten sonra'; ardından tam cümle gelir. Even though olmaz: oturma izni ile bu haklar arasında karşıtlık değil, koşul ilişkisi var."
+ },
+ {
+  "id": "7|in fact|vurgu",
+  "o": {
+   "en": "The museum is very popular. {In fact}, it is the most visited place in the city.",
+   "tr": "Müze çok ilgi görüyor. {Hatta} kentin en çok ziyaret edilen yeri.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Tulips were highly prized in the seventeenth-century Netherlands. ----, at the height of the so-called tulip mania in 1637, a single rare bulb could cost more than a skilled craftsman earned in a year.",
+   "a": "In fact",
+   "d": [
+    [
+     "Nevertheless",
+     "7|nevertheless|karşıtlık (rağmen)"
+    ],
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "As long as",
+     "7|as long as|koşul"
+    ]
+   ],
+   "tr": "On yedinci yüzyılda Hollanda'da laleler çok değerliydi. {Hatta} 'lale çılgınlığı' denen dönemin doruğa ulaştığı 1637'de nadir bir lale soğanı, usta bir zanaatkârın bir yılda kazandığından daha pahalıya satılabiliyordu.",
+   "konu": "ekonomi"
+  },
+  "not": "in fact: 'aslında, hatta'; noktadan sonra virgülle önceki sözü güçlendirir. Nevertheless olmaz: karşıtlık bildirir, oysa iki cümle aynı yönde."
+ },
+ {
+  "id": "7|until|zaman",
+  "o": {
+   "en": "The children played in the park {until} it got dark.",
+   "tr": "Çocuklar hava {kararana kadar} parkta oynadı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In a classic study of self-control, young children were left alone with a sweet and promised a second one if they did not eat the first ---- the researcher came back into the room.",
+   "a": "until",
+   "d": [
+    [
+     "since",
+     "7|since|neden"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ],
+    [
+     "whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ]
+   ],
+   "tr": "Öz denetim üzerine yapılan klasik bir çalışmada küçük çocuklar bir şekerle odada yalnız bırakıldı ve araştırmacı geri {dönene kadar} ilk şekeri yemezlerse ikinci bir şeker alacakları söylendi.",
+   "konu": "psikoloji"
+  },
+  "not": "until + tam cümle: '-e kadar'; bir durumun ne zaman sona erdiğini gösterir. Since olmaz: 'çünkü' ya da '-den beri' demektir; burada bekleyişin bitişi var."
+ },
+ {
+  "id": "7|while|zaman",
+  "o": {
+   "en": "My phone rang {while} I was having a shower.",
+   "tr": "Ben duş {alırken} telefonum çaldı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Some studies on concentration suggest that students who listen to songs with lyrics ---- they are reading academic texts tend to understand and remember less of what they have read.",
+   "a": "while",
+   "d": [
+    [
+     "in case",
+     "7|in case|koşul/önlem"
+    ],
+    [
+     "provided that",
+     "7|provided that|koşul"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ],
+    [
+     "as if",
+     "7|as if|benzetme"
+    ]
+   ],
+   "tr": "Dikkat üzerine yapılan bazı çalışmalar, akademik metinleri {okurken} sözlü şarkılar dinleyen öğrencilerin okuduklarını daha az anlayıp daha az hatırladığını gösteriyor.",
+   "konu": "psikoloji"
+  },
+  "not": "while (zaman): '-iken, -dığı sırada'; iki eylemin aynı anda olduğunu gösterir. In case olmaz: önlem bildirir, '-ir diye' demektir."
+ },
+ {
+  "id": "7|either ... or|seçenek",
+  "o": {
+   "en": "For dessert, you can have {either} fruit {or} ice cream.",
+   "tr": "Tatlı olarak {ya} meyve {ya da} dondurma alabilirsin.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Many government scholarship schemes give graduates a choice: they must ---- return home to work for several years ---- repay the full cost of their studies.",
+   "a": "either / or",
+   "d": [
+    [
+     "neither / nor",
+     "7|neither ... nor|olumsuz ekleme"
+    ],
+    [
+     "both / and",
+     "7|both ... and|ekleme"
+    ],
+    [
+     "not only / but also",
+     "7|not only ... but also|ekleme"
+    ],
+    [
+     "as / as",
+     "7|as ... as|karşılaştırma"
+    ]
+   ],
+   "tr": "Pek çok devlet bursu programı mezunlara bir seçim hakkı tanır: {ya} birkaç yıl çalışmak üzere ülkelerine dönmeleri {ya da} öğrenimlerinin bütün masrafını geri ödemeleri gerekir.",
+   "konu": "eğitim"
+  },
+  "not": "either X or Y: 'ya X ya da Y'; iki seçenekten birini bildirir. Both ... and olmaz: 'ikisi birden' demektir, oysa mezun ikisinden birini seçiyor."
+ },
+ {
+  "id": "7|for instance|örnekleme",
+  "o": {
+   "en": "Our town offers many free activities. {For instance}, the library shows a film every Friday evening.",
+   "tr": "Kasabamızda pek çok ücretsiz etkinlik var. {Örneğin} kütüphane her cuma akşamı film gösteriyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Many wedding customs that people now regard as ancient are surprisingly recent. ----, the white wedding dress became fashionable in Britain only after Queen Victoria wore one at her marriage in 1840.",
+   "a": "For instance",
+   "d": [
+    [
+     "On the contrary",
+     "7|on the contrary|karşıtlık"
+    ],
+    [
+     "Even so",
+     "7|even so|karşıtlık"
+    ],
+    [
+     "As a result",
+     "7|as a result|sonuç"
+    ],
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ]
+   ],
+   "tr": "İnsanların bugün çok eski sandığı düğün geleneklerinin birçoğu şaşırtıcı derecede yenidir. {Örneğin} beyaz gelinlik, Britanya'da ancak Kraliçe Victoria 1840'taki düğününde böyle bir gelinlik giydikten sonra moda oldu.",
+   "konu": "kültür"
+  },
+  "not": "for instance: 'örneğin'; noktadan sonra virgülle, önceki genel yargıya örnek verir. As a result olmaz: ikinci cümle bir sonuç değil, bir örnek."
+ },
+ {
+  "id": "7|so ... that|sonuç",
+  "o": {
+   "en": "The box was {so} heavy {that} I couldn't lift it.",
+   "tr": "Kutu {o kadar} ağırdı {ki} kaldıramadım.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "The smog that covered London for five days in December 1952 was ---- thick ---- buses stopped running and pedestrians could barely see more than a few metres ahead.",
+   "a": "so / that",
+   "d": [
+    [
+     "as / as",
+     "7|as ... as|karşılaştırma"
+    ],
+    [
+     "either / or",
+     "7|either ... or|seçenek"
+    ],
+    [
+     "whether / or",
+     "7|whether ... or|seçenek/koşul"
+    ],
+    [
+     "not only / but also",
+     "7|not only ... but also|ekleme"
+    ]
+   ],
+   "tr": "Aralık 1952'de Londra'yı beş gün boyunca kaplayan dumanlı sis {o kadar} yoğundu {ki} otobüs seferleri durdu ve yayalar birkaç metre ötesini zar zor görebiliyordu.",
+   "konu": "tarih"
+  },
+  "not": "so + sıfat + that + tam cümle: 'o kadar ... ki'. As ... as olmaz: eşitlik karşılaştırmasıdır. Dikkat: such'tan sonra ad gelir (such thick smog that)."
+ },
+ {
+  "id": "7|on the contrary|karşıtlık",
+  "o": {
+   "en": "Our new neighbours are not noisy. {On the contrary}, they are very quiet.",
+   "tr": "Yeni komşularımız gürültücü değil. {Aksine} çok sessizler.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Ancient Greek marble statues were not originally the plain white that we see today. ----, traces of pigment show that many of them were once painted in bright colours.",
+   "a": "On the contrary",
+   "d": [
+    [
+     "As a result",
+     "7|as a result|sonuç"
+    ],
+    [
+     "Likewise",
+     "7|likewise|benzerlik"
+    ],
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Antik Yunan mermer heykelleri başlangıçta bugün gördüğümüz düz beyaz renkte değildi. {Aksine} üzerlerinde kalan boya izleri, birçoğunun bir zamanlar canlı renklerle boyandığını gösteriyor.",
+   "konu": "sanat"
+  },
+  "not": "on the contrary: 'aksine'; olumsuz bir cümleden sonra gelip tersini vurgular. As a result olmaz: ikinci cümle bir sonuç değil, karşıt bir bilgi."
+ },
+ {
+  "id": "7|even so|karşıtlık",
+  "o": {
+   "en": "The flat is small and far from the centre. {Even so}, the rent is very high.",
+   "tr": "Daire küçük ve merkeze uzak. {Yine de} kirası çok yüksek.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Lottery tickets offer only a tiny chance of winning a large prize. ----, people in many countries buy them every week, and some spend more than they can afford.",
+   "a": "Even so",
+   "d": [
+    [
+     "Furthermore",
+     "7|furthermore|ekleme"
+    ],
+    [
+     "For instance",
+     "7|for instance|örnekleme"
+    ],
+    [
+     "In other words",
+     "7|in other words|açıklama"
+    ],
+    [
+     "Although",
+     "7|although|karşıtlık (zıtlık)"
+    ]
+   ],
+   "tr": "Piyango biletleri büyük ikramiyeyi kazanmak için yalnızca çok küçük bir şans sunar. {Yine de} pek çok ülkede insanlar her hafta bilet alıyor ve kimileri gücünün yetmeyeceği kadar para harcıyor.",
+   "konu": "psikoloji"
+  },
+  "not": "even so: 'yine de'; noktadan sonra virgülle beklenmedik durumu bağlar. Although olmaz: tam cümleye bağlanır, ardından virgül gelmez."
+ },
+ {
+  "id": "7|in case|koşul/önlem",
+  "o": {
+   "en": "I always carry some cash {in case} the card machine doesn't work.",
+   "tr": "Kart makinesi {çalışmaz diye} yanımda hep biraz nakit taşırım.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "National archives in many countries store digital copies of their most valuable documents in a second building, often in another city, ---- a fire or flood destroys the originals.",
+   "a": "in case",
+   "d": [
+    [
+     "so that",
+     "7|so that|amaç"
+    ],
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "as if",
+     "7|as if|benzetme"
+    ]
+   ],
+   "tr": "Pek çok ülkede ulusal arşivler, bir yangın ya da selin asıl belgeleri {yok etme ihtimaline karşı} en değerli belgelerinin dijital kopyalarını çoğu zaman başka bir kentteki ikinci bir binada saklar.",
+   "konu": "kültür"
+  },
+  "not": "in case + tam cümle: '-ir diye, -me ihtimaline karşı'; önlem bildirir. So that olmaz: amaç bildirir; yangını amaçlamak anlamsızdır."
+ },
+ {
+  "id": "7|neither ... nor|olumsuz ekleme",
+  "o": {
+   "en": "The café was {neither} cheap {nor} clean, so we left.",
+   "tr": "Kafe {ne} ucuzdu {ne de} temizdi; bu yüzden çıkıp gittik.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "The first mobile phones, sold in the 1980s, could ---- take photographs ---- connect to the internet, and people used them almost entirely for making calls.",
+   "a": "neither / nor",
+   "d": [
+    [
+     "either / or",
+     "7|either ... or|seçenek"
+    ],
+    [
+     "whether / or",
+     "7|whether ... or|seçenek/koşul"
+    ],
+    [
+     "as / as",
+     "7|as ... as|karşılaştırma"
+    ],
+    [
+     "so / that",
+     "7|so ... that|sonuç"
+    ]
+   ],
+   "tr": "1980'lerde satılan ilk cep telefonlarıyla {ne} fotoğraf çekilebiliyor {ne de} internete bağlanılabiliyordu; insanlar onları neredeyse yalnızca arama yapmak için kullanıyordu.",
+   "konu": "medya"
+  },
+  "not": "neither X nor Y: 'ne X ne de Y'; fiil olumlu kalır, anlam olumsuzdur. Either ... or olmaz: biri yapılabiliyordu der; oysa telefon yalnız arama içindi."
+ },
+ {
+  "id": "7|provided that|koşul",
+  "o": {
+   "en": "The shop will deliver your sofa for free {provided that} you live in the city.",
+   "tr": "Kentte {yaşamanız koşuluyla} mağaza kanepenizi ücretsiz teslim eder.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Under the copyright laws of many countries, a passage from a published book may be quoted in a review without the author's permission ---- the quotation is short and its source is clearly acknowledged.",
+   "a": "provided that",
+   "d": [
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ],
+    [
+     "otherwise",
+     "7|otherwise|koşul"
+    ]
+   ],
+   "tr": "Pek çok ülkenin telif hakkı yasalarına göre, yayımlanmış bir kitaptan bir bölüm, alıntının kısa olması ve kaynağının açıkça belirtilmesi {koşuluyla} yazarın izni olmadan bir eleştiri yazısında aktarılabilir.",
+   "konu": "hukuk"
+  },
+  "not": "provided that: '-mesi koşuluyla'; ardından koşul bildiren tam cümle gelir. Even though '-mesine rağmen' demektir; otherwise yeni cümle başlatır."
+ },
+ {
+  "id": "7|only if|koşul",
+  "o": {
+   "en": "We will have the picnic {only if} the weather is good.",
+   "tr": "Pikniği {ancak} hava güzel {olursa} yapacağız.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "A law passed in Athens in the mid-fifth century BC allowed a child to become a citizen ---- both parents were Athenian, a rule that excluded many children of mixed marriages.",
+   "a": "only if",
+   "d": [
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "as if",
+     "7|as if|benzetme"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ]
+   ],
+   "tr": "Atina'da MÖ beşinci yüzyılın ortalarında çıkarılan bir yasaya göre bir çocuk {ancak} annesi ve babası Atinalı {ise} yurttaş olabiliyordu; bu kural karma evliliklerden doğan pek çok çocuğu dışarıda bıraktı.",
+   "konu": "tarih"
+  },
+  "not": "only if: 'ancak ... ise'; tek koşulu vurgular, ardından tam cümle gelir. Even though olmaz: '-mesine rağmen' demektir, koşul bildirmez."
+ },
+ {
+  "id": "7|whereas|karşıtlık",
+  "o": {
+   "en": "My sister loves getting up early, {whereas} I like to sleep late.",
+   "tr": "Kız kardeşim erken kalkmayı sever, {oysa} ben geç saate kadar uyumayı severim.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Wealthy families in ancient Rome usually lived in spacious houses built around a central courtyard, ---- most ordinary city dwellers rented small rooms in crowded apartment blocks.",
+   "a": "whereas",
+   "d": [
+    [
+     "by contrast",
+     "7|by contrast|karşıtlık"
+    ],
+    [
+     "provided that",
+     "7|provided that|koşul"
+    ],
+    [
+     "in case",
+     "7|in case|koşul/önlem"
+    ],
+    [
+     "until",
+     "7|until|zaman"
+    ]
+   ],
+   "tr": "Antik Roma'da varlıklı aileler genellikle bir iç avlunun çevresine kurulmuş geniş evlerde {yaşarken} sıradan kentlilerin çoğu kalabalık apartmanlarda küçük odalar kiralıyordu.",
+   "konu": "kent"
+  },
+  "not": "whereas + tam cümle: 'oysa, -iken'; iki durumu karşılaştırır. By contrast olmaz: nokta ya da noktalı virgülden sonra yeni cümle başlatır."
+ },
+ {
+  "id": "7|instead|alternatif",
+  "o": {
+   "en": "My brother didn't go to university. {Instead}, he started his own small business.",
+   "tr": "Ağabeyim üniversiteye gitmedi. {Bunun yerine} kendi küçük işini kurdu.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Unlike earlier generations of settlers, most immigrants who reached the United States around 1900 did not become farmers. ----, they found work in the factories, mines and building sites of fast-growing cities.",
+   "a": "Instead",
+   "d": [
+    [
+     "Likewise",
+     "7|likewise|benzerlik"
+    ],
+    [
+     "For instance",
+     "7|for instance|örnekleme"
+    ],
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Önceki yerleşimci kuşaklarından farklı olarak, 1900 dolaylarında ABD'ye gelen göçmenlerin çoğu çiftçi olmadı. {Bunun yerine} hızla büyüyen kentlerin fabrikalarında, madenlerinde ve inşaatlarında iş buldu.",
+   "konu": "göç"
+  },
+  "not": "instead: 'bunun yerine'; noktadan sonra virgülle, yapılmayanın yerine yapılanı bildirir. Whereas yeni cümle başlatmaz; instead of ise ad ya da -ing alır."
+ },
+ {
+  "id": "7|besides|ekleme",
+  "o": {
+   "en": "I'm too tired to go out tonight. {Besides}, it's raining.",
+   "tr": "Bu akşam dışarı çıkamayacak kadar yorgunum. {Üstelik} yağmur yağıyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many people in large cities have started growing vegetables on balconies and rooftops to lower their food bills. ----, caring for plants seems to reduce stress and gives neighbours a reason to meet.",
+   "a": "Besides",
+   "d": [
+    [
+     "Instead",
+     "7|instead|alternatif"
+    ],
+    [
+     "Nonetheless",
+     "7|nonetheless|karşıtlık (rağmen)"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Büyük kentlerde pek çok kişi gıda harcamalarını azaltmak için balkonlarda ve çatılarda sebze yetiştirmeye başladı. {Üstelik} bitkilerle uğraşmak stresi azaltıyor gibi görünüyor ve komşulara bir araya gelmek için bir neden sağlıyor.",
+   "konu": "kent"
+  },
+  "not": "besides: 'üstelik, ayrıca'; noktadan sonra virgülle yeni bir gerekçe ekler. Nonetheless olmaz: karşıtlık bildirir, oysa iki cümle aynı yönde."
+ },
+ {
+  "id": "7|still|karşıtlık",
+  "o": {
+   "en": "The car is old and slow. {Still}, it has never broken down.",
+   "tr": "Araba eski ve yavaş. {Yine de} hiç bozulmadı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Shakespeare's plays are more than four hundred years old and contain many words that modern readers no longer understand. ----, they continue to attract large audiences around the world, both in English and in translation.",
+   "a": "Still",
+   "d": [
+    [
+     "As a consequence",
+     "7|as a consequence|sonuç"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "For instance",
+     "7|for instance|örnekleme"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Shakespeare'in oyunları dört yüz yıldan daha eski ve bugünün okurlarının artık anlamadığı pek çok sözcük içeriyor. {Yine de} hem İngilizce asıllarıyla hem de çevirileriyle dünyanın dört bir yanında geniş seyirci kitlelerini çekmeyi sürdürüyor.",
+   "konu": "sanat"
+  },
+  "not": "still: cümle başında virgülle 'yine de' (karşıtlık); cümle içinde çoğu zaman 'hâlâ' demektir. As a consequence olmaz: sonuç bildirir."
+ },
+ {
+  "id": "7|as a consequence|sonuç",
+  "o": {
+   "en": "He didn't study for the exam. {As a consequence}, he failed it.",
+   "tr": "Sınava hiç çalışmadı. {Sonuç olarak} sınavdan kaldı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In the 1850s, the first safe passenger lifts were installed in shops and hotels in New York. ----, architects could design much taller buildings, since people no longer had to climb long staircases.",
+   "a": "As a consequence",
+   "d": [
+    [
+     "Nevertheless",
+     "7|nevertheless|karşıtlık (rağmen)"
+    ],
+    [
+     "By contrast",
+     "7|by contrast|karşıtlık"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "1850'lerde New York'taki mağaza ve otellere ilk güvenli yolcu asansörleri kuruldu. {Sonuç olarak} insanlar artık uzun merdivenler tırmanmak zorunda kalmadığından mimarlar çok daha yüksek binalar tasarlayabildi.",
+   "konu": "kent"
+  },
+  "not": "as a consequence: 'sonuç olarak'; noktadan sonra virgülle önceki durumun sonucunu bildirir. Nevertheless olmaz: beklenmedik durumu, yani karşıtlığı bildirir."
+ },
+ {
+  "id": "7|by contrast|karşıtlık",
+  "o": {
+   "en": "The north of the country is green and rainy. {By contrast}, the south is very dry.",
+   "tr": "Ülkenin kuzeyi yeşil ve yağışlıdır. {Buna karşın} güneyi çok kuraktır.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "In the United States, the president is elected separately from the legislature. ----, in parliamentary systems like Britain's, the prime minister is usually the leader of the largest party in parliament.",
+   "a": "By contrast",
+   "d": [
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "As a consequence",
+     "7|as a consequence|sonuç"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "Indeed",
+     "7|indeed|vurgu"
+    ]
+   ],
+   "tr": "ABD'de başkan, yasama organından ayrı olarak seçilir. {Buna karşın} Britanya'daki gibi parlamenter sistemlerde başbakan genellikle parlamentodaki en büyük partinin lideridir.",
+   "konu": "siyaset"
+  },
+  "not": "by contrast: 'buna karşın'; noktadan sonra virgülle iki durumu karşılaştırır. Whereas olmaz: yan cümle kurar, noktadan sonra virgülle gelmez."
+ },
+ {
+  "id": "7|whenever|zaman",
+  "o": {
+   "en": "{Whenever} I visit my grandmother, she makes me a cake.",
+   "tr": "Büyükanneme {ne zaman gitsem} bana kek yapar.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In Pavlov's famous experiments, dogs that were regularly fed ---- a metronome started ticking soon produced saliva at the sound of the metronome alone, even when no food appeared.",
+   "a": "whenever",
+   "d": [
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "as if",
+     "7|as if|benzetme"
+    ]
+   ],
+   "tr": "Pavlov'un ünlü deneylerinde köpeklere, bir metronom {ne zaman} tıkırdamaya {başlasa} yiyecek veriliyordu; köpekler kısa süre sonra, ortada yiyecek olmasa bile yalnızca metronomun sesini duyunca salya salgılamaya başladı.",
+   "konu": "psikoloji"
+  },
+  "not": "whenever: 'ne zaman ... -se, her ... -dığında'; tam cümle gelir. Unless olmaz: 'olmadıkça' demektir; o zaman köpekler sesi yiyecekle ilişkilendirmezdi."
+ },
+ {
+  "id": "7|on the other hand|karşıtlık",
+  "o": {
+   "en": "Living alone can be lonely. {On the other hand}, you can do whatever you like.",
+   "tr": "Tek başına yaşamak insanı yalnız hissettirebilir. {Öte yandan} canın ne isterse onu yapabilirsin.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Growing up in a large extended family usually means that children are surrounded by adults who can care for them. ----, it can leave young people with little privacy or space of their own.",
+   "a": "On the other hand",
+   "d": [
+    [
+     "Furthermore",
+     "7|furthermore|ekleme"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "Indeed",
+     "7|indeed|vurgu"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Geniş bir ailede büyümek, çocukların genellikle onlara bakabilecek yetişkinlerle çevrili olması demektir. {Öte yandan} gençlere çok az mahremiyet ve kendilerine ait pek az alan bırakabilir.",
+   "konu": "toplum"
+  },
+  "not": "on the other hand: 'öte yandan'; noktadan sonra virgülle konunun öbür yüzünü verir. Furthermore olmaz: aynı yönde bilgi ekler, burada olumsuz bir yön var."
+ },
+ {
+  "id": "7|that is|açıklama",
+  "o": {
+   "en": "This class is for beginners; {that is}, you don't need to know any Spanish.",
+   "tr": "Bu ders yeni başlayanlar için; {yani} hiç İspanyolca bilmen gerekmiyor.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Critics point out that the new working-time rules apply only to full-time employees; ----, staff who work fewer than thirty hours a week, many of them women, are not covered by them.",
+   "a": "that is",
+   "d": [
+    [
+     "nevertheless",
+     "7|nevertheless|karşıtlık (rağmen)"
+    ],
+    [
+     "instead",
+     "7|instead|alternatif"
+    ],
+    [
+     "whereas",
+     "7|whereas|karşıtlık"
+    ],
+    [
+     "in case",
+     "7|in case|koşul/önlem"
+    ]
+   ],
+   "tr": "Yeni çalışma süresi kurallarını eleştirenler, bu kuralların yalnızca tam zamanlı çalışanları kapsadığına dikkat çekiyor; {yani} çoğu kadın olan, haftada otuz saatten az çalışan personel bu kuralların dışında kalıyor.",
+   "konu": "çalışma"
+  },
+  "not": "that is: 'yani'; noktalı virgül ya da noktadan sonra virgülle önceki sözü açıklar. Nevertheless olmaz: karşıtlık bildirir, oysa ikinci kısım aynı şeyi açıyor."
+ },
+ {
+  "id": "7|furthermore|ekleme",
+  "o": {
+   "en": "This laptop is very light. {Furthermore}, its battery lasts all day.",
+   "tr": "Bu dizüstü bilgisayar çok hafif. {Ayrıca} pili bütün gün dayanıyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Night trains produce far fewer emissions per passenger than short-haul flights. ----, they allow travellers to sleep during the journey and arrive in city centres rather than at distant airports.",
+   "a": "Furthermore",
+   "d": [
+    [
+     "On the other hand",
+     "7|on the other hand|karşıtlık"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "Instead",
+     "7|instead|alternatif"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Gece trenleri, kısa mesafeli uçuşlara göre yolcu başına çok daha az emisyon üretir. {Ayrıca} yolcuların yolculuk sırasında uyumasına ve uzaktaki havalimanları yerine kent merkezlerine varmasına olanak tanır.",
+   "konu": "kent"
+  },
+  "not": "furthermore: 'ayrıca, üstelik'; noktadan sonra virgülle aynı yönde yeni bilgi ekler. On the other hand olmaz: konunun karşıt yönünü bildirir."
+ },
+ {
+  "id": "7|since|zaman",
+  "o": {
+   "en": "I have lived in this city {since} I was ten.",
+   "tr": "On {yaşımdan beri} bu kentte yaşıyorum.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "More than thirty-five years have passed ---- the Berlin Wall fell in 1989, but differences in wages and wealth between eastern and western Germany have not yet disappeared completely.",
+   "a": "since",
+   "d": [
+    [
+     "because",
+     "7|because|neden"
+    ],
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "as if",
+     "7|as if|benzetme"
+    ],
+    [
+     "unless",
+     "7|unless|koşul (olumsuz)"
+    ]
+   ],
+   "tr": "Berlin Duvarı'nın 1989'da {yıkılmasından bu yana} otuz beş yılı aşkın bir süre geçti, ancak Almanya'nın doğusu ile batısı arasındaki ücret ve servet farkları henüz tamamen ortadan kalkmadı.",
+   "konu": "tarih"
+  },
+  "not": "since (zaman): '-den beri'; ana cümle çoğu zaman present perfect ya da 'It has been ...' olur. Because olmaz: neden bildirir, geçen süreyi değil."
+ },
+ {
+  "id": "7|indeed|vurgu",
+  "o": {
+   "en": "The forecast said it would snow today. {Indeed}, the streets were white by noon.",
+   "tr": "Hava tahmini bugün kar yağacağını söylemişti. {Gerçekten de} öğleye kadar sokaklar bembeyaz oldu.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Local business leaders predicted that the new bridge to the island would attract firms from the mainland. ----, within a decade of its opening, dozens of small companies had moved their offices there.",
+   "a": "Indeed",
+   "d": [
+    [
+     "Nevertheless",
+     "7|nevertheless|karşıtlık (rağmen)"
+    ],
+    [
+     "Instead",
+     "7|instead|alternatif"
+    ],
+    [
+     "That is",
+     "7|that is|açıklama"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "Yerel iş dünyasının önde gelenleri, adaya yapılan yeni köprünün anakaradan şirket çekeceğini öngörmüştü. {Gerçekten de} köprünün açılmasından sonraki on yıl içinde onlarca küçük şirket bürolarını adaya taşıdı.",
+   "konu": "ekonomi"
+  },
+  "not": "indeed: 'gerçekten de, hatta'; noktadan sonra virgülle önceki sözü doğrular. Nevertheless olmaz: karşıtlık bildirir, oysa beklenti gerçekleşiyor."
+ },
+ {
+  "id": "8|pay attention (to)|",
+  "o": {
+   "en": "Drivers must {pay} more {attention to} children near schools.",
+   "tr": "Sürücüler okulların yakınındaki çocuklara daha çok {dikkat etmeli}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Some research suggests that investors who ---- close attention to daily changes in share prices trade more often than others, which tends to reduce their long-term returns.",
+   "a": "pay",
+   "d": [
+    [
+     "make",
+     null
+    ],
+    [
+     "take",
+     null
+    ],
+    [
+     "spend",
+     null
+    ],
+    [
+     "play",
+     null
+    ]
+   ],
+   "tr": "Bazı araştırmalar, hisse fiyatlarındaki günlük değişimlere yakından {dikkat eden} yatırımcıların başkalarına göre daha sık alım satım yaptığını ve bunun uzun vadeli kazançlarını genellikle azalttığını gösteriyor.",
+   "konu": "ekonomi"
+  },
+  "not": "pay attention to: 'dikkat etmek'. draw attention to ise başkalarının dikkatini bir şeye çekmektir."
+ },
+ {
+  "id": "8|take into consideration|",
+  "o": {
+   "en": "My parents {took} my wishes {into consideration} when they chose my school.",
+   "tr": "Ailem okulumu seçerken isteklerimi {göz önünde bulundurdu}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "When using travel accounts as historical sources, historians need to ---- into consideration that some authors exaggerated their adventures in order to sell more books.",
+   "a": "take",
+   "d": [
+    [
+     "make",
+     null
+    ],
+    [
+     "pay",
+     null
+    ],
+    [
+     "have",
+     null
+    ],
+    [
+     "draw",
+     null
+    ]
+   ],
+   "tr": "Tarihçiler, seyahatnameleri tarihsel kaynak olarak kullanırken bazı yazarların daha fazla kitap satmak için başlarından geçenleri abarttığını {göz önünde bulundurmalıdır}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|go extinct|",
+  "o": {
+   "en": "Many animals {go extinct} when people cut down the forests they live in.",
+   "tr": "Ormanlar kesildiğinde orada yaşayan pek çok hayvanın {nesli tükenir}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The dodo, a large flightless bird found only on the island of Mauritius, ---- extinct within a century of the arrival of Dutch sailors in 1598, partly because of the pigs and rats they brought.",
+   "a": "went",
+   "d": [
+    [
+     "fell",
+     null
+    ],
+    [
+     "took",
+     null
+    ],
+    [
+     "had",
+     null
+    ],
+    [
+     "caused",
+     null
+    ]
+   ],
+   "tr": "Yalnızca Mauritius adasında yaşayan, uçamayan iri bir kuş olan dodonun {nesli}, Hollandalı denizcilerin 1598'de adaya gelişinden sonraki bir yüzyıl içinde, kısmen onların getirdiği domuzlar ve sıçanlar yüzünden {tükendi}.",
+   "konu": "tarih"
+  },
+  "not": "go extinct = become extinct: 'nesli tükenmek'. Burada go 'hâline gelmek' anlamındadır (go blind, go bad gibi)."
+ },
+ {
+  "id": "8|become extinct|",
+  "o": {
+   "en": "Wolves {became extinct} in Britain hundreds of years ago.",
+   "tr": "Britanya'da kurtların {nesli} yüzlerce yıl önce {tükendi}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Although they were once among the most common birds in North America, passenger pigeons ---- extinct in the early twentieth century, mainly because of large-scale hunting and the clearing of forests.",
+   "a": "became",
+   "d": [
+    [
+     "fell",
+     null
+    ],
+    [
+     "took",
+     null
+    ],
+    [
+     "made",
+     null
+    ],
+    [
+     "caused",
+     null
+    ]
+   ],
+   "tr": "Bir zamanlar Kuzey Amerika'nın en yaygın kuşları arasında yer almalarına rağmen yolcu güvercinlerinin {nesli}, başta büyük ölçekli avcılık ve ormanların açılması yüzünden yirminci yüzyılın başlarında {tükendi}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|recent study|",
+  "o": {
+   "en": "A {recent study} compared food prices in supermarkets and small shops.",
+   "tr": "{Yakın tarihli bir çalışmada} süpermarketlerdeki ve küçük dükkânlardaki gıda fiyatları karşılaştırıldı.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "A ---- carried out among teachers in England found that heavy workload, rather than pupils' behaviour, was the reason most often given by those planning to leave the profession.",
+   "a": "recent study",
+   "d": [
+    [
+     "human being",
+     "8|human being|"
+    ],
+    [
+     "mental disorder",
+     "8|mental disorder|"
+    ],
+    [
+     "developed country",
+     "8|developed country|"
+    ],
+    [
+     "daily life",
+     "8|daily life|"
+    ]
+   ],
+   "tr": "İngiltere'de öğretmenler arasında yapılan {yakın tarihli bir çalışma}, meslekten ayrılmayı düşünenlerin en sık gösterdiği nedenin öğrencilerin davranışları değil, ağır iş yükü olduğunu ortaya koydu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|make sb redundant|",
+  "o": {
+   "en": "My uncle was {made redundant} when the factory closed.",
+   "tr": "Fabrika kapanınca amcam {işten çıkarıldı}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "As banks moved more of their services online, thousands of branch employees across Europe were ---- redundant, although some were retrained to work in call centres or digital support teams.",
+   "a": "made",
+   "d": [
+    [
+     "taken",
+     null
+    ],
+    [
+     "paid",
+     null
+    ],
+    [
+     "caused",
+     null
+    ],
+    [
+     "had",
+     null
+    ]
+   ],
+   "tr": "Bankalar hizmetlerinin daha büyük bir kısmını internete taşıdıkça Avrupa genelinde binlerce şube çalışanı {işten çıkarıldı}; ancak bir kısmı çağrı merkezlerinde ya da dijital destek ekiplerinde çalışmak üzere yeniden eğitildi.",
+   "konu": "ekonomi"
+  },
+  "not": "make sb redundant: 'işten çıkarmak' (İngiliz kullanımı); çoğu zaman edilgen: be made redundant. Gereksiz sayılan kişi değil, kadrodur."
+ },
+ {
+  "id": "8|find a way|",
+  "o": {
+   "en": "We couldn't open the door, but my brother {found a way} to get in.",
+   "tr": "Kapıyı açamadık ama kardeşim içeri girmenin {bir yolunu buldu}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Faced with shrinking audiences, many regional theatres have had to ---- a way to attract younger people without losing the loyal older spectators who still buy most of their tickets.",
+   "a": "find",
+   "d": [
+    [
+     "solve",
+     null
+    ],
+    [
+     "spend",
+     null
+    ],
+    [
+     "cause",
+     null
+    ],
+    [
+     "achieve",
+     null
+    ]
+   ],
+   "tr": "İzleyici sayısı azalan pek çok bölge tiyatrosu, biletlerinin çoğunu hâlâ satın alan sadık yaşlı seyircilerini kaybetmeden gençleri çekmenin {bir yolunu bulmak} zorunda kaldı.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|wide range of|",
+  "o": {
+   "en": "This shop sells a {wide range of} shoes, from trainers to winter boots.",
+   "tr": "Bu dükkân spor ayakkabılardan kışlık botlara kadar {çok çeşitli} ayakkabı satıyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Ethnographic museums often display a ---- everyday objects, from cooking pots and children's toys to fishing nets, in order to show how ordinary people once lived.",
+   "a": "wide range of",
+   "d": [
+    [
+     "recent study",
+     "8|recent study|"
+    ],
+    [
+     "human being",
+     "8|human being|"
+    ],
+    [
+     "developed country",
+     "8|developed country|"
+    ],
+    [
+     "daily life",
+     "8|daily life|"
+    ]
+   ],
+   "tr": "Etnografya müzeleri, sıradan insanların bir zamanlar nasıl yaşadığını göstermek için çoğu zaman yemek kaplarından çocuk oyuncaklarına ve balık ağlarına kadar {geniş bir yelpazede} gündelik eşya sergiler.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|pave the way (for)|",
+  "o": {
+   "en": "The town's first woman doctor {paved the way for} other women.",
+   "tr": "Kasabanın ilk kadın doktoru, diğer kadınların da {önünü açtı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "The development of refrigerated ships in the late nineteenth century ---- the way for a global trade in meat and dairy products, since perishable food could now cross oceans without spoiling.",
+   "a": "paved",
+   "d": [
+    [
+     "caused",
+     null
+    ],
+    [
+     "served",
+     null
+    ],
+    [
+     "drew",
+     null
+    ],
+    [
+     "solved",
+     null
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılın sonlarında soğutmalı gemilerin geliştirilmesi, çabuk bozulan yiyecekler artık okyanus ötesine taze ulaşabildiği için et ve süt ürünlerinin küresel ticaretinin {önünü açtı}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|lay the groundwork for|",
+  "o": {
+   "en": "Learning English as a child {laid the groundwork for} my career abroad.",
+   "tr": "Çocukken İngilizce öğrenmem, yurt dışındaki kariyerimin {zeminini hazırladı}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "The small shop that a group of weavers and other workers opened in Rochdale, England, in 1844 helped ---- the modern cooperative movement, since its rules were later copied by cooperatives around the world.",
+   "a": "lay the groundwork for",
+   "d": [
+    [
+     "shed light on",
+     "8|shed light on|"
+    ],
+    [
+     "take advantage of",
+     "8|take advantage of|"
+    ],
+    [
+     "come to terms with",
+     "8|come to terms with|"
+    ],
+    [
+     "take into account",
+     "8|take into account|"
+    ]
+   ],
+   "tr": "1844'te İngiltere'nin Rochdale kasabasında dokumacılar ve başka işçilerden oluşan bir grubun açtığı küçük dükkân, kuralları sonradan dünyanın dört bir yanındaki kooperatiflerce örnek alındığı için modern kooperatifçilik hareketinin {altyapısını hazırlamaya} katkıda bulundu.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|set forth|",
+  "o": {
+   "en": "The report {sets forth} three ways to reduce traffic in the city.",
+   "tr": "Rapor, kentteki trafiği azaltmanın üç yolunu {ortaya koyuyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "The Declaration of the Rights of Man and of the Citizen, adopted in France in 1789, ---- forth principles such as equality before the law, which later inspired many constitutions.",
+   "a": "sets",
+   "d": [
+    [
+     "takes",
+     null
+    ],
+    [
+     "makes",
+     null
+    ],
+    [
+     "plays",
+     null
+    ],
+    [
+     "pays",
+     null
+    ]
+   ],
+   "tr": "Fransa'da 1789'da kabul edilen İnsan ve Yurttaş Hakları Bildirisi, sonradan pek çok anayasaya ilham veren yasa önünde eşitlik gibi ilkeleri {ortaya koyar}.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|human being|",
+  "o": {
+   "en": "Dogs and {human beings} have lived together for thousands of years.",
+   "tr": "Köpekler ve {insanlar} binlerce yıldır birlikte yaşıyor.",
+   "konu": "antropoloji"
+  },
+  "s": {
+   "en": "Language is often regarded as the ability that most clearly distinguishes ---- from other animals, since no other species can combine words to express an unlimited number of new ideas.",
+   "a": "human beings",
+   "d": [
+    [
+     "developed countries",
+     "8|developed country|"
+    ],
+    [
+     "mental disorders",
+     "8|mental disorder|"
+    ],
+    [
+     "recent studies",
+     "8|recent study|"
+    ],
+    [
+     "artificial intelligence",
+     "8|artificial intelligence|"
+    ]
+   ],
+   "tr": "Dil, çoğu zaman {insanı} diğer hayvanlardan en açık biçimde ayıran yeti olarak görülür; çünkü başka hiçbir tür sözcükleri birleştirerek sınırsız sayıda yeni düşünceyi dile getiremez.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|fall short of|",
+  "o": {
+   "en": "The concert was nice, but it {fell short of} our expectations.",
+   "tr": "Konser güzeldi ama {beklentilerimizi karşılamadı}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "The League of Nations, created after the First World War to preserve peace, ---- far short of its founders' hopes, proving unable to stop powerful states from invading other countries in the 1930s.",
+   "a": "fell",
+   "d": [
+    [
+     "took",
+     null
+    ],
+    [
+     "made",
+     null
+    ],
+    [
+     "drew",
+     null
+    ],
+    [
+     "paid",
+     null
+    ]
+   ],
+   "tr": "Birinci Dünya Savaşı'ndan sonra barışı korumak için kurulan Milletler Cemiyeti, kurucularının umutlarının çok {gerisinde kaldı}; 1930'larda güçlü devletlerin başka ülkeleri işgal etmesini engelleyemedi.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|have an effect (on)|",
+  "o": {
+   "en": "The cold weather {had} a bad {effect on} my health.",
+   "tr": "Soğuk havanın sağlığım üzerinde kötü bir {etkisi oldu}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "According to several studies, the layout of a school playground can ---- a noticeable effect on how much children move during breaks, with open, varied spaces encouraging more physical activity.",
+   "a": "have",
+   "d": [
+    [
+     "play",
+     null
+    ],
+    [
+     "take",
+     null
+    ],
+    [
+     "draw",
+     null
+    ],
+    [
+     "spend",
+     null
+    ]
+   ],
+   "tr": "Birkaç araştırmaya göre okul bahçesinin düzeninin, çocukların teneffüslerde ne kadar hareket ettiği üzerinde belirgin bir {etkisi olabilir}; açık ve çeşitli alanlar daha fazla fiziksel etkinliği teşvik ediyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|in recent years|",
+  "o": {
+   "en": "{In recent years}, our town has become much more crowded.",
+   "tr": "{Son yıllarda} kasabamız çok daha kalabalık hâle geldi.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Enrolment in Korean language courses at universities in many countries has risen sharply ----, a trend often linked to the international popularity of Korean films, television series and music.",
+   "a": "in recent years",
+   "d": [
+    [
+     "recent study",
+     "8|recent study|"
+    ],
+    [
+     "daily life",
+     "8|daily life|"
+    ],
+    [
+     "large number of",
+     "8|large number of|"
+    ],
+    [
+     "climate change",
+     "8|climate change|"
+    ]
+   ],
+   "tr": "Pek çok ülkede üniversitelerdeki Korece dil derslerine kayıtlar {son yıllarda} hızla arttı; bu eğilim çoğu zaman Kore filmlerinin, dizilerinin ve müziğinin uluslararası alanda gördüğü ilgiyle ilişkilendiriliyor.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|solve a problem|",
+  "o": {
+   "en": "The two neighbours {solved} their {problem} by talking calmly.",
+   "tr": "İki komşu {sorunlarını} sakin sakin konuşarak {çözdü}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Rather than simply building more roads, several European cities have tried to ---- the problem of traffic congestion by charging drivers a fee to enter the centre at busy times.",
+   "a": "solve",
+   "d": [
+    [
+     "play",
+     null
+    ],
+    [
+     "pay",
+     null
+    ],
+    [
+     "spend",
+     null
+    ],
+    [
+     "achieve",
+     null
+    ]
+   ],
+   "tr": "Avrupa'daki birkaç kent, yalnızca yeni yollar yapmak yerine sürücülerden yoğun saatlerde kent merkezine girmeleri için ücret alarak trafik sıkışıklığı {sorununu çözmeye} çalıştı.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|large number of|",
+  "o": {
+   "en": "A {large number of} birds fly south every autumn.",
+   "tr": "Her sonbahar {çok sayıda} kuş güneye göç eder.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "A ---- place names in northern and eastern England, such as those ending in '-by' and '-thorpe', come from the language of Viking settlers.",
+   "a": "large number of",
+   "d": [
+    [
+     "considerable amount of",
+     "8|considerable amount of|"
+    ],
+    [
+     "recent study",
+     "8|recent study|"
+    ],
+    [
+     "developed country",
+     "8|developed country|"
+    ],
+    [
+     "cultural heritage",
+     "8|cultural heritage|"
+    ]
+   ],
+   "tr": "Kuzey ve doğu İngiltere'de '-by' ve '-thorpe' ile biten adlar gibi {çok sayıda} yer adı, Viking yerleşimcilerinin dilinden gelir.",
+   "konu": "dil"
+  },
+  "not": "a large number of + çoğul sayılabilen ad (place names); a considerable amount of ise sayılamayan adla kullanılır (money, time)."
+ },
+ {
+  "id": "8|learn a language|",
+  "o": {
+   "en": "My father wants to {learn} a new {language} after he retires.",
+   "tr": "Babam emekli olduktan sonra yeni bir {dil öğrenmek} istiyor.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Hearing parents of deaf children are often advised to ---- a sign language soon after the diagnosis, so that the family can communicate fully during the years when children's language develops fastest.",
+   "a": "learn",
+   "d": [
+    [
+     "solve",
+     null
+    ],
+    [
+     "spend",
+     null
+    ],
+    [
+     "achieve",
+     null
+    ],
+    [
+     "play",
+     null
+    ]
+   ],
+   "tr": "İşitme engelli çocukların duyabilen anne babalarına, tanı konduktan kısa süre sonra bir işaret {dili öğrenmeleri} sıklıkla önerilir; böylece aile, çocuğun dil gelişiminin en hızlı olduğu yıllarda tam olarak iletişim kurabilir.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|mental disorder|",
+  "o": {
+   "en": "Depression is a common {mental disorder} that can affect anyone.",
+   "tr": "Depresyon, herkesi etkileyebilen yaygın bir {ruhsal bozukluktur}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "For much of the nineteenth and early twentieth centuries, people with ---- such as severe depression were often sent to large asylums far from their families, a practice that later reformers criticised as harmful.",
+   "a": "mental disorders",
+   "d": [
+    [
+     "high blood pressure",
+     "8|high blood pressure|"
+    ],
+    [
+     "cognitive abilities",
+     "8|cognitive ability|"
+    ],
+    [
+     "developed countries",
+     "8|developed country|"
+    ],
+    [
+     "mental health",
+     "8|mental health|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılın büyük bölümünde ve yirminci yüzyılın başlarında ağır depresyon gibi {ruhsal bozuklukları} olan kişiler çoğu zaman ailelerinden uzaktaki büyük akıl hastanelerine gönderilirdi; sonraki dönemin reformcuları bu uygulamayı zararlı bularak eleştirdi.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|developed country|",
+  "o": {
+   "en": "Many young doctors leave their home country to work in {developed countries}.",
+   "tr": "Pek çok genç doktor, {gelişmiş ülkelerde} çalışmak için kendi ülkesinden ayrılıyor.",
+   "konu": "göç"
+  },
+  "s": {
+   "en": "Some economists argue that today's ---- grew rich partly by protecting their young industries with high import taxes, a policy they now often discourage in poorer nations.",
+   "a": "developed countries",
+   "d": [
+    [
+     "mental disorders",
+     "8|mental disorder|"
+    ],
+    [
+     "cultural heritage",
+     "8|cultural heritage|"
+    ],
+    [
+     "daily life",
+     "8|daily life|"
+    ],
+    [
+     "cognitive abilities",
+     "8|cognitive ability|"
+    ]
+   ],
+   "tr": "Bazı iktisatçılara göre bugünün {gelişmiş ülkeleri}, kısmen genç sanayilerini yüksek gümrük vergileriyle koruyarak zenginleşti; oysa bugün yoksul ülkeleri çoğu zaman bu politikadan caydırıyorlar.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|daily life|",
+  "o": {
+   "en": "In the village, {daily life} begins very early, before sunrise.",
+   "tr": "Köyde {günlük yaşam} sabah çok erken, güneş doğmadan başlar.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Archaeologists working at Pompeii have learned a great deal about ---- in a Roman town, from the food sold at street counters to the messages people scratched on walls.",
+   "a": "daily life",
+   "d": [
+    [
+     "economic growth",
+     "8|economic growth|"
+    ],
+    [
+     "mental health",
+     "8|mental health|"
+    ],
+    [
+     "cognitive development",
+     "8|cognitive development|"
+    ],
+    [
+     "high blood pressure",
+     "8|high blood pressure|"
+    ]
+   ],
+   "tr": "Pompeii'de çalışan arkeologlar, sokak tezgâhlarında satılan yiyeceklerden insanların duvarlara kazıdığı yazılara kadar, bir Roma kentindeki {günlük yaşam} hakkında pek çok şey öğrendi.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|considerable amount of|",
+  "o": {
+   "en": "My brother spent a {considerable amount of} money on his new car.",
+   "tr": "Ağabeyim yeni arabasına {hatırı sayılır miktarda} para harcadı.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Learning to read Chinese requires a ---- time and effort, because readers must recognise several thousand characters to understand a daily newspaper.",
+   "a": "considerable amount of",
+   "d": [
+    [
+     "cultural heritage",
+     "8|cultural heritage|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "high blood pressure",
+     "8|high blood pressure|"
+    ],
+    [
+     "mental health",
+     "8|mental health|"
+    ]
+   ],
+   "tr": "Çince okumayı öğrenmek {hatırı sayılır miktarda} zaman ve emek ister, çünkü günlük bir gazeteyi okuyabilmek için birkaç bin karakteri tanımak gerekir.",
+   "konu": "dil"
+  },
+  "not": "a considerable amount of + sayılamayan ad (time, effort); sayılabilen çoğul adla a large number of kullanılır (a large number of characters)."
+ }
+]

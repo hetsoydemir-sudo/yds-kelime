@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "5|part in|",
+  "o": {
+   "en": "Everyone in the family had a {part in} planning the wedding.",
+   "tr": "Ailedeki herkesin düğünün planlanmasında bir {payı} vardı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Investigators eventually concluded that the junior bank employees had no ---- the fraud, which had been planned and carried out entirely by two senior managers without their knowledge.",
+   "a": "part in",
+   "d": [
+    [
+     "approach to",
+     "5|approach to|"
+    ],
+    [
+     "need for",
+     "5|need for|"
+    ],
+    [
+     "emphasis on",
+     "5|emphasis on|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ]
+   ],
+   "tr": "Müfettişler sonunda, alt kademedeki banka çalışanlarının dolandırıcılıkta hiçbir {payı} olmadığı sonucuna vardı; dolandırıcılık, onların haberi olmadan tamamen iki üst düzey yönetici tarafından planlanıp gerçekleştirilmişti.",
+   "konu": "hukuk"
+  },
+  "not": "play/have a part in: '-de payı/rolü olmak'. take part in ise 'katılmak' demektir: take part in a meeting."
+ },
+ {
+  "id": "5|good for|",
+  "o": {
+   "en": "Cheap train tickets are {good for} students who often travel home.",
+   "tr": "Ucuz tren biletleri, sık sık eve giden öğrenciler {için yararlıdır}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Most economists agree that competition between firms is generally ---- consumers, since it tends to push prices down and encourage companies to improve their products.",
+   "a": "good for",
+   "d": [
+    [
+     "harmful to",
+     "5|harmful to/for|"
+    ],
+    [
+     "limited to",
+     "5|limited to|"
+    ],
+    [
+     "access to",
+     "5|access to|"
+    ],
+    [
+     "need for",
+     "5|need for|"
+    ]
+   ],
+   "tr": "İktisatçıların çoğu, fiyatları aşağı çekme ve şirketleri ürünlerini geliştirmeye yöneltme eğiliminde olduğu için firmalar arasındaki rekabetin genellikle tüketiciler {için yararlı} olduğu konusunda hemfikirdir.",
+   "konu": "ekonomi"
+  },
+  "not": "good for: '-e yararlı'. Beceri için good at kullanılır: 'good at maths' = matematikte iyi."
+ },
+ {
+  "id": "6|into|",
+  "o": {
+   "en": "She poured the hot tea {into} two small cups.",
+   "tr": "Sıcak çayı iki küçük {fincana} döktü.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Visitors are not allowed to bring food or drink ---- the reading rooms of the national library, as crumbs and spilled liquids can attract insects and damage old books.",
+   "a": "into",
+   "d": [
+    [
+     "from",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "about",
+     null
+    ],
+    [
+     "by",
+     null
+    ]
+   ],
+   "tr": "Kırıntılar ve dökülen sıvılar böcekleri çekip eski kitaplara zarar verebileceği için ziyaretçilerin ulusal kütüphanenin okuma {salonlarına} yiyecek ya da içecek sokmasına izin verilmez.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|such as|",
+  "o": {
+   "en": "Our market sells fresh vegetables {such as} tomatoes, peppers and beans.",
+   "tr": "Pazarımızda domates, biber ve fasulye {gibi} taze sebzeler satılıyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Sociologists have long observed that a child's chances of finishing university are strongly shaped by family factors ---- parental income and education, even in countries where tuition is free.",
+   "a": "such as",
+   "d": [
+    [
+     "as",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "about",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Sosyologlar, öğrenim ücreti alınmayan ülkelerde bile bir çocuğun üniversiteyi bitirme olasılığının ebeveynlerin geliri ve eğitim düzeyi {gibi} aile etkenlerince büyük ölçüde belirlendiğini uzun zamandır gözlemliyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|due to|",
+  "o": {
+   "en": "The concert was cancelled {due to} the singer's illness.",
+   "tr": "Konser, şarkıcının hastalığı {nedeniyle} iptal edildi.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Many British seaside towns declined in the late twentieth century, partly ---- the rise of cheap package holidays abroad, which drew visitors away from traditional resorts.",
+   "a": "due to",
+   "d": [
+    [
+     "as",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "Britanya'daki pek çok sahil kasabası yirminci yüzyılın sonlarında, kısmen ziyaretçileri geleneksel tatil yerlerinden uzaklaştıran ucuz yurt dışı paket turların yaygınlaşması {nedeniyle} geriledi.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|at|",
+  "o": {
+   "en": "We usually have dinner {at} seven o'clock.",
+   "tr": "Akşam yemeğini genellikle saat {yedide} yeriz.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Surveys in many cities show that women often feel unsafe using public transport ---- night, which has led some transport companies to let passengers leave buses between official stops after dark.",
+   "a": "at",
+   "d": [
+    [
+     "on",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Pek çok kentte yapılan anketler, kadınların {geceleri} toplu taşıma kullanırken çoğu zaman kendilerini güvende hissetmediğini gösteriyor; bu da bazı ulaşım şirketlerini, hava karardıktan sonra yolcuların resmî duraklar arasında da otobüsten inmesine izin vermeye yöneltti.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|during|",
+  "o": {
+   "en": "My phone rang {during} the film, and everyone looked at me.",
+   "tr": "Film {sırasında} telefonum çaldı ve herkes bana baktı.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Many employees admit that they check their personal messages ---- long online meetings, especially when their cameras are switched off and nobody expects them to speak.",
+   "a": "during",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "with",
+     null
+    ]
+   ],
+   "tr": "Pek çok çalışan, özellikle kameraları kapalıyken ve kimse konuşmalarını beklemiyorken, uzun çevrimiçi toplantılar {sırasında} kişisel mesajlarına baktığını itiraf ediyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|over|",
+  "o": {
+   "en": "The village festival attracted {over} two thousand visitors.",
+   "tr": "Köy şenliğine iki binden {fazla} ziyaretçi geldi.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In many ageing societies, people ---- the age of eighty now form one of the fastest-growing groups in the population, which places new pressures on health and care services.",
+   "a": "over",
+   "d": [
+    [
+     "between",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "by",
+     null
+    ]
+   ],
+   "tr": "Yaşlanan pek çok toplumda seksen yaşın {üzerindeki} insanlar artık nüfusun en hızlı büyüyen kesimlerinden birini oluşturuyor; bu da sağlık ve bakım hizmetlerine yeni yükler getiriyor.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|like|",
+  "o": {
+   "en": "She sings {like} a professional singer.",
+   "tr": "Profesyonel bir şarkıcı {gibi} şarkı söylüyor.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Although it was only her first case, the young lawyer spoke in court ---- an experienced professional, impressing even the judge with her calm and confident manner.",
+   "a": "like",
+   "d": [
+    [
+     "as",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Genç avukat, henüz ilk davası olmasına rağmen mahkemede deneyimli bir profesyonel {gibi} konuştu ve sakin, kendinden emin tavrıyla yargıcı bile etkiledi.",
+   "konu": "hukuk"
+  },
+  "not": "like + isim benzetmedir: 'deneyimli biri gibi'. as + isim gerçek rolü bildirir: 'as a lawyer' = avukat olarak."
+ },
+ {
+  "id": "6|despite|",
+  "o": {
+   "en": "{Despite} her illness, she went to work every day.",
+   "tr": "Hastalığına {rağmen} her gün işe gitti.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "---- having no coastline, Switzerland is home to one of the world's largest container shipping companies, as well as many firms that trade in oil, grain and metals.",
+   "a": "Despite",
+   "d": [
+    [
+     "By",
+     null
+    ],
+    [
+     "For",
+     null
+    ],
+    [
+     "Into",
+     null
+    ],
+    [
+     "With",
+     null
+    ]
+   ],
+   "tr": "Denize kıyısı {olmamasına rağmen} İsviçre, dünyanın en büyük konteyner taşımacılığı şirketlerinden birine ve petrol, tahıl ve metal ticareti yapan pek çok firmaya ev sahipliği yapıyor.",
+   "konu": "ekonomi"
+  },
+  "not": "despite + isim/-ing: '-e rağmen'. 'despite of' yanlıştır; of ile söylenen biçim in spite of'tur."
+ },
+ {
+  "id": "6|among|",
+  "o": {
+   "en": "The teacher shared the cake {among} the twenty children in her class.",
+   "tr": "Öğretmen pastayı sınıfındaki yirmi çocuk {arasında} paylaştırdı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Podcasts have become especially popular ---- commuters in large cities, many of whom listen to them during long train and bus journeys to work.",
+   "a": "among",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "Podcast'ler, büyük kentlerde işe gidip gelen ve pek çoğu onları uzun tren ve otobüs yolculuklarında dinleyen insanlar {arasında} özellikle popüler hâle geldi.",
+   "konu": "medya"
+  },
+  "not": "among: üç ya da daha çok kişi veya bir grup 'arasında'. between genellikle iki öğe arasında kullanılır: between two towns."
+ },
+ {
+  "id": "6|without|",
+  "o": {
+   "en": "Nobody can drive a car {without} a licence.",
+   "tr": "Ehliyet {olmadan} kimse araba kullanamaz.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Before the First World War, Europeans could often travel between many countries ---- a passport, as such documents were rarely required at borders.",
+   "a": "without",
+   "d": [
+    [
+     "with",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Birinci Dünya Savaşı'ndan önce sınırlarda bu tür belgeler nadiren istendiği için Avrupalılar pek çok ülke arasında çoğu zaman {pasaportsuz} seyahat edebiliyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|against|",
+  "o": {
+   "en": "Our football team played {against} a very strong team from the capital.",
+   "tr": "Futbol takımımız başkentten gelen çok güçlü bir takıma {karşı} oynadı.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Small family farms often find it difficult to compete ---- large agricultural companies, which can produce food more cheaply because they buy seeds, machines and fertiliser in bulk.",
+   "a": "against",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "on",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "Küçük aile çiftlikleri, tohumu, makineyi ve gübreyi toptan aldıkları için daha ucuza üretim yapabilen büyük tarım şirketlerine {karşı} rekabet etmekte çoğu zaman zorlanır.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|before|",
+  "o": {
+   "en": "My father always reads the newspaper {before} breakfast.",
+   "tr": "Babam gazeteyi her zaman kahvaltıdan {önce} okur.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Because only a limited number of people are allowed inside each day, the museum asks visitors to book their tickets online at least a week ---- their visit.",
+   "a": "before",
+   "d": [
+    [
+     "into",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "Her gün içeriye yalnızca sınırlı sayıda kişi alındığı için müze, ziyaretçilerden biletlerini ziyaretlerinden en az bir hafta {önce} internetten almalarını istiyor.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|within|",
+  "o": {
+   "en": "Please answer the email {within} two days.",
+   "tr": "Lütfen e-postayı iki gün {içinde} yanıtlayın.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "The new consumer law requires companies to respond to written complaints ---- fourteen days, and firms that fail to do so may have to pay a fine.",
+   "a": "within",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Yeni tüketici yasası, şirketlerin yazılı şikâyetleri on dört gün {içinde} yanıtlamasını zorunlu kılıyor; bunu yapmayan firmalar para cezası ödemek zorunda kalabilir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|towards|",
+  "o": {
+   "en": "The children ran {towards} their mother when they saw her.",
+   "tr": "Çocuklar annelerini görünce ona {doğru} koştu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Over the last two centuries, many European monarchies gradually moved ---- parliamentary democracy, keeping their kings and queens mainly as symbolic heads of state.",
+   "a": "towards",
+   "d": [
+    [
+     "from",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "like",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "Son iki yüzyılda pek çok Avrupa monarşisi, kral ve kraliçelerini büyük ölçüde simgesel birer devlet başkanı olarak koruyarak yavaş yavaş parlamenter demokrasiye {doğru} ilerledi.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|because of|",
+  "o": {
+   "en": "She missed the train {because of} the long queue at the ticket office.",
+   "tr": "Bilet gişesindeki uzun kuyruk {yüzünden} treni kaçırdı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Several ancient port cities were gradually abandoned ---- the build-up of mud carried by nearby rivers, which slowly filled their harbours and left them far from the sea.",
+   "a": "because of",
+   "d": [
+    [
+     "as",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Antik çağın birkaç liman kenti, yakındaki nehirlerin taşıdığı çamurun birikmesi {yüzünden} zamanla terk edildi; biriken çamur limanları yavaş yavaş doldurmuş ve bu kentleri denizden uzakta bırakmıştı.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|between|",
+  "o": {
+   "en": "The café is {between} the bank and the post office.",
+   "tr": "Kafe, bankayla postanenin {arasında}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "---- 1950 and 2000, the share of the world's population living in towns and cities rose steadily, and when the century ended, almost one person in two lived in an urban area.",
+   "a": "Between",
+   "d": [
+    [
+     "From",
+     null
+    ],
+    [
+     "By",
+     null
+    ],
+    [
+     "Through",
+     null
+    ],
+    [
+     "At",
+     null
+    ]
+   ],
+   "tr": "1950 ile 2000 {arasında} dünya nüfusunun kasaba ve kentlerde yaşayan kesimi sürekli arttı; yüzyıl sona erdiğinde neredeyse her iki kişiden biri kentsel bir alanda yaşıyordu.",
+   "konu": "nüfus"
+  },
+  "not": "between ... and ile kurulur: 'between 1950 and 2000'. from ise to ister: 'from 1950 to 2000'; 'from 1950 and 2000' yanlıştır."
+ },
+ {
+  "id": "6|in terms of|",
+  "o": {
+   "en": "{In terms of} size, our town is small, but it has a big university.",
+   "tr": "Kasabamız büyüklük {bakımından} küçük ama büyük bir üniversitesi var.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Although the two neighbouring countries are roughly equal ---- population, one has a far larger economy, largely because it invested heavily in education and industry after independence.",
+   "a": "in terms of",
+   "d": [
+    [
+     "to",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "Komşu iki ülke nüfus {bakımından} aşağı yukarı eşit olsa da bunlardan birinin ekonomisi çok daha büyük; bunun başlıca nedeni, o ülkenin bağımsızlığın ardından eğitime ve sanayiye büyük yatırımlar yapmış olmasıdır.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|across|",
+  "o": {
+   "en": "My best friend lives just {across} the street.",
+   "tr": "En yakın arkadaşım sokağın hemen {karşı tarafında} oturuyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "For centuries, the city's main market stood directly ---- the square from the old town hall, where traders paid their weekly fees to local officials.",
+   "a": "across",
+   "d": [
+    [
+     "in",
+     null
+    ],
+    [
+     "on",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Yüzyıllar boyunca kentin ana pazarı, meydanın öbür yanında, tüccarların haftalık harçlarını yerel yetkililere ödediği eski belediye binasının tam {karşısında} yer aldı.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|thanks to|",
+  "o": {
+   "en": "{Thanks to} the new bridge, we can reach the city in ten minutes.",
+   "tr": "Yeni köprü {sayesinde} kente on dakikada ulaşabiliyoruz.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Western European economies recovered remarkably quickly after the Second World War, partly ---- American aid provided under the Marshall Plan, which helped to rebuild factories, roads and ports.",
+   "a": "thanks to",
+   "d": [
+    [
+     "as",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "Batı Avrupa ekonomileri İkinci Dünya Savaşı'ndan sonra, kısmen fabrikaların, yolların ve limanların yeniden inşasına yardım eden Marshall Planı kapsamındaki Amerikan yardımı {sayesinde} dikkat çekici bir hızla toparlandı.",
+   "konu": "tarih"
+  },
+  "not": "thanks to çoğunlukla olumlu bir sonucun nedenini bildirir ('sayesinde'). Olumsuz sonuçlarda genellikle because of ya da due to kullanılır."
+ },
+ {
+  "id": "6|throughout|",
+  "o": {
+   "en": "My aunt kept a diary {throughout} her life.",
+   "tr": "Teyzem hayatı {boyunca} günlük tuttu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- her long career, the photographer focused on the daily lives of factory workers and miners, whose experiences were largely ignored by the newspapers of the time.",
+   "a": "Throughout",
+   "d": [
+    [
+     "At",
+     null
+    ],
+    [
+     "Like",
+     null
+    ],
+    [
+     "With",
+     null
+    ],
+    [
+     "As",
+     null
+    ]
+   ],
+   "tr": "Fotoğrafçı uzun kariyeri {boyunca}, deneyimleri dönemin gazetelerince büyük ölçüde görmezden gelinen fabrika işçilerinin ve madencilerin gündelik yaşamına odaklandı.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|as a result of|",
+  "o": {
+   "en": "The road was closed for two days {as a result of} the flood.",
+   "tr": "Sel {sonucunda} yol iki gün kapalı kaldı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "The village's population fell sharply in the early twentieth century ---- the collapse of the local silk industry, which had employed most families for generations.",
+   "a": "as a result of",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Köyün nüfusu yirminci yüzyılın başlarında, kuşaklar boyunca ailelerin çoğunu geçindiren yerel ipek sanayisinin çökmesinin {sonucu olarak} hızla azaldı.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|since|",
+  "o": {
+   "en": "She has worked as a nurse {since} 2010.",
+   "tr": "2010'dan {beri} hemşire olarak çalışıyor.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "The Nobel Peace Prize has been awarded in most years ---- 1901, although no prize was given in several years, many of them during the two world wars.",
+   "a": "since",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "on",
+     null
+    ],
+    [
+     "with",
+     null
+    ]
+   ],
+   "tr": "Nobel Barış Ödülü, birçoğu iki dünya savaşı dönemine denk gelen bazı yıllarda hiç verilmemiş olsa da 1901'den {beri} çoğu yıl verildi.",
+   "konu": "siyaset"
+  },
+  "not": "since + başlangıç anı ('1901'den beri'), for + süre ('yüz yıldır'). İkisi de çoğunlukla present perfect ile kullanılır."
+ },
+ {
+  "id": "6|beyond|",
+  "o": {
+   "en": "The village is just {beyond} those hills.",
+   "tr": "Köy şu tepelerin hemen {ötesinde}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Rural poverty often has causes that lie far ---- the control of individual families, however hard they work: poor harvests, falling crop prices and long distances to the nearest markets.",
+   "a": "beyond",
+   "d": [
+    [
+     "in",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "on",
+     null
+    ]
+   ],
+   "tr": "Kırsal yoksulluğun nedenleri çoğu zaman, ne kadar çalışırlarsa çalışsınlar tek tek ailelerin denetiminin çok {ötesindedir}: kötü hasatlar, düşen ürün fiyatları ve en yakın pazarların uzaklığı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|instead of|",
+  "o": {
+   "en": "Let's walk to school {instead of} taking the bus.",
+   "tr": "Otobüse binmek {yerine} okula yürüyelim.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Town councils in several countries now encourage residents to repair old furniture and household appliances ---- throwing them away, offering free workshops where volunteers share their skills.",
+   "a": "instead of",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "such as",
+     null
+    ]
+   ],
+   "tr": "Birkaç ülkede belediyeler artık sakinleri eski mobilyalarını ve ev aletlerini atmak {yerine} onarmaya teşvik ediyor ve gönüllülerin becerilerini paylaştığı ücretsiz atölyeler düzenliyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|after|",
+  "o": {
+   "en": "My grandfather opened a small shop {after} the war.",
+   "tr": "Dedem savaştan {sonra} küçük bir dükkân açtı.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "In the United States, many soldiers who returned home ---- the Second World War were able to go to university with government grants, which greatly expanded higher education.",
+   "a": "after",
+   "d": [
+    [
+     "at",
+     null
+    ],
+    [
+     "on",
+     null
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Amerika Birleşik Devletleri'nde İkinci Dünya Savaşı'ndan {sonra} yurda dönen pek çok asker devlet bursuyla üniversiteye gidebildi; bu da yükseköğretimi büyük ölçüde genişletti.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|around|",
+  "o": {
+   "en": "{Around} fifty people came to my grandfather's birthday party.",
+   "tr": "Dedemin doğum günü partisine {yaklaşık} elli kişi geldi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Archaeologists believe that the first humans reached Australia ---- 50,000 years ago or even earlier, probably crossing the sea from South-East Asia on simple boats or rafts.",
+   "a": "around",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Arkeologlar, ilk insanların büyük olasılıkla Güneydoğu Asya'dan basit teknelerle ya da sallarla denizi aşarak Avustralya'ya {yaklaşık} 50.000 yıl önce, hatta belki daha da erken ulaştığına inanıyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|under|",
+  "o": {
+   "en": "We sat {under} a big tree and had our lunch.",
+   "tr": "Büyük bir ağacın {altında} oturup öğle yemeğimizi yedik.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Peoples living ---- the rule of large pre-modern empires often kept their own languages and customs, as imperial governments were mostly interested in collecting taxes and keeping order.",
+   "a": "under",
+   "d": [
+    [
+     "into",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "from",
+     null
+    ]
+   ],
+   "tr": "İmparatorluk yönetimleri daha çok vergi toplamak ve düzeni korumakla ilgilendiğinden, modern öncesi büyük imparatorlukların egemenliği {altında} yaşayan halklar çoğu zaman kendi dillerini ve göreneklerini korudu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|along|",
+  "o": {
+   "en": "We walked {along} the beach and collected shells.",
+   "tr": "Sahil {boyunca} yürüyüp deniz kabukları topladık.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Early industrial towns often developed ---- rivers and canals, which provided both water power for the mills and a cheap way of transporting goods.",
+   "a": "along",
+   "d": [
+    [
+     "into",
+     null
+    ],
+    [
+     "from",
+     null
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "like",
+     null
+    ]
+   ],
+   "tr": "İlk sanayi kentleri çoğu zaman, hem fabrikalara su gücü hem de malları taşımak için ucuz bir yol sağlayan nehirler ve kanallar {boyunca} gelişti.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|according to|",
+  "o": {
+   "en": "{According to} the weather report, it will snow tomorrow.",
+   "tr": "Hava durumuna {göre} yarın kar yağacak.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "---- the 1951 Refugee Convention, a refugee is a person who is outside their own country and is unable or unwilling to return there because of a well-founded fear of persecution.",
+   "a": "According to",
+   "d": [
+    [
+     "With",
+     null
+    ],
+    [
+     "From",
+     null
+    ],
+    [
+     "As",
+     null
+    ],
+    [
+     "Through",
+     null
+    ]
+   ],
+   "tr": "1951 Mülteci Sözleşmesi'ne {göre} mülteci, kendi ülkesinin dışında bulunan ve haklı nedenlere dayanan bir zulüm korkusu yüzünden oraya dönemeyen ya da dönmek istemeyen kişidir.",
+   "konu": "hukuk"
+  },
+  "not": "according to + kaynak: '-e göre'. Kendi görüşünü söylerken 'according to me' denmez; 'in my opinion' denir."
+ },
+ {
+  "id": "6|including|",
+  "o": {
+   "en": "The hotel costs ninety euros a night, {including} breakfast.",
+   "tr": "Otelin gecelik ücreti kahvaltı {dahil} doksan avro.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In some university towns, the monthly rent for a single student room, ---- heating and electricity, now takes up a large share of a typical student grant.",
+   "a": "including",
+   "d": [
+    [
+     "such as",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "Bazı üniversite kentlerinde tek kişilik bir öğrenci odasının ısınma ve elektrik {dahil} aylık kirası, artık ortalama bir öğrenci bursunun büyük bir bölümünü tutuyor.",
+   "konu": "ekonomi"
+  },
+  "not": "including toplamın içinde olanı bildirir ('dahil'). such as örnek verir; ısınma kiranın bir örneği değil, kiraya dahil olan bir kalemdir."
+ },
+ {
+  "id": "6|upon|",
+  "o": {
+   "en": "{Upon} hearing the good news, the whole class started clapping.",
+   "tr": "İyi haberi {duyunca} bütün sınıf alkışlamaya başladı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "---- arrival at Ellis Island, immigrants to the United States were examined by doctors, and those suspected of carrying infectious diseases could be refused entry.",
+   "a": "Upon",
+   "d": [
+    [
+     "Into",
+     null
+    ],
+    [
+     "As",
+     null
+    ],
+    [
+     "About",
+     null
+    ],
+    [
+     "Through",
+     null
+    ]
+   ],
+   "tr": "ABD'ye gelen göçmenler Ellis Adası'na {varınca} doktorlarca muayene edilirdi; bulaşıcı bir hastalık taşıdığından şüphelenilenlerin ülkeye girişi reddedilebilirdi.",
+   "konu": "göç"
+  },
+  "not": "upon, on'un daha resmî biçimidir: 'upon/on arrival' = 'varınca'; upon + -ing = '-ince'."
+ },
+ {
+  "id": "6|compared to/with|",
+  "o": {
+   "en": "My son is tall {compared with} other children of his age.",
+   "tr": "Oğlum yaşıtlarıyla {karşılaştırıldığında} uzun boylu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- their grandparents' generation, young adults in many countries today are far more likely to have studied at university, and in some countries they also start work with much larger student debts.",
+   "a": "Compared to",
+   "d": [
+    [
+     "From",
+     null
+    ],
+    [
+     "By",
+     null
+    ],
+    [
+     "Through",
+     null
+    ],
+    [
+     "As",
+     null
+    ]
+   ],
+   "tr": "Pek çok ülkede bugünün genç yetişkinlerinin, büyükanne ve büyükbabalarının kuşağıyla {karşılaştırıldığında} üniversite okumuş olma olasılığı çok daha yüksek; bazı ülkelerde ise bu gençler çalışma hayatına çok daha büyük öğrenim kredisi borçlarıyla başlıyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|by means of|",
+  "o": {
+   "en": "Long ago, some people sent messages {by means of} smoke signals.",
+   "tr": "Eskiden bazı insanlar duman işaretleri {aracılığıyla} haber gönderirdi.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Some societies without writing kept records of taxes and harvests ---- knotted cords, as the Inca of South America did with their khipu.",
+   "a": "by means of",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "about",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Yazısı olmayan bazı toplumlar, Güney Amerika'daki İnkaların kipu ile yaptığı gibi, vergi ve hasat kayıtlarını düğümlü ipler {aracılığıyla} tutuyordu.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|following|",
+  "o": {
+   "en": "{Following} the ceremony, all the guests had lunch in the garden.",
+   "tr": "Törenin {ardından} bütün konuklar bahçede öğle yemeği yedi.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Studies of urban housing suggest that many young families move out of the city centre ---- the birth of their second child, as they need more space than a small flat can offer.",
+   "a": "following",
+   "d": [
+    [
+     "about",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "such as",
+     null
+    ],
+    [
+     "through",
+     null
+    ]
+   ],
+   "tr": "Kentsel konut üzerine yapılan araştırmalar, pek çok genç ailenin küçük bir dairenin sunabileceğinden daha fazla alana ihtiyaç duyduğu için ikinci çocuğunun doğumunun {ardından} kent merkezinden taşındığını gösteriyor.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|regardless of|",
+  "o": {
+   "en": "Everyone can join the club, {regardless of} age.",
+   "tr": "Yaşa {bakılmaksızın} herkes kulübe katılabilir.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "A fair school system, in the view of many educators, should give every child access to good teachers ---- the income or social position of their parents.",
+   "a": "regardless of",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "such as",
+     null
+    ]
+   ],
+   "tr": "Pek çok eğitimciye göre adil bir okul sistemi, ana babalarının gelirine ya da toplumsal konumuna {bakılmaksızın} her çocuğun iyi öğretmenlere erişmesini sağlamalıdır.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|regarding|",
+  "o": {
+   "en": "I received a letter {regarding} my tax payments.",
+   "tr": "Vergi ödemelerimle {ilgili} bir mektup aldım.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "The university has published a short guide for international students ---- visa rules, health insurance and opening a bank account, three areas that many new arrivals find confusing.",
+   "a": "regarding",
+   "d": [
+    [
+     "into",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "Üniversite, uluslararası öğrenciler için vize kuralları, sağlık sigortası ve banka hesabı açmayla {ilgili} kısa bir rehber yayımladı; yeni gelenlerin pek çoğu bu üç konuyu karmaşık buluyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|along with|",
+  "o": {
+   "en": "My cousin came to the party {along with} his two sisters.",
+   "tr": "Kuzenim partiye iki kız kardeşiyle {birlikte} geldi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- their regular wages, factory workers in some nineteenth-century company towns received housing, schooling for their children and medical care from their employers.",
+   "a": "Along with",
+   "d": [
+    [
+     "By",
+     null
+    ],
+    [
+     "Into",
+     null
+    ],
+    [
+     "About",
+     null
+    ],
+    [
+     "Such as",
+     null
+    ]
+   ],
+   "tr": "Şirketlerin kurduğu bazı on dokuzuncu yüzyıl kasabalarında fabrika işçileri, işverenlerinden düzenli ücretleriyle {birlikte} konut, çocukları için okul ve sağlık hizmeti de alıyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|until|",
+  "o": {
+   "en": "The shop is open {until} nine in the evening.",
+   "tr": "Dükkân akşam dokuza {kadar} açık.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Towns in Britain kept their own local time, set by the position of the sun, ---- the spread of the railways in the 1840s, which created the need for a single national time.",
+   "a": "until",
+   "d": [
+    [
+     "on",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "Britanya'daki kasabalar, tek bir ulusal saate ihtiyaç doğuran demiryollarının 1840'larda yayılmasına {kadar} güneşin konumuna göre belirlenen kendi yerel saatlerini kullandı.",
+   "konu": "tarih"
+  },
+  "not": "until bir durumun ne zamana kadar sürdüğünü bildirir: 'dokuza kadar açık'. by ise bir işin en geç ne zaman biteceğini: 'by Friday' = en geç cuma."
+ },
+ {
+  "id": "6|as opposed to|",
+  "o": {
+   "en": "City life is fast, {as opposed to} the slow pace of the village.",
+   "tr": "Köyün ağır temposunun {aksine} kentte yaşam hızlıdır.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "In Germany, more than half of all households rent their homes ---- owning them, a pattern that often surprises visitors from countries where buying a house is considered a sign of success.",
+   "a": "as opposed to",
+   "d": [
+    [
+     "such as",
+     null
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "with",
+     null
+    ]
+   ],
+   "tr": "Almanya'da hanelerin yarısından fazlası evlerinin sahibi {değil}, kiracısıdır; bu durum, ev sahibi olmanın başarı göstergesi sayıldığı ülkelerden gelen ziyaretçileri çoğu zaman şaşırtır.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|in addition to|",
+  "o": {
+   "en": "{In addition to} her full-time job, she volunteers at a hospital.",
+   "tr": "Tam zamanlı işine {ek olarak} bir hastanede gönüllü olarak çalışıyor.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Many children in multilingual regions learn a third language at school ---- the two they already speak at home, which some researchers believe can sharpen their attention and memory.",
+   "a": "in addition to",
+   "d": [
+    [
+     "from",
+     null
+    ],
+    [
+     "to",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "such as",
+     null
+    ]
+   ],
+   "tr": "Çok dilli bölgelerdeki pek çok çocuk, evde zaten konuştuğu iki dile {ek olarak} okulda üçüncü bir dil öğreniyor; bazı araştırmacılar bunun dikkati ve belleği güçlendirebileceğine inanıyor.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|in contrast to/with|",
+  "o": {
+   "en": "{In contrast to} her quiet brother, Maria loves talking to strangers.",
+   "tr": "Sessiz erkek kardeşinin {aksine} Maria yabancılarla konuşmaya bayılır.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "---- most European capitals, which grew slowly over many centuries, Brasília was planned and built in just a few years during the late 1950s.",
+   "a": "In contrast to",
+   "d": [
+    [
+     "As",
+     null
+    ],
+    [
+     "Such as",
+     null
+    ],
+    [
+     "From",
+     null
+    ],
+    [
+     "By",
+     null
+    ]
+   ],
+   "tr": "Yüzyıllar içinde yavaş yavaş büyüyen Avrupa başkentlerinin çoğunun {aksine} Brasília, 1950'lerin sonunda yalnızca birkaç yılda planlanıp inşa edildi.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|behind|",
+  "o": {
+   "en": "The bus stop is {behind} the old church.",
+   "tr": "Otobüs durağı eski kilisenin {arkasında}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Poor families in many nineteenth-century cities often lived in crowded courtyards ---- the main streets, where wealthier residents and visitors rarely saw them.",
+   "a": "behind",
+   "d": [
+    [
+     "through",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda pek çok kentte yoksul aileler çoğu zaman ana caddelerin {arkasındaki}, varlıklı sakinlerin ve ziyaretçilerin pek görmediği kalabalık avlularda yaşardı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|with the aim of|",
+  "o": {
+   "en": "They saved money every month {with the aim of} buying a house.",
+   "tr": "Bir ev satın almak {amacıyla} her ay para biriktirdiler.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "In 1957, six Western European countries signed the Treaty of Rome ---- creating a common market in which goods, workers and capital could move freely between them.",
+   "a": "with the aim of",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "such as",
+     null
+    ]
+   ],
+   "tr": "1957'de altı Batı Avrupa ülkesi, malların, işçilerin ve sermayenin aralarında serbestçe dolaşabileceği ortak bir pazar kurmak {amacıyla} Roma Antlaşması'nı imzaladı.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|in comparison with/to|",
+  "o": {
+   "en": "My grandmother's childhood was hard {in comparison with} mine.",
+   "tr": "Büyükannemin çocukluğu benimkiyle {karşılaştırıldığında} zordu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Care workers in many countries are still poorly paid ---- staff in other sectors that require similar levels of training and responsibility, which makes it hard to attract new workers.",
+   "a": "in comparison with",
+   "d": [
+    [
+     "as",
+     null
+    ],
+    [
+     "from",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "into",
+     null
+    ]
+   ],
+   "tr": "Pek çok ülkede bakım çalışanları, benzer düzeyde eğitim ve sorumluluk gerektiren diğer sektörlerdeki çalışanlarla {karşılaştırıldığında} hâlâ düşük ücret alıyor; bu da yeni çalışan bulmayı zorlaştırıyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|in accordance with|",
+  "o": {
+   "en": "The old man was buried {in accordance with} his last wishes.",
+   "tr": "Yaşlı adam son isteklerine {uygun olarak} toprağa verildi.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In Greece, Italy and several other countries, objects of archaeological value found by farmers or builders must be handed over to the state ---- national heritage laws, which treat such finds as public property.",
+   "a": "in accordance with",
+   "d": [
+    [
+     "from",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "such as",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "Yunanistan, İtalya ve başka birkaç ülkede, çiftçilerin ya da inşaat işçilerinin bulduğu arkeolojik değeri olan nesnelerin, bu tür buluntuları kamu malı sayan ulusal kültür mirası yasalarına {uygun olarak} devlete teslim edilmesi gerekir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|on the basis of|",
+  "o": {
+   "en": "The bank decided to lend us money {on the basis of} our income.",
+   "tr": "Banka, gelirimizi {esas alarak} bize kredi vermeye karar verdi.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "In a fair legal system, judges are expected to decide cases ---- the evidence presented in court, not on rumours, personal opinions or what newspapers have reported.",
+   "a": "on the basis of",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "as",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Adil bir hukuk düzeninde yargıçların davalara söylentilere, kişisel görüşlere ya da gazetelerin yazdıklarına göre değil, mahkemede sunulan kanıtlar {temelinde} karar vermesi beklenir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|unlike|",
+  "o": {
+   "en": "{Unlike} most of my friends, I don't use social media.",
+   "tr": "Arkadaşlarımın çoğunun {aksine} sosyal medya kullanmıyorum.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "---- the young of most other mammals, human children depend on their parents for many years after birth, a fact that some anthropologists link to the development of complex family and social bonds.",
+   "a": "Unlike",
+   "d": [
+    [
+     "As",
+     null
+    ],
+    [
+     "Such as",
+     null
+    ],
+    [
+     "With",
+     null
+    ],
+    [
+     "From",
+     null
+    ]
+   ],
+   "tr": "Diğer memeli yavrularının çoğunun {aksine} insan yavrusu doğumdan sonra uzun yıllar ana babasına bağımlı kalır; bazı antropologlar bu durumu karmaşık aile ve toplumsal bağların gelişmesiyle ilişkilendirir.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|up|",
+  "o": {
+   "en": "We walked slowly {up} the hill to the old castle.",
+   "tr": "Yokuş {yukarı} yavaş yavaş yürüyüp eski kaleye çıktık.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Elderly residents of many hillside towns in southern Europe find it increasingly hard to climb ---- the steep stone stairs that lead to their homes in the old quarter.",
+   "a": "up",
+   "d": [
+    [
+     "into",
+     null
+    ],
+    [
+     "from",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "Güney Avrupa'daki pek çok yamaç kasabasında yaşlı sakinler, eski mahalledeki evlerine giden dik taş merdivenlerden {yukarı} çıkmakta giderek daha çok zorlanıyor.",
+   "konu": "kent"
+  },
+  "not": ""
+ }
+]

@@ -365,9 +365,9 @@
  {
   "id": "2|revolutionise|",
   "o": {
-   "en": "The internet has {revolutionised} the way people shop and communicate.",
-   "tr": "İnternet, insanların alışveriş yapma ve iletişim kurma biçimini {kökten değiştirdi}.",
-   "konu": "medya"
+   "en": "Washing machines {revolutionised} housework, saving families many hours of hard work every week.",
+   "tr": "Çamaşır makineleri ev işlerinde {devrim yarattı}; aileleri her hafta saatler süren ağır bir emekten kurtardı.",
+   "konu": "toplum"
   },
   "s": {
    "en": "The spread of cheap railway travel in nineteenth-century Britain ---- leisure, allowing many working-class families to visit the seaside for the first time and creating a new holiday industry.",
@@ -530,9 +530,9 @@
  {
   "id": "2|destroy|",
   "o": {
-   "en": "The fire {destroyed} most of the old wooden houses in the village.",
-   "tr": "Yangın köydeki eski ahşap evlerin çoğunu {yok etti}.",
-   "konu": "kent"
+   "en": "The storm {destroyed} many fishing boats in the harbour.",
+   "tr": "Fırtına limandaki pek çok balıkçı teknesini {tahrip etti}.",
+   "konu": "coğrafya"
   },
   "s": {
    "en": "Critics of the plan argued that building a motorway through the valley would ---- archaeological sites that had survived undisturbed for more than two thousand years.",
@@ -860,8 +860,8 @@
  {
   "id": "2|go|",
   "o": {
-   "en": "Every summer, we {go} to my grandparents' village by the sea.",
-   "tr": "Her yaz, dedemle ninemin deniz kıyısındaki köyüne {gideriz}.",
+   "en": "My little sister {goes} to a dance class twice a week.",
+   "tr": "Küçük kız kardeşim haftada iki kez dans kursuna {gidiyor}.",
    "konu": "toplum"
   },
   "s": {
@@ -1322,9 +1322,9 @@
  {
   "id": "2|obey|",
   "o": {
-   "en": "Children usually {obey} their parents, but teenagers often argue with them.",
-   "tr": "Çocuklar genellikle anne babalarına {itaat eder}, ama ergenler sık sık onlarla tartışır.",
-   "konu": "toplum"
+   "en": "In the past, children were expected to {obey} their teachers without asking questions.",
+   "tr": "Eskiden çocukların öğretmenlerine soru sormadan {itaat etmesi} beklenirdi.",
+   "konu": "eğitim"
   },
   "s": {
    "en": "In a well-known series of experiments in the 1960s, a surprising number of participants ---- the instructions of an authority figure even when they believed they were causing pain to another person.",

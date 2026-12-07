@@ -926,9 +926,9 @@
  {
   "id": "2|ascertain|",
   "o": {
-   "en": "Teachers gave a short test to {ascertain} each student's level.",
-   "tr": "Öğretmenler her öğrencinin seviyesini {kesin olarak belirlemek} için kısa bir sınav yaptı.",
-   "konu": "eğitim"
+   "en": "Doctors ran several tests to {ascertain} the cause of her illness.",
+   "tr": "Doktorlar hastalığının nedenini {kesin olarak belirlemek} için birkaç test yaptı.",
+   "konu": "toplum"
   },
   "s": {
    "en": "Because many medieval documents carry no date, historians often have to examine the handwriting, ink and paper carefully in order to ---- when and where a particular text was produced.",

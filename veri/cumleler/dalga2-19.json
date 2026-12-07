@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "2|consist|",
+  "o": {
+   "en": "A football team on the field {consists} of eleven players.",
+   "tr": "Sahadaki bir futbol takımı on bir oyuncudan {oluşur}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "The United Nations Security Council ---- of fifteen members, five of which are permanent and have the power to veto its decisions, while the other ten are elected for two-year terms.",
+   "a": "consists",
+   "d": [
+    [
+     "emerges",
+     "2|emerge|"
+    ],
+    [
+     "agrees",
+     "2|agree|"
+    ],
+    [
+     "reports",
+     "2|report|"
+    ],
+    [
+     "explores",
+     "2|explore|"
+    ]
+   ],
+   "tr": "Birleşmiş Milletler Güvenlik Konseyi on beş üyeden {oluşur}; bunlardan veto yetkisine sahip beşi daimî üyedir, diğer onu ise iki yıllık dönemler için seçilir.",
+   "konu": "siyaset"
+  },
+  "not": "consist of edilgen kullanılmaz: 'is consisted of' yanlıştır. Aynı anlamda edilgen biçim: be composed of."
+ },
+ {
+  "id": "2|report|",
+  "o": {
+   "en": "Please {report} any broken lights to the building manager.",
+   "tr": "Lütfen bozuk lambaları bina yöneticisine {bildirin}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "In health surveys, many people ---- eating more fruit and vegetables than they actually do, so researchers often compare their answers with shopping records or other data.",
+   "a": "report",
+   "d": [
+    [
+     "stop",
+     "2|stop|"
+    ],
+    [
+     "abandon",
+     "2|abandon|"
+    ],
+    [
+     "explore",
+     "2|explore|"
+    ],
+    [
+     "test",
+     "2|test|"
+    ]
+   ],
+   "tr": "Sağlık anketlerinde pek çok kişi gerçekte yediğinden daha fazla meyve ve sebze yediğini {bildirir}; bu yüzden araştırmacılar verilen yanıtları çoğu zaman alışveriş kayıtlarıyla ya da başka verilerle karşılaştırır.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|test|",
+  "o": {
+   "en": "Before the trip, we {tested} the old car on a long drive.",
+   "tr": "Yolculuktan önce eski arabayı uzun bir sürüşte {test ettik}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Because economists cannot easily ---- their theories about whole national economies in a laboratory, they often rely on 'natural experiments', such as comparing neighbouring regions that adopted different policies.",
+   "a": "test",
+   "d": [
+    [
+     "abandon",
+     "2|abandon|"
+    ],
+    [
+     "report",
+     "2|report|"
+    ],
+    [
+     "fulfil",
+     "2|fulfil|"
+    ],
+    [
+     "destroy",
+     "2|destroy|"
+    ]
+   ],
+   "tr": "İktisatçılar ulusal ekonomilerin bütününe ilişkin kuramlarını laboratuvarda kolayca {test edemedikleri} için çoğu zaman 'doğal deneylere' başvurur; örneğin farklı politikalar uygulayan komşu bölgeleri karşılaştırırlar.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|cure|",
+  "o": {
+   "en": "This medicine can't {cure} a cold, but it helps with the pain.",
+   "tr": "Bu ilaç soğuk algınlığını {iyileştiremez} ama ağrıya iyi gelir.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In medieval England and France, many people believed that the touch of a king could ---- a disease known as scrofula, so large crowds gathered to be touched by the monarch.",
+   "a": "cure",
+   "d": [
+    [
+     "report",
+     "2|report|"
+    ],
+    [
+     "test",
+     "2|test|"
+    ],
+    [
+     "induce",
+     "2|induce|"
+    ],
+    [
+     "fulfil",
+     "2|fulfil|"
+    ]
+   ],
+   "tr": "Orta Çağ İngiltere'sinde ve Fransa'sında pek çok kişi, kralın dokunuşunun sıraca denen hastalığı {iyileştirebileceğine} inanırdı; bu yüzden hükümdarın kendilerine dokunması için büyük kalabalıklar toplanırdı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|infect|",
+  "o": {
+   "en": "If you have flu, stay at home so that you don't {infect} your colleagues.",
+   "tr": "Grip olduysan iş arkadaşlarını {enfekte etmemek} için evde kal.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Since carriers of the disease could ---- others for several days before showing any symptoms themselves, health officials found it very difficult to trace and isolate everyone who was spreading it.",
+   "a": "infect",
+   "d": [
+    [
+     "cure",
+     "2|cure|"
+    ],
+    [
+     "test",
+     "2|test|"
+    ],
+    [
+     "report",
+     "2|report|"
+    ],
+    [
+     "destroy",
+     "2|destroy|"
+    ]
+   ],
+   "tr": "Hastalığı taşıyanlar, henüz hiçbir belirti göstermeden birkaç gün boyunca başkalarını {enfekte edebildiği} için sağlık yetkilileri, hastalığı yayan herkesin izini sürüp onları tecrit etmekte çok zorlandı.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|vary|",
+  "o": {
+   "en": "The weather here {varies} a lot, so always carry an umbrella.",
+   "tr": "Burada hava çok {değişir}, o yüzden yanında hep şemsiye taşı.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Wages for the same job can ---- considerably within a single country, as employers in large cities usually have to pay more to cover workers' higher living costs.",
+   "a": "vary",
+   "d": [
+    [
+     "react",
+     "2|react|"
+    ],
+    [
+     "emerge",
+     "2|emerge|"
+    ],
+    [
+     "combine",
+     "2|combine|"
+    ],
+    [
+     "stop",
+     "2|stop|"
+    ]
+   ],
+   "tr": "Büyük kentlerdeki işverenler, çalışanlarının daha yüksek yaşam maliyetini karşılamak için genellikle daha fazla ödemek zorunda olduğundan aynı işin ücreti tek bir ülke içinde bile önemli ölçüde {farklılık gösterebilir}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|combine|",
+  "o": {
+   "en": "Our school {combined} two small classes into one big class.",
+   "tr": "Okulumuz iki küçük sınıfı tek bir büyük sınıfta {birleştirdi}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Apprenticeship schemes in several European countries ---- part-time study at a vocational school and paid work at a company, so that young people gain both theoretical knowledge and hands-on experience.",
+   "a": "combine",
+   "d": [
+    [
+     "damage",
+     "2|damage|"
+    ],
+    [
+     "enjoy",
+     "2|enjoy|"
+    ],
+    [
+     "stop",
+     "2|stop|"
+    ],
+    [
+     "survive",
+     "2|survive|"
+    ]
+   ],
+   "tr": "Avrupa'nın birkaç ülkesindeki çıraklık programları, meslek okulunda yarı zamanlı eğitimle bir şirkette ücretli çalışmayı {birleştirir}; böylece gençler hem kuramsal bilgi hem de uygulamalı deneyim kazanır.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|react|",
+  "o": {
+   "en": "When I told my parents the news, they {reacted} very calmly.",
+   "tr": "Haberi anne babama verdiğimde çok sakin bir {tepki verdiler}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In experiments on fairness, many participants ---- angrily when offered only a small share of a sum of money, often rejecting the offer even though this meant receiving nothing at all.",
+   "a": "reacted",
+   "d": [
+    [
+     "slept",
+     "2|sleep|"
+    ],
+    [
+     "combined",
+     "2|combine|"
+    ],
+    [
+     "survived",
+     "2|survive|"
+    ],
+    [
+     "varied",
+     "2|vary|"
+    ]
+   ],
+   "tr": "Hakkaniyet duygusunu inceleyen deneylerde katılımcıların pek çoğu, bir miktar paranın yalnızca küçük bir kısmı teklif edildiğinde öfkeyle {tepki verdi} ve hiç para alamayacak olsalar bile çoğu zaman teklifi reddetti.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|enjoy|",
+  "o": {
+   "en": "My grandfather {enjoys} reading the newspaper in the garden.",
+   "tr": "Dedem bahçede gazete okumaktan {keyif alır}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many retired people say they ---- the freedom to spend their days as they wish, although some miss the sense of purpose and daily contact with colleagues that their jobs once provided.",
+   "a": "enjoy",
+   "d": [
+    [
+     "represent",
+     "2|represent|"
+    ],
+    [
+     "survive",
+     "2|survive|"
+    ],
+    [
+     "damage",
+     "2|damage|"
+    ],
+    [
+     "induce",
+     "2|induce|"
+    ]
+   ],
+   "tr": "Pek çok emekli, günlerini dilediği gibi geçirme özgürlüğünden {keyif aldığını} söylüyor; yine de bazıları, bir zamanlar işlerinin sağladığı amaç duygusunu ve iş arkadaşlarıyla her gün kurdukları teması özlüyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|represent|",
+  "o": {
+   "en": "Two students will {represent} our school in the national quiz.",
+   "tr": "Ulusal bilgi yarışmasında okulumuzu iki öğrenci {temsil edecek}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Where parliament is elected by district, each member is expected to ---- the people of one area, raising their concerns in debates even when these differ from the party line.",
+   "a": "represent",
+   "d": [
+    [
+     "investigate",
+     "2|investigate|"
+    ],
+    [
+     "witness",
+     "2|witness|"
+    ],
+    [
+     "measure",
+     "2|measure|"
+    ],
+    [
+     "collect",
+     "2|collect|"
+    ]
+   ],
+   "tr": "Parlamentonun seçim bölgelerine göre seçildiği yerlerde her milletvekilinden belli bir bölgenin halkını {temsil etmesi} ve bu halkın kaygılarını, partisinin çizgisinden farklı olsa bile tartışmalarda dile getirmesi beklenir.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|sleep|",
+  "o": {
+   "en": "On holiday, I {slept} until ten every morning.",
+   "tr": "Tatilde her sabah saat ona kadar {uyudum}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Some historians argue that before electric lighting became common, many Europeans ---- in two separate stages each night, waking for an hour or so in between to talk, think or tend the fire.",
+   "a": "slept",
+   "d": [
+    [
+     "survived",
+     "2|survive|"
+    ],
+    [
+     "benefited",
+     "2|benefit|"
+    ],
+    [
+     "remembered",
+     "2|remember|"
+    ],
+    [
+     "chose",
+     "2|choose|"
+    ]
+   ],
+   "tr": "Bazı tarihçilere göre elektrikli aydınlatma yaygınlaşmadan önce pek çok Avrupalı geceleri iki ayrı parça hâlinde {uyurdu}; arada bir saat kadar uyanıp sohbet eder, düşünür ya da ateşle ilgilenirdi.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|measure|",
+  "o": {
+   "en": "We {measured} the window before buying new curtains.",
+   "tr": "Yeni perde almadan önce pencereyi {ölçtük}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Gross domestic product, which ---- the total value of goods and services that a country produces in a year, is often criticised for saying little about how that wealth is shared.",
+   "a": "measures",
+   "d": [
+    [
+     "collects",
+     "2|collect|"
+    ],
+    [
+     "investigates",
+     "2|investigate|"
+    ],
+    [
+     "witnesses",
+     "2|witness|"
+    ],
+    [
+     "preserves",
+     "2|preserve|"
+    ]
+   ],
+   "tr": "Bir ülkenin bir yılda ürettiği mal ve hizmetlerin toplam değerini {ölçen} gayrisafi yurt içi hasıla, bu zenginliğin nasıl paylaşıldığı hakkında pek az şey söylediği için sık sık eleştirilir.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|collect|",
+  "o": {
+   "en": "Every Sunday, the children {collect} rubbish from the beach.",
+   "tr": "Çocuklar her pazar sahildeki çöpleri {topluyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "In the early twentieth century, folklorists travelled from village to village to ---- traditional songs and stories, fearing that they would disappear with the older generation.",
+   "a": "collect",
+   "d": [
+    [
+     "ignore",
+     "2|ignore|"
+    ],
+    [
+     "measure",
+     "2|measure|"
+    ],
+    [
+     "remove",
+     "2|remove|"
+    ],
+    [
+     "damage",
+     "2|damage|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın başlarında halk bilimciler, geleneksel şarkıların ve hikâyelerin yaşlı kuşakla birlikte yok olacağından korkarak bunları {toplamak} için köy köy dolaştı.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|investigate|",
+  "o": {
+   "en": "Scientists are {investigating} why bees are disappearing from the area.",
+   "tr": "Bilim insanları arıların bölgeden neden kaybolduğunu {araştırıyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "After several workers at a textile factory fell ill, inspectors were sent to ---- the conditions there, and their report led to stricter rules on ventilation and protective clothing.",
+   "a": "investigate",
+   "d": [
+    [
+     "ignore",
+     "2|ignore|"
+    ],
+    [
+     "preserve",
+     "2|preserve|"
+    ],
+    [
+     "represent",
+     "2|represent|"
+    ],
+    [
+     "collect",
+     "2|collect|"
+    ]
+   ],
+   "tr": "Bir dokuma fabrikasında birkaç işçi hastalanınca oradaki koşulları {araştırmak} üzere müfettişler gönderildi; müfettişlerin raporu, havalandırma ve koruyucu giysi konusunda daha sıkı kurallar getirilmesine yol açtı.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|witness|",
+  "o": {
+   "en": "She {witnessed} a robbery at the bank and told the police everything.",
+   "tr": "Bankada bir soyguna {tanık oldu} ve polise her şeyi anlattı.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "Many people who ---- the first Moon landing on live television in 1969 can still describe exactly where they were and whom they were with at the time.",
+   "a": "witnessed",
+   "d": [
+    [
+     "investigated",
+     "2|investigate|"
+    ],
+    [
+     "measured",
+     "2|measure|"
+    ],
+    [
+     "preserved",
+     "2|preserve|"
+    ],
+    [
+     "removed",
+     "2|remove|"
+    ]
+   ],
+   "tr": "1969'da ilk Ay'a inişe canlı yayında {tanık olan} pek çok kişi, o sırada tam olarak nerede ve kiminle olduğunu hâlâ anlatabiliyor.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|benefit|",
+  "o": {
+   "en": "The new park will {benefit} everyone in the neighbourhood.",
+   "tr": "Yeni park mahalledeki herkese {fayda sağlayacak}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Bringing electricity to rural villages can ---- schoolchildren in particular, since good lighting allows them to read and do their homework after dark.",
+   "a": "benefit",
+   "d": [
+    [
+     "attract",
+     "2|attract|"
+    ],
+    [
+     "ignore",
+     "2|ignore|"
+    ],
+    [
+     "remove",
+     "2|remove|"
+    ],
+    [
+     "preserve",
+     "2|preserve|"
+    ]
+   ],
+   "tr": "İyi bir aydınlatma, okul çocuklarının hava karardıktan sonra da kitap okuyup ödev yapabilmesini sağladığı için köylere elektrik götürmek özellikle onlara {fayda sağlayabilir}.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|preserve|",
+  "o": {
+   "en": "She wants to {preserve} her independence, so she lives alone.",
+   "tr": "Bağımsızlığını {korumak} istediği için yalnız yaşıyor.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Museums keep their storage rooms at a steady temperature and humidity in order to ---- old photographs and textiles, which would otherwise slowly fall apart.",
+   "a": "preserve",
+   "d": [
+    [
+     "remove",
+     "2|remove|"
+    ],
+    [
+     "obtain",
+     "2|obtain|"
+    ],
+    [
+     "attract",
+     "2|attract|"
+    ],
+    [
+     "demonstrate",
+     "2|demonstrate|"
+    ]
+   ],
+   "tr": "Müzeler, eski fotoğrafları ve dokumaları {korumak} için depolarını sabit bir sıcaklık ve nem düzeyinde tutar; aksi hâlde bunlar zamanla bozulup dağılırdı.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|mix|",
+  "o": {
+   "en": "{Mix} the flour and the eggs in a large bowl.",
+   "tr": "Unu ve yumurtaları büyük bir kapta {karıştırın}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In the 1960s, musicians in several countries began to ---- traditional folk melodies and the sound of electric guitars, creating new styles that appealed to young audiences in cities and villages alike.",
+   "a": "mix",
+   "d": [
+    [
+     "ignore",
+     "2|ignore|"
+    ],
+    [
+     "remove",
+     "2|remove|"
+    ],
+    [
+     "clarify",
+     "2|clarify|"
+    ],
+    [
+     "attract",
+     "2|attract|"
+    ]
+   ],
+   "tr": "1960'larda birkaç ülkedeki müzisyenler geleneksel halk ezgileriyle elektro gitar sesini {karıştırmaya} başladı ve hem kentlerde hem köylerde genç dinleyicilere hitap eden yeni tarzlar yarattı.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|attract|",
+  "o": {
+   "en": "The new shopping centre {attracts} thousands of visitors every weekend.",
+   "tr": "Yeni alışveriş merkezi her hafta sonu binlerce ziyaretçi {çekiyor}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Cities that host major sporting events often hope to ---- foreign tourists and investors, but the stadiums built for such events are sometimes left almost empty once the games are over.",
+   "a": "attract",
+   "d": [
+    [
+     "ignore",
+     "2|ignore|"
+    ],
+    [
+     "remove",
+     "2|remove|"
+    ],
+    [
+     "clarify",
+     "2|clarify|"
+    ],
+    [
+     "demonstrate",
+     "2|demonstrate|"
+    ]
+   ],
+   "tr": "Büyük spor etkinliklerine ev sahipliği yapan kentler çoğu zaman yabancı turist ve yatırımcı {çekmeyi} umar; ancak bu etkinlikler için yapılan stadyumlar, oyunlar bittikten sonra kimi zaman neredeyse boş kalır.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|plant|",
+  "o": {
+   "en": "Every spring, my father {plants} flowers in front of our house.",
+   "tr": "Babam her bahar evimizin önüne çiçek {diker}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In an effort to slow the spread of the desert, several African countries south of the Sahara have ---- millions of trees across a wide belt of land, although many young trees have not survived.",
+   "a": "planted",
+   "d": [
+    [
+     "removed",
+     "2|remove|"
+    ],
+    [
+     "exploited",
+     "2|exploit|"
+    ],
+    [
+     "ignored",
+     "2|ignore|"
+    ],
+    [
+     "eliminated",
+     "2|eliminate|"
+    ]
+   ],
+   "tr": "Çölün ilerleyişini yavaşlatmak amacıyla Sahra'nın güneyindeki birkaç Afrika ülkesi geniş bir kuşak boyunca milyonlarca ağaç {dikti}; ancak fidanların pek çoğu tutmadı.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|remind of|",
+  "o": {
+   "en": "This song always {reminds} me {of} my first year at university.",
+   "tr": "Bu şarkı bana hep üniversitedeki ilk yılımı {hatırlatır}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Walking through the old port district, visitors are constantly ---- the city's past as a centre of trade by the huge stone warehouses that once stored grain, cotton and spices.",
+   "a": "reminded of",
+   "d": [
+    [
+     "supplied with",
+     "3|supply with|"
+    ],
+    [
+     "looked into",
+     "3|look into|"
+    ],
+    [
+     "counted on",
+     "3|count on|"
+    ],
+    [
+     "complied with",
+     "3|comply with|"
+    ]
+   ],
+   "tr": "Eski liman semtinde dolaşan ziyaretçilere, bir zamanlar tahıl, pamuk ve baharat depolanan devasa taş ambarlar, kentin bir ticaret merkezi olarak geçmişini sürekli {hatırlatır}.",
+   "konu": "kent"
+  },
+  "not": "Çağrışım ya da benzerlik yoluyla anımsatmada (bu şarkı bana çocukluğumu hatırlatıyor) remind sb of kullanılır; about daha çok unutulmaması gereken iş içindir."
+ },
+ {
+  "id": "3|remind about|",
+  "o": {
+   "en": "Can you {remind} me {about} the dentist appointment tomorrow?",
+   "tr": "Yarınki diş randevusunu bana {hatırlatır mısın}?",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "According to several experiments in behavioural economics, citizens who are ---- an approaching deadline by a short text message are noticeably more likely to pay their local taxes on time.",
+   "a": "reminded about",
+   "d": [
+    [
+     "supplied with",
+     "3|supply with|"
+    ],
+    [
+     "counted on",
+     "3|count on|"
+    ],
+    [
+     "stuck to",
+     "3|stick to|"
+    ],
+    [
+     "abided by",
+     "3|abide by|"
+    ]
+   ],
+   "tr": "Davranışsal iktisat alanında yapılan birkaç deneye göre yaklaşan son ödeme tarihi kendilerine kısa mesajla {hatırlatılan} vatandaşların yerel vergilerini zamanında ödeme olasılığı belirgin biçimde daha yüksek.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|provide with|",
+  "o": {
+   "en": "The hotel {provided} us {with} clean towels every day.",
+   "tr": "Otel bize her gün temiz havlu {sağlıyordu}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "For over seventy years, pregnant women in Finland have been ---- a box of baby clothes and basic supplies by the state, and the empty box can even be used as the baby's first bed.",
+   "a": "provided with",
+   "d": [
+    [
+     "linked to",
+     "3|link to|"
+    ],
+    [
+     "turned into",
+     "3|turn into|"
+    ],
+    [
+     "considered as",
+     "3|consider as|"
+    ],
+    [
+     "thought about",
+     "3|think about|"
+    ]
+   ],
+   "tr": "Finlandiya'da yetmiş yılı aşkın süredir hamile kadınlara devlet tarafından bebek giysileri ve temel ihtiyaç malzemeleriyle dolu bir kutu {sağlanıyor}; boşalan kutu bebeğin ilk yatağı olarak bile kullanılabiliyor.",
+   "konu": "toplum"
+  },
+  "not": "provide sb with sth = provide sth for/to sb: 'birine bir şey sağlamak'. provide for sb ise 'birinin geçimini sağlamak' demektir."
+ },
+ {
+  "id": "3|provide for|",
+  "o": {
+   "en": "My father worked two jobs to {provide for} our family.",
+   "tr": "Babam ailemizin {geçimini sağlamak} için iki işte çalıştı.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "As farms were divided among more and more children over the generations, many plots became too small to ---- a family, which pushed many young people to seek work in factories or abroad.",
+   "a": "provide for",
+   "d": [
+    [
+     "count on",
+     "3|count on|"
+    ],
+    [
+     "stick to",
+     "3|stick to|"
+    ],
+    [
+     "rest on",
+     "3|rest on|"
+    ],
+    [
+     "trust in",
+     "3|trust in|"
+    ]
+   ],
+   "tr": "Kuşaklar boyunca çiftlikler giderek daha çok çocuk arasında bölündükçe pek çok tarla bir ailenin {geçimini sağlayamayacak} kadar küçüldü; bu da birçok genci fabrikalarda ya da yurt dışında iş aramaya itti.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|supply with|",
+  "o": {
+   "en": "This company {supplies} schools {with} computers and printers.",
+   "tr": "Bu şirket okullara bilgisayar ve yazıcı {tedarik ediyor}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Ancient Rome was ---- much of its grain by ships from Egypt and North Africa, since the farmland around the city could not feed its enormous population.",
+   "a": "supplied with",
+   "d": [
+    [
+     "reminded about",
+     "3|remind about|"
+    ],
+    [
+     "counted on",
+     "3|count on|"
+    ],
+    [
+     "stuck to",
+     "3|stick to|"
+    ],
+    [
+     "trusted in",
+     "3|trust in|"
+    ]
+   ],
+   "tr": "Kentin çevresindeki tarım arazileri devasa nüfusunu doyuramadığı için antik Roma'ya tahılın büyük bölümü Mısır'dan ve Kuzey Afrika'dan gelen gemilerle {tedarik ediliyordu}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|relate to|",
+  "o": {
+   "en": "All the news today {relates to} the big storm in the north.",
+   "tr": "Bugünkü haberlerin hepsi kuzeydeki büyük fırtınayla {ilgili}.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Sociologists have long observed that people's voting behaviour is closely ---- their social class, although this link has weakened in many Western democracies since the 1970s.",
+   "a": "related to",
+   "d": [
+    [
+     "exposed to",
+     "3|expose to|"
+    ],
+    [
+     "known as",
+     "3|know as|"
+    ],
+    [
+     "referred to",
+     "3|refer to|"
+    ],
+    [
+     "involved in",
+     "3|involve in|"
+    ]
+   ],
+   "tr": "Sosyologlar, insanların oy verme davranışının toplumsal sınıflarıyla yakından {ilişkili olduğunu} uzun zamandır gözlemliyor; ancak bu bağ, 1970'lerden bu yana pek çok Batı demokrasisinde zayıfladı.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|fit with|",
+  "o": {
+   "en": "This part-time job {fits} well {with} my family life.",
+   "tr": "Bu yarı zamanlı iş, aile hayatımla gayet {uyumlu}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "When new information does not ---- what we already believe, we often ignore it or find reasons to reject it, a tendency that psychologists call confirmation bias.",
+   "a": "fit with",
+   "d": [
+    [
+     "date to",
+     "3|date to|"
+    ],
+    [
+     "end in",
+     "3|end in|"
+    ],
+    [
+     "trust in",
+     "3|trust in|"
+    ],
+    [
+     "count on",
+     "3|count on|"
+    ]
+   ],
+   "tr": "Yeni bir bilgi zaten inandıklarımızla {uyumlu olmadığında} çoğu zaman onu görmezden gelir ya da reddetmek için gerekçeler buluruz; psikologlar bu eğilime doğrulama yanlılığı der.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|adapt to|",
+  "o": {
+   "en": "Our eyes slowly {adapt to} the dark after we turn off the lights.",
+   "tr": "Işıkları kapattıktan sonra gözlerimiz karanlığa yavaş yavaş {uyum sağlar}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "First-year students from small rural schools often need several months to ---- the more independent style of learning expected at university, where no one checks whether they have done the reading.",
+   "a": "adapt to",
+   "d": [
+    [
+     "call for",
+     "3|call for|"
+    ],
+    [
+     "derive from",
+     "3|derive from|"
+    ],
+    [
+     "function as",
+     "3|function as|"
+    ],
+    [
+     "feed on",
+     "3|feed on|"
+    ]
+   ],
+   "tr": "Küçük kırsal okullardan gelen birinci sınıf öğrencilerinin, okuma ödevlerini yapıp yapmadıklarını kimsenin denetlemediği üniversitede beklenen daha bağımsız öğrenme biçimine {uyum sağlaması} çoğu zaman birkaç ay alır.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|go with|",
+  "o": {
+   "en": "This blue scarf {goes with} your grey coat.",
+   "tr": "Bu mavi atkı gri paltona {yakışıyor}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Local residents objected to the new library's bright metal walls, arguing that they did not ---- the old stone houses around the square and spoiled its historic character.",
+   "a": "go with",
+   "d": [
+    [
+     "date to",
+     "3|date to|"
+    ],
+    [
+     "rest on",
+     "3|rest on|"
+    ],
+    [
+     "evolve into",
+     "3|evolve into|"
+    ],
+    [
+     "count on",
+     "3|count on|"
+    ]
+   ],
+   "tr": "Yöre sakinleri, yeni kütüphanenin parlak metal duvarlarına itiraz ederek bunların meydanı çevreleyen eski taş evlere {uymadığını} ve meydanın tarihî dokusunu bozduğunu öne sürdü.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|evolve into|",
+  "o": {
+   "en": "Over the years, their friendship {evolved into} love.",
+   "tr": "Yıllar içinde aralarındaki arkadaşlık aşka {dönüştü}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "The Latin spoken by ordinary people in different parts of the Roman Empire gradually ---- separate languages such as Spanish, French and Italian over many centuries.",
+   "a": "evolved into",
+   "d": [
+    [
+     "embarked on",
+     "3|embark on|"
+    ],
+    [
+     "stuck to",
+     "3|stick to|"
+    ],
+    [
+     "rested on",
+     "3|rest on|"
+    ],
+    [
+     "went with",
+     "3|go with|"
+    ]
+   ],
+   "tr": "Roma İmparatorluğu'nun farklı bölgelerinde sıradan halkın konuştuğu Latince, yüzyıllar içinde yavaş yavaş İspanyolca, Fransızca ve İtalyanca gibi ayrı dillere {evrildi}.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|transform into|",
+  "o": {
+   "en": "They {transformed} the old train station {into} a library.",
+   "tr": "Eski tren istasyonunu kütüphaneye {dönüştürdüler}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Over the past few decades, professional football has ---- a global business in which television rights and sponsorship deals earn the biggest clubs far more than ticket sales.",
+   "a": "transformed into",
+   "d": [
+    [
+     "ended in",
+     "3|end in|"
+    ],
+    [
+     "looked for",
+     "3|look for|"
+    ],
+    [
+     "believed in",
+     "3|believe in|"
+    ],
+    [
+     "counted on",
+     "3|count on|"
+    ]
+   ],
+   "tr": "Profesyonel futbol son birkaç on yılda, televizyon yayın haklarının ve sponsorluk anlaşmalarının en büyük kulüplere bilet satışlarından çok daha fazla kazandırdığı küresel bir sektöre {dönüştü}.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|turn into|",
+  "o": {
+   "en": "In winter, the water in the lake {turns into} ice.",
+   "tr": "Kışın göldeki su buza {dönüşür}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Some psychologists believe that everyday worries can ---- serious anxiety problems when people avoid talking about them and keep their fears to themselves for long periods.",
+   "a": "turn into",
+   "d": [
+    [
+     "consist of",
+     "3|consist of|"
+    ],
+    [
+     "react to",
+     "3|react to|"
+    ],
+    [
+     "serve as",
+     "3|serve as|"
+    ],
+    [
+     "suffer from",
+     "3|suffer from|"
+    ]
+   ],
+   "tr": "Bazı psikologlara göre insanlar kaygılarından uzun süre söz etmekten kaçınıp korkularını kendilerine sakladığında gündelik endişeler ciddi kaygı sorunlarına {dönüşebilir}.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|convert into/to|",
+  "o": {
+   "en": "The bank {converted} my euros {into} Turkish lira.",
+   "tr": "Banka avrolarımı Türk lirasına {çevirdi}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Because flats in many large cities are so small, furniture is often designed to save space: sofas ---- beds at night, and tables fold away against the wall during the day.",
+   "a": "convert into",
+   "d": [
+    [
+     "adapt to",
+     "3|adapt to|"
+    ],
+    [
+     "call for",
+     "3|call for|"
+    ],
+    [
+     "derive from",
+     "3|derive from|"
+    ],
+    [
+     "invest in",
+     "3|invest in|"
+    ]
+   ],
+   "tr": "Pek çok büyük kentte daireler çok küçük olduğundan mobilyalar genellikle yer kazandıracak biçimde tasarlanır: kanepeler geceleri yatağa {dönüşür}, masalar ise gündüzleri katlanıp duvara yaslanır.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|date to|",
+  "o": {
+   "en": "This stone bridge {dates to} the twelfth century.",
+   "tr": "Bu taş köprü on ikinci yüzyıla {dayanıyor}.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Pottery fragments found beneath the village square suggest that the settlement ---- at least the Bronze Age, far earlier than historians had previously assumed.",
+   "a": "dates to",
+   "d": [
+    [
+     "goes with",
+     "3|go with|"
+    ],
+    [
+     "sticks to",
+     "3|stick to|"
+    ],
+    [
+     "counts on",
+     "3|count on|"
+    ],
+    [
+     "embarks on",
+     "3|embark on|"
+    ]
+   ],
+   "tr": "Köy meydanının altında bulunan çanak çömlek parçaları, yerleşimin en az Tunç Çağı'na {tarihlendiğini}, yani tarihçilerin daha önce sandığından çok daha eski olduğunu gösteriyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|step in|",
+  "o": {
+   "en": "The referee {stepped in} when two players started arguing.",
+   "tr": "İki oyuncu tartışmaya başlayınca hakem {araya girdi}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Child psychologists often advise parents not to ---- every time their children argue, since brothers and sisters who settle minor conflicts on their own develop important social skills.",
+   "a": "step in",
+   "d": [
+    [
+     "stick to",
+     "3|stick to|"
+    ],
+    [
+     "abide by",
+     "3|abide by|"
+    ],
+    [
+     "embark on",
+     "3|embark on|"
+    ],
+    [
+     "trust in",
+     "3|trust in|"
+    ]
+   ],
+   "tr": "Çocuk psikologları anne babalara çoğu zaman, çocukları her tartıştığında {araya girmemelerini} öğütler; çünkü küçük anlaşmazlıkları kendi aralarında çözen kardeşler önemli sosyal beceriler kazanır.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|compose of|",
+  "o": {
+   "en": "This book {is composed of} short stories written by students.",
+   "tr": "Bu kitap, öğrencilerin yazdığı kısa öykülerden {oluşuyor}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "The Japanese writing system ---- three different scripts: characters originally borrowed from Chinese and two sets of simpler symbols that each represent the sounds of syllables.",
+   "a": "is composed of",
+   "d": [
+    [
+     "is converted into",
+     "3|convert into/to|"
+    ],
+    [
+     "is combined with",
+     "3|combine with|"
+    ],
+    [
+     "is adapted to",
+     "3|adapt to|"
+    ],
+    [
+     "is called for",
+     "3|call for|"
+    ]
+   ],
+   "tr": "Japon yazı sistemi üç ayrı yazı türünden {oluşur}: Çinceden alınmış karakterler ve her biri hecelerin seslerini gösteren, daha basit iki işaret takımı.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|conform to|",
+  "o": {
+   "en": "New employees usually try to {conform to} the habits of their team.",
+   "tr": "Yeni çalışanlar genellikle ekiplerinin alışkanlıklarına {uymaya} çalışır.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Shipping containers are built to ---- the same international standards for size and strength, so they can be moved quickly between ships, trains and lorries in ports around the world.",
+   "a": "conform to",
+   "d": [
+    [
+     "call for",
+     "3|call for|"
+    ],
+    [
+     "derive from",
+     "3|derive from|"
+    ],
+    [
+     "function as",
+     "3|function as|"
+    ],
+    [
+     "search for",
+     "3|search for|"
+    ]
+   ],
+   "tr": "Yük konteynerleri boyut ve dayanıklılık bakımından aynı uluslararası standartlara {uyacak} biçimde üretilir; bu sayede dünyanın dört bir yanındaki limanlarda gemiler, trenler ve kamyonlar arasında hızla aktarılabilir.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|abide by|",
+  "o": {
+   "en": "Everyone in our building must {abide by} the rules about noise.",
+   "tr": "Binamızda oturan herkes gürültüyle ilgili kurallara {uymak} zorunda.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Member states of the World Trade Organization are expected to ---- its rulings on trade disputes, even when a decision goes against the interests of their own industries.",
+   "a": "abide by",
+   "d": [
+    [
+     "stare at",
+     "3|stare at|"
+    ],
+    [
+     "hinge on",
+     "3|hinge on|"
+    ],
+    [
+     "glance at",
+     "3|glance at|"
+    ],
+    [
+     "bear on",
+     "3|bear on|"
+    ]
+   ],
+   "tr": "Dünya Ticaret Örgütü'ne üye devletlerin, bir karar kendi sanayilerinin çıkarlarına aykırı olsa bile örgütün ticari anlaşmazlıklara ilişkin kararlarına {uyması} beklenir.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|comply with|",
+  "o": {
+   "en": "The company quickly {complied with} the customer's request for a refund.",
+   "tr": "Şirket, müşterinin para iadesi talebini hemen {yerine getirdi}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Restaurants that repeatedly fail to ---- food hygiene regulations may be fined or temporarily closed until inspectors are satisfied that the problems have been corrected.",
+   "a": "comply with",
+   "d": [
+    [
+     "dispose of",
+     "3|dispose of|"
+    ],
+    [
+     "believe in",
+     "3|believe in|"
+    ],
+    [
+     "succeed in",
+     "3|succeed in|"
+    ],
+    [
+     "count on",
+     "3|count on|"
+    ]
+   ],
+   "tr": "Gıda hijyeni yönetmeliklerine tekrar tekrar {uymayan} lokantalar para cezasına çarptırılabilir ya da denetçiler sorunların giderildiğinden emin olana kadar geçici olarak kapatılabilir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|stick to|",
+  "o": {
+   "en": "It's hard to {stick to} a diet during the holidays.",
+   "tr": "Tatillerde diyete {sadık kalmak} zordur.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Households that ---- a monthly budget, writing down what they spend and setting a limit for each category, are less likely to fall into serious debt.",
+   "a": "stick to",
+   "d": [
+    [
+     "glance at",
+     "3|glance at|"
+    ],
+    [
+     "appeal to",
+     "3|appeal to|"
+    ],
+    [
+     "hinge on",
+     "3|hinge on|"
+    ],
+    [
+     "date to",
+     "3|date to|"
+    ]
+   ],
+   "tr": "Harcamalarını not edip her kalem için bir sınır belirleyerek aylık bir bütçeye {bağlı kalan} hanelerin ciddi bir borç batağına düşme olasılığı daha düşüktür.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|refer to|",
+  "o": {
+   "en": "In her letter, she {referred to} our last meeting in Paris.",
+   "tr": "Mektubunda Paris'teki son buluşmamızdan {bahsetti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Students are expected to ---- the sources of all the ideas they borrow in their essays, since presenting another writer's work as one's own is regarded as plagiarism.",
+   "a": "refer to",
+   "d": [
+    [
+     "contribute to",
+     "3|contribute to|"
+    ],
+    [
+     "lead to",
+     "3|lead to|"
+    ],
+    [
+     "interfere with",
+     "3|interfere with|"
+    ],
+    [
+     "result in",
+     "3|result in|"
+    ]
+   ],
+   "tr": "Öğrencilerin, yazdıkları metinlerde ödünç aldıkları bütün fikirlerin kaynaklarına {atıfta bulunmaları} beklenir; çünkü başka bir yazarın çalışmasını kendi çalışmasıymış gibi sunmak intihal sayılır.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|stand for|",
+  "o": {
+   "en": "On this map, the small blue circles {stand for} hospitals.",
+   "tr": "Bu haritada küçük mavi daireler hastaneleri {temsil ediyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "In ancient Greece, the olive branch, which ---- peace and victory, was also woven into crowns that were given to the winners of the Olympic Games.",
+   "a": "stood for",
+   "d": [
+    [
+     "looked into",
+     "3|look into|"
+    ],
+    [
+     "rested on",
+     "3|rest on|"
+    ],
+    [
+     "counted on",
+     "3|count on|"
+    ],
+    [
+     "evolved into",
+     "3|evolve into|"
+    ]
+   ],
+   "tr": "Antik Yunan'da barışı ve zaferi {temsil eden} zeytin dalından, Olimpiyat Oyunları'nın galiplerine verilen taçlar da örülürdü.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|look at|",
+  "o": {
+   "en": "Can you {look at} my car? It is making a strange noise.",
+   "tr": "Arabama bir {bakar mısın}? Garip bir ses çıkarıyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "The second chapter of the report ---- the effects of long-term unemployment on family life, drawing on interviews with families in three former industrial towns.",
+   "a": "looks at",
+   "d": [
+    [
+     "learns about",
+     "3|learn about|"
+    ],
+    [
+     "copes with",
+     "3|cope with|"
+    ],
+    [
+     "invests in",
+     "3|invest in|"
+    ],
+    [
+     "participates in",
+     "3|participate in|"
+    ]
+   ],
+   "tr": "Raporun ikinci bölümü, eskiden sanayi kenti olan üç kasabadaki ailelerle yapılan görüşmelerden yararlanarak uzun süreli işsizliğin aile hayatı üzerindeki etkilerini {inceliyor}.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|stare at|",
+  "o": {
+   "en": "The children {stared at} the man in the strange purple hat.",
+   "tr": "Çocuklar tuhaf mor şapkalı adama {dik dik baktı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Being ---- by a stranger for more than a few seconds makes many people uneasy, which some psychologists explain as an ancient response to a fixed look that once signalled danger.",
+   "a": "stared at",
+   "d": [
+    [
+     "approved of",
+     "3|approve of|"
+    ],
+    [
+     "delved into",
+     "3|delve into|"
+    ],
+    [
+     "embarked on",
+     "3|embark on|"
+    ],
+    [
+     "hinged on",
+     "3|hinge on|"
+    ]
+   ],
+   "tr": "Bir yabancının kendilerine birkaç saniyeden uzun süre {dik dik bakması} pek çok insanı tedirgin eder; bazı psikologlar bunu, sabit bir bakışın bir zamanlar tehlike işareti olmasından kalan eski bir tepkiyle açıklar.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|gaze at|",
+  "o": {
+   "en": "We lay on the grass and {gazed at} the stars for hours.",
+   "tr": "Çimenlere uzanıp saatlerce yıldızları {seyrettik}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Visitors to the gallery often stand in front of the famous portrait for several minutes, ---- the woman's mysterious smile and wondering what she might be thinking.",
+   "a": "gazing at",
+   "d": [
+    [
+     "approving of",
+     "3|approve of|"
+    ],
+    [
+     "appealing to",
+     "3|appeal to|"
+    ],
+    [
+     "sticking to",
+     "3|stick to|"
+    ],
+    [
+     "dating to",
+     "3|date to|"
+    ]
+   ],
+   "tr": "Galeriyi ziyaret edenler çoğu zaman ünlü portrenin önünde dakikalarca durup kadının gizemli gülümsemesini {hayranlıkla seyreder} ve onun ne düşünüyor olabileceğini merak eder.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|glance at|",
+  "o": {
+   "en": "She {glanced at} her watch and hurried to the bus stop.",
+   "tr": "Saatine {şöyle bir baktı} ve aceleyle otobüs durağına gitti.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Eye-tracking studies suggest that many online readers only ---- the headline and the first few lines of a news article before deciding whether to read the rest.",
+   "a": "glance at",
+   "d": [
+    [
+     "delve into",
+     "3|delve into|"
+    ],
+    [
+     "approve of",
+     "3|approve of|"
+    ],
+    [
+     "build on",
+     "3|build on|"
+    ],
+    [
+     "appeal to",
+     "3|appeal to|"
+    ]
+   ],
+   "tr": "Göz izleme çalışmaları, pek çok çevrim içi okurun haberin geri kalanını okuyup okumamaya karar vermeden önce başlığa ve ilk birkaç satıra yalnızca {göz attığına} işaret ediyor.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|glimpse at|",
+  "o": {
+   "en": "Through the crowd, I could only {glimpse at} the singer for a moment.",
+   "tr": "Kalabalığın arasından şarkıcıyı ancak bir anlığına {göz ucuyla görebildim}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "As the high-speed train rushes through the valley, passengers ---- the old hilltop villages for a second or two, and many promise themselves that they will return one day to explore them properly.",
+   "a": "glimpse at",
+   "d": [
+    [
+     "approve of",
+     "3|approve of|"
+    ],
+    [
+     "date to",
+     "3|date to|"
+    ],
+    [
+     "build on",
+     "3|build on|"
+    ],
+    [
+     "appeal to",
+     "3|appeal to|"
+    ]
+   ],
+   "tr": "Hızlı tren vadiden geçerken yolcular tepelerdeki eski köyleri bir iki saniyeliğine {göz ucuyla görür}; pek çoğu da bir gün geri dönüp bu köyleri doğru dürüst gezmeye kendi kendine söz verir.",
+   "konu": "coğrafya"
+  },
+  "not": "glimpse genellikle edatsız (glimpse sth) ya da catch a glimpse of sth biçiminde kullanılır; glance at ise bilerek kısaca bakmaktır."
+ },
+ {
+  "id": "3|involve in|",
+  "o": {
+   "en": "About twenty volunteers {were involved in} cleaning the park.",
+   "tr": "Park temizliğinde yaklaşık yirmi gönüllü {yer aldı}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Children whose parents are actively ---- their education, for example by reading with them and attending school meetings, tend to do better at school, according to many studies.",
+   "a": "involved in",
+   "d": [
+    [
+     "exposed to",
+     "3|expose to|"
+    ],
+    [
+     "based on",
+     "3|base on|"
+    ],
+    [
+     "known as",
+     "3|know as|"
+    ],
+    [
+     "used as",
+     "3|use as|"
+    ]
+   ],
+   "tr": "Pek çok araştırmaya göre anne babası, örneğin onunla birlikte kitap okuyarak ve okul toplantılarına katılarak eğitiminde etkin biçimde {yer alan} çocuklar okulda daha başarılı olma eğilimindedir.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|approve of|",
+  "o": {
+   "en": "My grandmother doesn't {approve of} my short hair.",
+   "tr": "Büyükannem kısa saçımı {uygun bulmuyor}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "A century ago, many families did not ---- their daughters attending university, believing that higher education would make young women less suited to marriage and family life.",
+   "a": "approve of",
+   "d": [
+    [
+     "stare at",
+     "3|stare at|"
+    ],
+    [
+     "appeal to",
+     "3|appeal to|"
+    ],
+    [
+     "stick to",
+     "3|stick to|"
+    ],
+    [
+     "build on",
+     "3|build on|"
+    ]
+   ],
+   "tr": "Bir yüzyıl önce pek çok aile, yükseköğretimin genç kadınları evliliğe ve aile hayatına daha az uygun hâle getireceğine inandığı için kızlarının üniversiteye gitmesini {onaylamıyordu}.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "3|keep on|",
+  "o": {
+   "en": "The baby {kept on} crying all night, so nobody could sleep.",
+   "tr": "Bebek bütün gece ağlamaya {devam etti}, bu yüzden kimse uyuyamadı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Investors and governments alike sometimes ---- funding failing projects simply because they have already spent so much on them, a mistake that economists call the sunk cost fallacy.",
+   "a": "keep on",
+   "d": [
+    [
+     "delve into",
+     "3|delve into|"
+    ],
+    [
+     "build on",
+     "3|build on|"
+    ],
+    [
+     "glance at",
+     "3|glance at|"
+    ],
+    [
+     "come under",
+     "3|come under|"
+    ]
+   ],
+   "tr": "Hem yatırımcılar hem de hükümetler, yalnızca şimdiye kadar çok para harcamış oldukları için başarısız projeleri finanse etmeye kimi zaman {devam eder}; iktisatçılar bu hataya batık maliyet yanılgısı der.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ }
+]

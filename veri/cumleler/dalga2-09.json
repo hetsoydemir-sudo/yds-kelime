@@ -370,7 +370,7 @@
    "konu": "çalışma"
   },
   "s": {
-   "en": "Some psychologists warn that repeated ---- to violent images on television and the internet may make certain children less sensitive to the suffering of others.",
+   "en": "According to some economic historians, sudden ---- to foreign competition after trade barriers were removed pushed many local manufacturers to become more efficient, although a number of smaller firms could not survive.",
    "a": "exposure",
    "d": [
     [
@@ -390,8 +390,8 @@
      "1|management|isim"
     ]
    ],
-   "tr": "Bazı psikologlar, televizyonda ve internette şiddet içeren görüntülere tekrar tekrar {maruz kalmanın} kimi çocukları başkalarının acısına karşı daha duyarsız hâle getirebileceği uyarısında bulunuyor.",
-   "konu": "medya"
+   "tr": "Bazı iktisat tarihçilerine göre ticaret engellerinin kaldırılmasının ardından yabancı rekabete birdenbire {maruz kalınması}, pek çok yerli üreticiyi daha verimli olmaya itti; ancak küçük firmaların bir kısmı ayakta kalamadı.",
+   "konu": "ekonomi"
   },
   "not": ""
  },
@@ -1223,9 +1223,9 @@
  {
   "id": "1|extremely|zarf",
   "o": {
-   "en": "The test was {extremely} difficult, and only two students passed.",
-   "tr": "Sınav {son derece} zordu ve yalnızca iki öğrenci geçti.",
-   "konu": "eğitim"
+   "en": "The mountain road is {extremely} narrow, so only one car can pass at a time.",
+   "tr": "Dağ yolu {son derece} dar, bu yüzden aynı anda yalnızca bir araba geçebiliyor.",
+   "konu": "coğrafya"
   },
   "s": {
    "en": "Crossing the Atlantic by sailing ship in the early nineteenth century was ---- dangerous, as storms, disease and shortages of fresh water could turn a voyage of several weeks into a disaster.",

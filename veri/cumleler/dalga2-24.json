@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "6|for the purpose of|",
+  "o": {
+   "en": "The school keeps parents' phone numbers only {for the purpose of} contacting them in emergencies.",
+   "tr": "Okul, velilerin telefon numaralarını yalnızca acil durumlarda onlara {ulaşmak amacıyla} saklıyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "During the interwar years, several European city councils bought large farms on their outskirts ---- building affordable housing, a policy that shaped many modern suburbs.",
+   "a": "for the purpose of",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "İki savaş arası dönemde birkaç Avrupa kentinin belediyesi, uygun fiyatlı konut {yapmak amacıyla} kent çeperlerindeki büyük çiftlikleri satın aldı; bu politika bugünkü pek çok banliyönün biçimlenmesinde etkili oldu.",
+   "konu": "kent"
+  },
+  "not": "for the purpose of + -ing: '-mek amacıyla'. by + -ing ise yöntem bildirir: 'by building' = inşa ederek."
+ },
+ {
+  "id": "6|away from|",
+  "o": {
+   "en": "Keep these medicines {away from} young children.",
+   "tr": "Bu ilaçları küçük {çocuklardan uzak} tutun.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Economists have long observed that, as incomes rise, most economies gradually shift ---- farming and heavy industry towards services such as banking, education and health care.",
+   "a": "away from",
+   "d": [
+    [
+     "to",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Ekonomistler uzun zamandır, gelir arttıkça ekonomilerin çoğunun tarım ve ağır {sanayiden} giderek {uzaklaşıp} bankacılık, eğitim ve sağlık gibi hizmet sektörlerine yöneldiğini gözlemliyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|outside|",
+  "o": {
+   "en": "Many people waited {outside} the museum because it was full.",
+   "tr": "Müze dolu olduğu için pek çok kişi {müzenin dışında} bekledi.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Several European countries have passed laws that give employees the right to ignore work emails and calls received ---- working hours, protecting their evenings and weekends for rest and family life.",
+   "a": "outside",
+   "d": [
+    [
+     "in",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "on",
+     null
+    ]
+   ],
+   "tr": "Birkaç Avrupa ülkesi, çalışanlara mesai {saatleri dışında} gelen iş e-postalarını ve aramalarını yanıtlamama hakkı tanıyan yasalar çıkardı; böylece çalışanların akşamları ve hafta sonları dinlenmeye ve aile yaşamına kalıyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|apart from|",
+  "o": {
+   "en": "{Apart from} one small mistake, your essay is excellent.",
+   "tr": "Ufak bir {hata dışında} kompozisyonun mükemmel.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "---- a year of study in a nearby town and a few visits to other cities, the American poet Emily Dickinson spent almost her whole life in Amherst, the small town where she was born.",
+   "a": "Apart from",
+   "d": [
+    [
+     "With",
+     null
+    ],
+    [
+     "Through",
+     null
+    ],
+    [
+     "Such as",
+     null
+    ],
+    [
+     "By",
+     null
+    ]
+   ],
+   "tr": "Yakındaki bir kasabada geçirdiği bir yıllık öğrenim ve başka kentlere yaptığı birkaç {ziyaret dışında}, Amerikalı şair Emily Dickinson neredeyse bütün hayatını doğduğu küçük kasaba olan Amherst'te geçirdi.",
+   "konu": "sanat"
+  },
+  "not": "apart from burada '-in dışında, hariç' demektir; bağlama göre '-e ek olarak' anlamına da gelebilir."
+ },
+ {
+  "id": "6|past|",
+  "o": {
+   "en": "The bus was full, so it drove {past} us without stopping.",
+   "tr": "Otobüs dolu olduğu için durmadan {yanımızdan geçip gitti}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Every morning, thousands of commuters walk ---- the remains of a medieval city wall near the central station, rarely stopping to read the small sign that explains its history.",
+   "a": "past",
+   "d": [
+    [
+     "into",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "to",
+     null
+    ]
+   ],
+   "tr": "Her sabah işe giden binlerce kişi, merkez istasyonun yakınındaki ortaçağdan kalma sur kalıntılarının {önünden geçiyor}; ama pek azı durup kalıntıların tarihini anlatan küçük tabelayı okuyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|contrary to|",
+  "o": {
+   "en": "{Contrary to} what I expected, the exam was very easy.",
+   "tr": "{Beklediğimin aksine} sınav çok kolaydı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "---- popular belief, parish records show that most couples in north-western Europe between the sixteenth and eighteenth centuries married in their twenties, not in their early teens.",
+   "a": "Contrary to",
+   "d": [
+    [
+     "With",
+     null
+    ],
+    [
+     "As",
+     null
+    ],
+    [
+     "Through",
+     null
+    ],
+    [
+     "By",
+     null
+    ]
+   ],
+   "tr": "Yaygın {inancın aksine}, kilise kayıtları on altıncı ve on sekizinci yüzyıllar arasında Kuzeybatı Avrupa'daki çiftlerin çoğunun ergenliğin ilk yıllarında değil, yirmili yaşlarında evlendiğini gösteriyor.",
+   "konu": "tarih"
+  },
+  "not": "contrary to: '-in aksine'. according to ('-e göre') ile karıştırma: 'contrary to popular belief' = yaygın inancın aksine."
+ },
+ {
+  "id": "6|prior to|",
+  "o": {
+   "en": "Please switch off your phone {prior to} the start of the concert.",
+   "tr": "Lütfen {konser başlamadan önce} telefonunuzu kapatın.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "---- the introduction of euro coins and notes in 2002, a traveller crossing Europe by train needed a different currency in almost every country along the way.",
+   "a": "Prior to",
+   "d": [
+    [
+     "With",
+     null
+    ],
+    [
+     "On",
+     null
+    ],
+    [
+     "At",
+     null
+    ],
+    [
+     "Through",
+     null
+    ]
+   ],
+   "tr": "2002'de avro madenî paraları ve banknotları {kullanıma girmeden önce}, Avrupa'yı trenle baştan başa geçen bir yolcu, yol üstündeki hemen her ülkede başka bir para birimine ihtiyaç duyardı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|near|",
+  "o": {
+   "en": "My grandmother lives {near} the park, so she walks there every morning.",
+   "tr": "Büyükannem {parkın yakınında} oturuyor, bu yüzden her sabah orada yürüyüş yapıyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Many ancient Greek colonies around the Mediterranean were founded ---- the sea, where natural harbours made trade with their mother cities much easier.",
+   "a": "near",
+   "d": [
+    [
+     "in",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Akdeniz çevresindeki antik Yunan kolonilerinin pek çoğu {denizin yakınında} kuruldu; buralardaki doğal limanlar, ana kentlerle ticareti çok daha kolay hâle getiriyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|except for|",
+  "o": {
+   "en": "The streets were empty, {except for} a few taxis.",
+   "tr": "Birkaç {taksi dışında} sokaklar bomboştu.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Most Australians live in cities along the coast, while the country's vast interior is largely empty ---- scattered mining towns, cattle stations and small Aboriginal communities.",
+   "a": "except for",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "such as",
+     null
+    ],
+    [
+     "by",
+     null
+    ]
+   ],
+   "tr": "Avustralyalıların çoğu kıyı boyunca uzanan kentlerde yaşarken ülkenin uçsuz bucaksız iç kesimleri, dağınık maden kasabaları, büyükbaş hayvan çiftlikleri ve küçük Aborjin {toplulukları dışında} büyük ölçüde boştur.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|other than|",
+  "o": {
+   "en": "I don't know anyone in this city {other than} my cousin.",
+   "tr": "Bu şehirde {kuzenimden başka} kimseyi tanımıyorum.",
+   "konu": "göç"
+  },
+  "s": {
+   "en": "At some intensive language camps, students agree not to use any language ---- the one they are learning, even during meals, so that they get as much practice as possible.",
+   "a": "other than",
+   "d": [
+    [
+     "with",
+     null
+    ],
+    [
+     "from",
+     null
+    ],
+    [
+     "such as",
+     null
+    ],
+    [
+     "as",
+     null
+    ]
+   ],
+   "tr": "Bazı yoğun dil kamplarında öğrenciler, olabildiğince çok pratik yapmak için yemeklerde bile öğrendikleri {dilden başka} bir dil kullanmamayı kabul ediyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|per|",
+  "o": {
+   "en": "The cooking course costs twenty euros {per} lesson.",
+   "tr": "Yemek kursunun ücreti {ders başına} yirmi avro.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Economists warn that a country's total output can rise quickly while its income ---- person barely changes, especially when the population is growing just as fast.",
+   "a": "per",
+   "d": [
+    [
+     "for",
+     null
+    ],
+    [
+     "in",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "of",
+     null
+    ]
+   ],
+   "tr": "Ekonomistler, bir ülkenin toplam üretimi hızla artarken {kişi başına} düşen gelirin neredeyse yerinde sayabileceği konusunda uyarıyor; bu durum özellikle nüfus da aynı hızla büyüdüğünde görülüyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|up to|",
+  "o": {
+   "en": "This hall can hold {up to} two hundred people.",
+   "tr": "Bu salon {iki yüz kişiye kadar} alabiliyor.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Under European Union rules, most employees may work ---- forty-eight hours a week on average, including any overtime, measured over a period of several months.",
+   "a": "up to",
+   "d": [
+    [
+     "by",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "Avrupa Birliği kurallarına göre çalışanların çoğu, birkaç aylık bir dönem üzerinden hesaplanmak üzere, fazla mesai dâhil haftada ortalama {kırk sekiz saate kadar} çalışabilir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|in spite of|",
+  "o": {
+   "en": "{In spite of} his age, my grandfather still cycles to the market every day.",
+   "tr": "Dedem {yaşına rağmen} hâlâ her gün bisikletle pazara gidiyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- decades-long public campaigns urging people to save energy, household electricity use across most wealthy countries kept rising for many years, as homes acquired more and more electrical appliances.",
+   "a": "In spite of",
+   "d": [
+    [
+     "As",
+     null
+    ],
+    [
+     "By",
+     null
+    ],
+    [
+     "From",
+     null
+    ],
+    [
+     "On",
+     null
+    ]
+   ],
+   "tr": "İnsanları enerji tasarrufuna çağıran onlarca yıllık kamu {kampanyalarına rağmen}, evlerde giderek daha fazla elektrikli alet bulunduğu için zengin ülkelerin çoğunda hanelerin elektrik tüketimi uzun yıllar artmaya devam etti.",
+   "konu": "ekonomi"
+  },
+  "not": "in spite of + isim/-ing: '-e rağmen'. Ardından özneli tam cümle gelecekse although kullanılır."
+ },
+ {
+  "id": "6|toward|",
+  "o": {
+   "en": "The children ran {toward} the ice cream van.",
+   "tr": "Çocuklar dondurma {arabasına doğru} koştu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Traditional Navajo homes, known as hogans, were built with their single door facing ---- the east, allowing the family to greet the rising sun each morning.",
+   "a": "toward",
+   "d": [
+    [
+     "from",
+     null
+    ],
+    [
+     "at",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "by",
+     null
+    ]
+   ],
+   "tr": "Hogan adı verilen geleneksel Navajo evlerinin tek kapısı {doğuya doğru} açılırdı; böylece aile her sabah doğan güneşi selamlayabilirdi.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|off|",
+  "o": {
+   "en": "The teacher wiped yesterday's notes {off} the board.",
+   "tr": "Öğretmen dünkü notları {tahtadan} sildi.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Between about 1750 and 1860, thousands of Scottish Highland families were forced ---- the land their ancestors had worked, to make way for large sheep farms.",
+   "a": "off",
+   "d": [
+    [
+     "on",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "with",
+     null
+    ]
+   ],
+   "tr": "Yaklaşık 1750 ile 1860 arasında İskoçya'nın dağlık kuzeyinde yaşayan binlerce aile, büyük koyun çiftliklerine yer açılması için atalarının işlediği {topraklardan} zorla çıkarıldı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|onto|",
+  "o": {
+   "en": "Our cat often climbs {onto} the kitchen table.",
+   "tr": "Kedimiz sık sık mutfak masasının {üzerine} çıkıyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "During the Great Depression, hundreds of thousands of young Americans who could not afford tickets jumped ---- moving freight trains, travelling across the country in search of seasonal work.",
+   "a": "onto",
+   "d": [
+    [
+     "at",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "by",
+     null
+    ]
+   ],
+   "tr": "Büyük Buhran yıllarında bilet alacak parası olmayan yüz binlerce genç Amerikalı, hareket hâlindeki yük {trenlerine} atlayıp mevsimlik iş bulmak için ülkeyi baştan başa dolaştı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|above|",
+  "o": {
+   "en": "There is a small clock {above} the classroom door.",
+   "tr": "Sınıf {kapısının üstünde} küçük bir saat var.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In many medieval European towns, merchants and craftsmen lived with their families in rooms directly ---- their workshops, which meant that home and working life were rarely separated.",
+   "a": "above",
+   "d": [
+    [
+     "from",
+     null
+    ],
+    [
+     "into",
+     null
+    ],
+    [
+     "for",
+     null
+    ],
+    [
+     "about",
+     null
+    ]
+   ],
+   "tr": "Ortaçağ Avrupası'nın pek çok kentinde tüccarlar ve zanaatkârlar aileleriyle birlikte {atölyelerinin} hemen {üstündeki} odalarda yaşardı; bu yüzden ev ile iş yaşamı nadiren birbirinden ayrılırdı.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|in pursuit of|",
+  "o": {
+   "en": "The young actor moved to London {in pursuit of} fame.",
+   "tr": "Genç oyuncu, {şöhretin peşine düşüp} Londra'ya taşındı.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "During the twelfth century, scholars from across Europe travelled to Toledo ---- Arabic manuscripts that preserved ancient Greek science and philosophy, which they then translated into Latin.",
+   "a": "in pursuit of",
+   "d": [
+    [
+     "about",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "at",
+     null
+    ]
+   ],
+   "tr": "On ikinci yüzyılda Avrupa'nın dört bir yanından gelen bilginler, antik Yunan bilimini ve felsefesini yaşatan Arapça el yazmalarının {peşine düşerek} Toledo'ya gitti ve bu metinleri Latinceye çevirdi.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|in the field of|",
+  "o": {
+   "en": "My sister works {in the field of} education.",
+   "tr": "Kız kardeşim {eğitim alanında} çalışıyor.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Until the early twentieth century, women in most European countries could not build a career ---- law, since they were not permitted to practise as lawyers even after completing the necessary university studies.",
+   "a": "in the field of",
+   "d": [
+    [
+     "of",
+     null
+    ],
+    [
+     "with",
+     null
+    ],
+    [
+     "about",
+     null
+    ],
+    [
+     "for",
+     null
+    ]
+   ],
+   "tr": "Yirminci yüzyılın başlarına kadar Avrupa ülkelerinin çoğunda kadınlar, gerekli üniversite eğitimini tamamlasalar bile avukatlık yapmalarına izin verilmediği için {hukuk alanında} kariyer yapamıyordu.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "6|together with|",
+  "o": {
+   "en": "I went to the concert {together with} my best friend.",
+   "tr": "Konsere en yakın {arkadaşımla birlikte} gittim.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Florence's National Library, ---- more than a million of its books and newspapers, was badly damaged when the River Arno flooded the city in 1966.",
+   "a": "together with",
+   "d": [
+    [
+     "such as",
+     null
+    ],
+    [
+     "through",
+     null
+    ],
+    [
+     "by",
+     null
+    ],
+    [
+     "from",
+     null
+    ]
+   ],
+   "tr": "Floransa Ulusal Kütüphanesi, bir milyonu aşkın kitap ve {gazetesiyle birlikte}, Arno Nehri 1966'da kenti sular altında bıraktığında ağır hasar gördü.",
+   "konu": "kültür"
+  },
+  "not": "together with: 'ile birlikte'. Özne tekilse fiil tekil kalır: 'The library, together with its books, was…' (were değil)."
+ },
+ {
+  "id": "7|although|karşıtlık (zıtlık)",
+  "o": {
+   "en": "{Although} she was very tired, she finished her homework before bed.",
+   "tr": "Çok yorgun {olmasına rağmen} yatmadan önce ödevini bitirdi.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "---- the region has some of the most fertile land in the country, many of its small farmers struggle to make a living, largely owing to poor roads and limited access to credit.",
+   "a": "Although",
+   "d": [
+    [
+     "Because",
+     "7|because|neden"
+    ],
+    [
+     "However",
+     "7|however|karşıtlık"
+    ],
+    [
+     "If",
+     "7|if|koşul"
+    ],
+    [
+     "Unless",
+     "7|unless|koşul (olumsuz)"
+    ]
+   ],
+   "tr": "Bölge ülkenin en verimli topraklarının bir kısmına sahip {olmasına rağmen} küçük çiftçilerinin birçoğu, büyük ölçüde kötü yollar ve krediye erişimin kısıtlı olması yüzünden geçimini sağlamakta zorlanıyor.",
+   "konu": "ekonomi"
+  },
+  "not": "although + tam cümle: '-mesine rağmen'. Because olmaz: verimli toprak yoksulluğun nedeni değildir; however ise noktadan sonra yeni cümle başlatır."
+ },
+ {
+  "id": "7|if|koşul",
+  "o": {
+   "en": "{If} you are hungry, there is some soup in the kitchen.",
+   "tr": "{Acıktıysan} mutfakta biraz çorba var.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- the recently discovered letter proves to be genuine, which many historians still doubt, it will change what we know about the composer's final years.",
+   "a": "If",
+   "d": [
+    [
+     "Although",
+     "7|although|karşıtlık (zıtlık)"
+    ],
+    [
+     "Because",
+     "7|because|neden"
+    ],
+    [
+     "However",
+     "7|however|karşıtlık"
+    ],
+    [
+     "While",
+     "7|while|karşıtlık"
+    ]
+   ],
+   "tr": "Yakın zamanda bulunan mektubun gerçek olduğu {anlaşılırsa} (ki pek çok tarihçi bundan hâlâ kuşkulu) bestecinin son yılları hakkında bildiklerimiz değişecek.",
+   "konu": "sanat"
+  },
+  "not": "if + tam cümle: 'eğer, -se'; koşul bildirir. Because olmaz: mektubun gerçek olduğu kesin değil; bu bir neden değil, bir koşul."
+ },
+ {
+  "id": "7|when|zaman",
+  "o": {
+   "en": "{When} I arrived at the station, the train had already left.",
+   "tr": "İstasyona {vardığımda} tren çoktan kalkmıştı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "---- Oxford University began awarding degrees to women in 1920, many women who had completed their studies years earlier returned to receive them.",
+   "a": "When",
+   "d": [
+    [
+     "Although",
+     "7|although|karşıtlık (zıtlık)"
+    ],
+    [
+     "If",
+     "7|if|koşul"
+    ],
+    [
+     "Unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "However",
+     "7|however|karşıtlık"
+    ]
+   ],
+   "tr": "Oxford Üniversitesi 1920'de kadınlara diploma vermeye {başladığında}, öğrenimlerini yıllar önce tamamlamış pek çok kadın diplomalarını almak için üniversiteye döndü.",
+   "konu": "eğitim"
+  },
+  "not": "when + tam cümle: '-dığında'; zaman bildirir. If olmaz: olay kesin olarak yaşandı, bir koşul değil; however ise noktadan sonra gelir."
+ },
+ {
+  "id": "7|while|karşıtlık",
+  "o": {
+   "en": "My father loves spicy food, {while} my mother can't eat it at all.",
+   "tr": "Babam acılı yemeklere {bayılırken} annem onları hiç yiyemiyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "---- some historians describe the Industrial Revolution as a sudden break with the past, others argue that it grew out of slow changes in farming and trade over several centuries.",
+   "a": "While",
+   "d": [
+    [
+     "When",
+     "7|when|zaman"
+    ],
+    [
+     "Because",
+     "7|because|neden"
+    ],
+    [
+     "However",
+     "7|however|karşıtlık"
+    ],
+    [
+     "Unless",
+     "7|unless|koşul (olumsuz)"
+    ]
+   ],
+   "tr": "Bazı tarihçiler Sanayi Devrimi'ni geçmişten ani bir kopuş olarak {tanımlarken} başkaları onun tarım ve ticarette yüzyıllar boyunca yaşanan yavaş değişimlerden doğduğunu savunuyor.",
+   "konu": "tarih"
+  },
+  "not": "while (karşıtlık): '-iken, oysa'; iki görüşü karşılaştırır, tam cümle alır. When olmaz: zaman bildirir; however ise noktadan sonra gelir."
+ },
+ {
+  "id": "7|however|karşıtlık",
+  "o": {
+   "en": "The hotel was expensive. {However}, the rooms were small and noisy.",
+   "tr": "Otel pahalıydı. {Ancak} odalar küçük ve gürültülüydü.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Many governments now offer generous grants to people who buy electric cars. ----, sales in rural areas remain low, largely due to the shortage of public charging points.",
+   "a": "However",
+   "d": [
+    [
+     "Therefore",
+     "7|therefore|sonuç"
+    ],
+    [
+     "Moreover",
+     "7|moreover|ekleme"
+    ],
+    [
+     "Although",
+     "7|although|karşıtlık (zıtlık)"
+    ],
+    [
+     "While",
+     "7|while|karşıtlık"
+    ]
+   ],
+   "tr": "Pek çok hükümet artık elektrikli otomobil alanlara cömert teşvikler veriyor. {Ancak} kırsal bölgelerde satışlar, büyük ölçüde halka açık şarj noktalarının azlığı yüzünden hâlâ düşük.",
+   "konu": "ekonomi"
+  },
+  "not": "however: 'ancak'; noktadan sonra gelir, ardından virgül alır. Although olmaz: ardından virgül değil, doğrudan tam cümle gelir; therefore ise sonuç bildirir."
+ },
+ {
+  "id": "7|since|neden",
+  "o": {
+   "en": "{Since} the lift was broken, we had to use the stairs.",
+   "tr": "Asansör bozuk {olduğu için} merdivenleri kullanmak zorunda kaldık.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- many of the city's residents work night shifts, the public transport authority has decided to keep several bus routes running throughout the night.",
+   "a": "Since",
+   "d": [
+    [
+     "Although",
+     "7|although|karşıtlık (zıtlık)"
+    ],
+    [
+     "Unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "Therefore",
+     "7|therefore|sonuç"
+    ],
+    [
+     "So that",
+     "7|so that|amaç"
+    ]
+   ],
+   "tr": "Kentte yaşayanların pek çoğu gece vardiyasında {çalıştığı için} toplu taşıma idaresi birkaç otobüs hattını gece boyunca da çalıştırmaya karar verdi.",
+   "konu": "kent"
+  },
+  "not": "since (neden): '-dığı için'; ardından nedeni bildiren tam cümle gelir. Although karşıtlık, so that amaç bildirir; therefore ise noktadan sonra gelir."
+ },
+ {
+  "id": "7|nonetheless|karşıtlık (rağmen)",
+  "o": {
+   "en": "The road was icy. {Nonetheless}, the doctor drove to the village to see the sick child.",
+   "tr": "Yol buz tutmuştu. {Buna rağmen} doktor hasta çocuğu görmek için köye gitti.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Early photographic portraits required sitters to remain completely still, sometimes with their heads held in metal clamps. ----, portrait studios quickly became popular across Europe and America in the 1840s.",
+   "a": "Nonetheless",
+   "d": [
+    [
+     "As a consequence",
+     "7|as a consequence|sonuç"
+    ],
+    [
+     "Besides",
+     "7|besides|ekleme"
+    ],
+    [
+     "For instance",
+     "7|for instance|örnekleme"
+    ],
+    [
+     "Whereas",
+     "7|whereas|karşıtlık"
+    ]
+   ],
+   "tr": "İlk fotoğraf portrelerinde poz verenlerin, kimi zaman başları metal kıskaçlarla sabitlenerek hiç kıpırdamadan durması gerekiyordu. {Buna rağmen} portre stüdyoları 1840'larda Avrupa'da ve Amerika'da hızla rağbet gördü.",
+   "konu": "sanat"
+  },
+  "not": "nonetheless: 'buna rağmen, yine de'; noktadan sonra virgülle beklenmeyen durumu bağlar. As a consequence sonuç bildirir; whereas noktadan sonra gelemez."
+ },
+ {
+  "id": "7|than|karşılaştırma",
+  "o": {
+   "en": "My sister is two years older {than} me.",
+   "tr": "Ablam {benden} iki yaş büyük.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In most industrialised countries, women now live several years longer ---- men, a gap that researchers link to a mix of biological and social factors.",
+   "a": "than",
+   "d": [
+    [
+     "rather than",
+     "7|rather than|tercih/karşıtlık"
+    ],
+    [
+     "while",
+     "7|while|karşıtlık"
+    ],
+    [
+     "since",
+     "7|since|neden"
+    ],
+    [
+     "unless",
+     "7|unless|koşul (olumsuz)"
+    ]
+   ],
+   "tr": "Sanayileşmiş ülkelerin çoğunda kadınlar artık {erkeklerden} birkaç yıl daha uzun yaşıyor; araştırmacılar bu farkı biyolojik ve toplumsal etkenlerin bir bileşimine bağlıyor.",
+   "konu": "nüfus"
+  },
+  "not": "than: '-den (daha)'; longer, more gibi karşılaştırma sözcüklerinden sonra gelir. Rather than olmaz: 'yerine' anlamında iki seçeneği karşılaştırır."
+ },
+ {
+  "id": "7|both ... and|ekleme",
+  "o": {
+   "en": "{Both} my parents {and} my grandparents came to my graduation.",
+   "tr": "Mezuniyet törenime {hem} annemle babam {hem de} büyükannemle büyükbabam geldi.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Marie Curie remains the only person who has won Nobel Prizes in two different sciences, having been honoured ---- for her work in physics ---- for her research in chemistry.",
+   "a": "both / and",
+   "d": [
+    [
+     "either / or",
+     "7|either ... or|seçenek"
+    ],
+    [
+     "whether / or",
+     "7|whether ... or|seçenek/koşul"
+    ],
+    [
+     "as / as",
+     "7|as ... as|karşılaştırma"
+    ],
+    [
+     "so / that",
+     "7|so ... that|sonuç"
+    ]
+   ],
+   "tr": "Marie Curie, {hem} fizikteki çalışmaları {hem de} kimyadaki araştırmaları nedeniyle ödüllendirilerek iki farklı bilim dalında Nobel Ödülü kazanmış tek kişi olmayı sürdürüyor.",
+   "konu": "tarih"
+  },
+  "not": "both X and Y: 'hem X hem de Y'. Either ... or olmaz: 'ya X ya Y' der; oysa Curie iki alanda da ödül aldı."
+ },
+ {
+  "id": "7|rather than|tercih/karşıtlık",
+  "o": {
+   "en": "She chose to rent a flat in the centre {rather than} buy a house.",
+   "tr": "Ev {almak yerine} merkezde bir daire kiralamayı seçti.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Studies of learning suggest that students should test themselves on new material ---- simply reading their notes again and again, since recalling information helps to fix it in memory.",
+   "a": "rather than",
+   "d": [
+    [
+     "than",
+     "7|than|karşılaştırma"
+    ],
+    [
+     "therefore",
+     "7|therefore|sonuç"
+    ],
+    [
+     "given that",
+     "7|given that|neden/koşul"
+    ],
+    [
+     "so",
+     "7|so|sonuç"
+    ]
+   ],
+   "tr": "Öğrenme üzerine yapılan araştırmalar, bilgiyi hatırlamaya çalışmak onu belleğe yerleştirmeye yardımcı olduğu için öğrencilerin notlarını yalnızca tekrar tekrar {okumak yerine} yeni konularda kendilerini sınamaları gerektiğini gösteriyor.",
+   "konu": "psikoloji"
+  },
+  "not": "rather than: '-mek yerine'; iki seçenekten birini öne çıkarır (test … rather than reading). Than olmaz: önünde more, -er gibi bir karşılaştırma sözcüğü ister."
+ },
+ {
+  "id": "7|so|sonuç",
+  "o": {
+   "en": "I was very hungry, {so} I made a big sandwich.",
+   "tr": "Çok acıkmıştım, {bu yüzden} kocaman bir sandviç yaptım.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In late eighteenth-century Britain, many children worked six days a week in factories and workshops, ---- the first Sunday schools taught them to read on their only free day.",
+   "a": "so",
+   "d": [
+    [
+     "because",
+     "7|because|neden"
+    ],
+    [
+     "unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "rather than",
+     "7|rather than|tercih/karşıtlık"
+    ],
+    [
+     "as well as",
+     "7|as well as|ekleme"
+    ]
+   ],
+   "tr": "On sekizinci yüzyılın sonlarında Britanya'da pek çok çocuk haftada altı gün fabrikalarda ve atölyelerde çalışıyordu; {bu yüzden} ilk pazar okulları onlara tek boş günlerinde okumayı öğretti.",
+   "konu": "eğitim"
+  },
+  "not": "so: 'bu yüzden'; virgülden sonra sonucu bildiren cümleyi bağlar. Because olmaz: pazar okulları çocukların çalışmasının nedeni değil, sonucudur."
+ },
+ {
+  "id": "7|unless|koşul (olumsuz)",
+  "o": {
+   "en": "You can't enter the library {unless} you show your student card.",
+   "tr": "Öğrenci kartını {göstermedikçe} kütüphaneye giremezsin.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Linguists warn that many of the world's smaller languages could disappear within a few generations ---- children continue to learn them at home as their first language.",
+   "a": "unless",
+   "d": [
+    [
+     "since",
+     "7|since|neden"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ],
+    [
+     "before",
+     "7|before|zaman"
+    ],
+    [
+     "therefore",
+     "7|therefore|sonuç"
+    ]
+   ],
+   "tr": "Dilbilimciler, dünyadaki küçük dillerin pek çoğunun, çocuklar onları evde ana dili olarak öğrenmeyi {sürdürmedikçe} birkaç kuşak içinde yok olabileceği konusunda uyarıyor.",
+   "konu": "dil"
+  },
+  "not": "unless: '-medikçe, -mezse'; olumsuz koşul bildirir. Since olmaz: neden bildirir; çocukların dili öğrenmesi yok oluşun nedeni olamaz."
+ },
+ {
+  "id": "7|given that|neden/koşul",
+  "o": {
+   "en": "{Given that} it was his first exam, he did very well.",
+   "tr": "İlk sınavı olduğu {göz önüne alındığında} çok başarılıydı.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "---- many adults in the region cannot read, health workers spread advice about hygiene mainly through radio programmes, songs and simple pictures.",
+   "a": "Given that",
+   "d": [
+    [
+     "Even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "So that",
+     "7|so that|amaç"
+    ],
+    [
+     "Before",
+     "7|before|zaman"
+    ],
+    [
+     "Therefore",
+     "7|therefore|sonuç"
+    ]
+   ],
+   "tr": "Bölgedeki pek çok yetişkinin okuma yazma {bilmediği göz önünde bulundurularak}, sağlık çalışanları hijyenle ilgili öğütleri daha çok radyo programları, şarkılar ve basit resimler aracılığıyla yayıyor.",
+   "konu": "toplum"
+  },
+  "not": "given that: '-diğine göre, göz önüne alındığında'; ardından tam cümle gelir. Even though olmaz: karşıtlık bildirir; therefore ise noktadan sonra gelir."
+ },
+ {
+  "id": "7|though|karşıtlık (zıtlık)",
+  "o": {
+   "en": "{Though} it was late, the streets were still full of people.",
+   "tr": "Saat geç {olmasına rağmen} sokaklar hâlâ insanlarla doluydu.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "---- Herman Melville's Moby-Dick sold poorly when it first appeared in 1851, it is now regarded as one of the greatest American novels.",
+   "a": "Though",
+   "d": [
+    [
+     "Given that",
+     "7|given that|neden/koşul"
+    ],
+    [
+     "Unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "So that",
+     "7|so that|amaç"
+    ],
+    [
+     "Thus",
+     "7|thus|sonuç"
+    ]
+   ],
+   "tr": "Herman Melville'in Moby Dick'i 1851'de ilk yayımlandığında az {satmasına rağmen} bugün en büyük Amerikan romanlarından biri sayılıyor.",
+   "konu": "sanat"
+  },
+  "not": "though: '-mesine rağmen'; although gibi tam cümle alır. Given that olmaz: '-diğine göre' anlamında neden bildirir; thus ise noktadan sonra sonucu bağlar."
+ },
+ {
+  "id": "7|so that|amaç",
+  "o": {
+   "en": "I spoke slowly {so that} my grandmother could understand me.",
+   "tr": "Büyükannem beni {anlayabilsin diye} yavaş konuştum.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Traditional houses in many hot desert towns were built close together ---- their walls could shade the narrow streets between them during the hottest hours of the day.",
+   "a": "so that",
+   "d": [
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "in order to",
+     "7|in order to|amaç"
+    ],
+    [
+     "before",
+     "7|before|zaman"
+    ]
+   ],
+   "tr": "Sıcak çöl kasabalarının pek çoğunda geleneksel evler, duvarları günün en sıcak saatlerinde aralarındaki dar sokakları {gölgelesin diye} birbirine yakın yapılırdı.",
+   "konu": "kent"
+  },
+  "not": "so that: '-sin diye'; amaç bildirir, ardından çoğu zaman can/could'lu tam cümle gelir. In order to olmaz: ardından özne değil, yalın fiil gelir."
+ },
+ {
+  "id": "7|as well as|ekleme",
+  "o": {
+   "en": "The festival offers music and dance {as well as} traditional food.",
+   "tr": "Festivalde geleneksel {yemeklerin yanı sıra} müzik ve dans da var.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "The new community centre offers free computer classes for unemployed adults ---- advice on writing CVs and preparing for job interviews, which allows them to get several kinds of help in one place.",
+   "a": "as well as",
+   "d": [
+    [
+     "rather than",
+     "7|rather than|tercih/karşıtlık"
+    ],
+    [
+     "unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "so that",
+     "7|so that|amaç"
+    ]
+   ],
+   "tr": "Yeni toplum merkezi, işsiz yetişkinlere özgeçmiş yazma ve iş görüşmelerine hazırlanma konusunda {danışmanlığın yanı sıra} ücretsiz bilgisayar kursları da sunuyor; böylece bu kişiler birkaç farklı desteği tek bir yerden alabiliyor.",
+   "konu": "çalışma"
+  },
+  "not": "as well as: '-in yanı sıra'; eşit öğeleri ekleyerek bağlar. Rather than olmaz: 'yerine' der; oysa merkez iki hizmeti birlikte sunuyor."
+ },
+ {
+  "id": "7|before|zaman",
+  "o": {
+   "en": "Please turn off the lights {before} you leave the room.",
+   "tr": "Lütfen odadan {çıkmadan önce} ışıkları kapat.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- a bill becomes law in the United Kingdom, it must normally pass through the House of Commons and the House of Lords and receive royal assent.",
+   "a": "Before",
+   "d": [
+    [
+     "Even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "Whether",
+     "7|whether|seçenek"
+    ],
+    [
+     "Even if",
+     "7|even if|koşul + karşıtlık"
+    ],
+    [
+     "Given that",
+     "7|given that|neden/koşul"
+    ]
+   ],
+   "tr": "Birleşik Krallık'ta bir yasa tasarısı {yasalaşmadan önce} normalde Avam Kamarası'ndan ve Lordlar Kamarası'ndan geçmeli ve kraliyet onayı almalıdır.",
+   "konu": "hukuk"
+  },
+  "not": "before: '-meden önce'; ardından tam cümle gelir. Even though olmaz: karşıtlık bildirir; burada yasalaşmadan önceki aşamalar anlatılıyor."
+ },
+ {
+  "id": "7|even though|karşıtlık (zıtlık)",
+  "o": {
+   "en": "{Even though} he had a map, he got lost in the old city.",
+   "tr": "Elinde harita {olduğu hâlde} eski şehirde kayboldu.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "---- the Netherlands is one of the most densely populated countries in Europe, it is among the world's largest exporters of agricultural products.",
+   "a": "Even though",
+   "d": [
+    [
+     "Given that",
+     "7|given that|neden/koşul"
+    ],
+    [
+     "Unless",
+     "7|unless|koşul (olumsuz)"
+    ],
+    [
+     "Before",
+     "7|before|zaman"
+    ],
+    [
+     "So that",
+     "7|so that|amaç"
+    ]
+   ],
+   "tr": "Hollanda, Avrupa'nın en yoğun nüfuslu ülkelerinden biri {olduğu hâlde} dünyanın en büyük tarım ürünü ihracatçıları arasında yer alıyor.",
+   "konu": "ekonomi"
+  },
+  "not": "even though: '-dığı hâlde'; tam cümle alır, beklenmeyen durumu vurgular. Given that olmaz: '-diğine göre' anlamında neden bildirir."
+ },
+ {
+  "id": "7|even if|koşul + karşıtlık",
+  "o": {
+   "en": "I wouldn't live in that city {even if} they paid me a lot.",
+   "tr": "Bana çok para {verseler bile} o şehirde yaşamazdım.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "---- a building is only a few decades old, it can be legally protected in many countries when experts consider it an outstanding example of its architectural style.",
+   "a": "Even if",
+   "d": [
+    [
+     "Whether",
+     "7|whether|seçenek"
+    ],
+    [
+     "So that",
+     "7|so that|amaç"
+    ],
+    [
+     "As if",
+     "7|as if|benzetme"
+    ],
+    [
+     "Thus",
+     "7|thus|sonuç"
+    ]
+   ],
+   "tr": "Pek çok ülkede bir bina yalnızca birkaç on yıllık {olsa bile}, uzmanlar onu mimari üslubunun seçkin bir örneği sayıyorsa yasal koruma altına alınabilir.",
+   "konu": "kültür"
+  },
+  "not": "even if: '-se bile'; koşul gerçekleşse de sonucun değişmediğini bildirir. Whether olmaz: 'or (not)' ister; so that ise amaç bildirir."
+ },
+ {
+  "id": "7|as|tarz/benzetme",
+  "o": {
+   "en": "{As} I told you yesterday, the class starts at nine.",
+   "tr": "Dün sana {söylediğim gibi} ders dokuzda başlıyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "---- many linguists have pointed out, English spelling often fails to reflect modern pronunciation, because it became fixed while the way many vowels were pronounced was still changing.",
+   "a": "As",
+   "d": [
+    [
+     "Even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ],
+    [
+     "Whether",
+     "7|whether|seçenek"
+    ],
+    [
+     "Before",
+     "7|before|zaman"
+    ],
+    [
+     "After",
+     "7|after|zaman"
+    ]
+   ],
+   "tr": "Pek çok dilbilimcinin {belirttiği gibi}, İngilizce yazım çoğu zaman bugünkü söyleyişi yansıtmaz; bunun nedeni, yazımın pek çok ünlünün söylenişi hâlâ değişirken sabitlenmiş olmasıdır.",
+   "konu": "dil"
+  },
+  "not": "as: '-dığı gibi'; 'As many linguists have pointed out' kalıbında pointed out nesnesizdir. Even though ya da before gelseydi bir nesne gerekirdi."
+ },
+ {
+  "id": "7|not only ... but also|ekleme",
+  "o": {
+   "en": "The new teacher is {not only} kind {but also} very funny.",
+   "tr": "Yeni öğretmen {yalnızca} nazik {değil, aynı zamanda} çok da eğlenceli.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "The new metro line has ---- cut travel times for commuters ---- raised property prices in the districts it serves, two effects predicted by urban planners years ago.",
+   "a": "not only / but also",
+   "d": [
+    [
+     "either / or",
+     "7|either ... or|seçenek"
+    ],
+    [
+     "whether / or",
+     "7|whether ... or|seçenek/koşul"
+    ],
+    [
+     "as / as",
+     "7|as ... as|karşılaştırma"
+    ],
+    [
+     "so / that",
+     "7|so ... that|sonuç"
+    ]
+   ],
+   "tr": "Yeni metro hattı {yalnızca} işe gidip gelenlerin yolculuk sürelerini kısaltmakla {kalmadı}, {aynı zamanda} hizmet verdiği semtlerde konut fiyatlarını da yükseltti; kent plancıları bu iki etkiyi yıllar önce öngörmüştü.",
+   "konu": "kent"
+  },
+  "not": "not only X but also Y: 'yalnızca X değil, aynı zamanda Y'. Either ... or olmaz: 'ya X ya Y' der; oysa iki etki de gerçekleşti."
+ },
+ {
+  "id": "7|yet|karşıtlık",
+  "o": {
+   "en": "It was a sunny day, {yet} the beach was almost empty.",
+   "tr": "Güneşli bir gündü, {yine de} plaj neredeyse boştu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many people say that they value their privacy highly, ---- they regularly share personal information online in exchange for free apps and services.",
+   "a": "yet",
+   "d": [
+    [
+     "so",
+     "7|so|sonuç"
+    ],
+    [
+     "moreover",
+     "7|moreover|ekleme"
+    ],
+    [
+     "after",
+     "7|after|zaman"
+    ],
+    [
+     "in order to",
+     "7|in order to|amaç"
+    ]
+   ],
+   "tr": "Pek çok insan mahremiyetine büyük önem verdiğini söylüyor, {yine de} ücretsiz uygulama ve hizmetler karşılığında kişisel bilgilerini internette düzenli olarak paylaşıyor.",
+   "konu": "psikoloji"
+  },
+  "not": "yet: 'ama, yine de'; virgülden sonra beklenmedik durumu bağlar. So olmaz: sonuç bildirir; moreover ise ekleme bildirir ve noktadan sonra gelir."
+ },
+ {
+  "id": "7|whether|seçenek",
+  "o": {
+   "en": "I don't know {whether} the bank is open on Saturdays.",
+   "tr": "Bankanın cumartesi günleri açık {olup olmadığını} bilmiyorum.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Archaeologists still debate ---- Stonehenge was built mainly as a calendar, since its main stones line up with the sunrise on the longest day of the year.",
+   "a": "whether",
+   "d": [
+    [
+     "as if",
+     "7|as if|benzetme"
+    ],
+    [
+     "even if",
+     "7|even if|koşul + karşıtlık"
+    ],
+    [
+     "as long as",
+     "7|as long as|koşul"
+    ],
+    [
+     "after",
+     "7|after|zaman"
+    ]
+   ],
+   "tr": "Stonehenge'in ana taşları yılın en uzun gününde doğan güneşle aynı hizada olduğundan arkeologlar, yapının esasen bir takvim olarak inşa {edilip edilmediğini} hâlâ tartışıyor.",
+   "konu": "antropoloji"
+  },
+  "not": "whether: '-ip -mediği'; debate, ask, unsure gibi sözcüklerden sonra tam cümle getirir. Even if olmaz: '-se bile' der, bir soru bildirmez."
+ },
+ {
+  "id": "7|as ... as|karşılaştırma",
+  "o": {
+   "en": "My younger brother is now {as} tall {as} my father.",
+   "tr": "Küçük kardeşim artık {babam kadar} uzun.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Research on decision-making suggests that losing a sum of money upsets most people about twice ---- much ---- winning the same amount pleases them.",
+   "a": "as / as",
+   "d": [
+    [
+     "so / that",
+     "7|so ... that|sonuç"
+    ],
+    [
+     "both / and",
+     "7|both ... and|ekleme"
+    ],
+    [
+     "not only / but also",
+     "7|not only ... but also|ekleme"
+    ],
+    [
+     "whether / or",
+     "7|whether ... or|seçenek/koşul"
+    ]
+   ],
+   "tr": "Karar verme üzerine yapılan araştırmalar, bir miktar parayı kaybetmenin çoğu insanı, aynı miktarı kazanmanın sevindirdiğinin yaklaşık {iki katı kadar} üzdüğünü gösteriyor.",
+   "konu": "psikoloji"
+  },
+  "not": "as … as: '... kadar'; 'twice as much as' = iki katı kadar. So ... that olmaz: 'o kadar ... ki' anlamında sonuç bildirir; burada iki duygu kıyaslanıyor."
+ },
+ {
+  "id": "7|as if|benzetme",
+  "o": {
+   "en": "She talks {as if} she knows everything.",
+   "tr": "{Sanki} her şeyi {biliyormuş gibi} konuşuyor.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Many elderly patients complain that some doctors speak to them ---- they were small children, using overly simple words and directing their answers to younger relatives instead.",
+   "a": "as if",
+   "d": [
+    [
+     "as long as",
+     "7|as long as|koşul"
+    ],
+    [
+     "after",
+     "7|after|zaman"
+    ],
+    [
+     "whether",
+     "7|whether|seçenek"
+    ],
+    [
+     "even though",
+     "7|even though|karşıtlık (zıtlık)"
+    ]
+   ],
+   "tr": "Pek çok yaşlı hasta, bazı doktorların kendileriyle {sanki} küçük {çocuklarmış gibi} konuştuğundan, aşırı basit sözcükler kullandığından ve yanıtlarını onlar yerine genç akrabalarına verdiğinden yakınıyor.",
+   "konu": "toplum"
+  },
+  "not": "as if: 'sanki'; gerçek olmayan bir benzetme yapar ('as if they were children'). As long as olmaz: '-dığı sürece' anlamında koşul bildirir."
+ },
+ {
+  "id": "7|after|zaman",
+  "o": {
+   "en": "{After} we finished dinner, we went for a walk by the sea.",
+   "tr": "Akşam yemeğini {bitirdikten sonra} deniz kenarında yürüyüşe çıktık.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "---- the Great Fire of London destroyed much of the city in 1666, new building regulations required houses to be made of brick or stone instead of timber.",
+   "a": "After",
+   "d": [
+    [
+     "As if",
+     "7|as if|benzetme"
+    ],
+    [
+     "As long as",
+     "7|as long as|koşul"
+    ],
+    [
+     "Whether",
+     "7|whether|seçenek"
+    ],
+    [
+     "As a result",
+     "7|as a result|sonuç"
+    ]
+   ],
+   "tr": "1666'daki Büyük Londra Yangını kentin büyük bölümünü {yok ettikten sonra} çıkarılan yeni yapı kuralları, evlerin ahşap yerine tuğla ya da taştan yapılmasını zorunlu kıldı.",
+   "konu": "tarih"
+  },
+  "not": "after: '-dikten sonra'; ardından tam cümle gelir. As long as olmaz: '-dığı sürece' anlamında koşul bildirir; as a result ise noktadan sonra gelir."
+ },
+ {
+  "id": "7|in order to|amaç",
+  "o": {
+   "en": "I got up early {in order to} catch the first train.",
+   "tr": "İlk treni {yakalamak için} erkenden kalktım.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Some supermarkets now sell oddly shaped fruit and vegetables at lower prices ---- reduce the amount of food that is thrown away.",
+   "a": "in order to",
+   "d": [
+    [
+     "so that",
+     "7|so that|amaç"
+    ],
+    [
+     "after",
+     "7|after|zaman"
+    ],
+    [
+     "as long as",
+     "7|as long as|koşul"
+    ],
+    [
+     "as a result",
+     "7|as a result|sonuç"
+    ]
+   ],
+   "tr": "Bazı süpermarketler, çöpe atılan yiyecek miktarını {azaltmak için} şekli düzgün olmayan meyve ve sebzeleri artık daha düşük fiyata satıyor.",
+   "konu": "ekonomi"
+  },
+  "not": "in order to + yalın fiil: '-mek için'. So that olmaz: ardından özneli tam cümle ister ('so that they can reduce')."
+ },
+ {
+  "id": "7|as long as|koşul",
+  "o": {
+   "en": "You can borrow my bike {as long as} you bring it back tonight.",
+   "tr": "Bu akşam geri {getirdiğin sürece} bisikletimi ödünç alabilirsin.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many public libraries allow readers to renew borrowed books online again and again ---- no other reader has reserved them in the meantime.",
+   "a": "as long as",
+   "d": [
+    [
+     "until",
+     "7|until|zaman"
+    ],
+    [
+     "as if",
+     "7|as if|benzetme"
+    ],
+    [
+     "otherwise",
+     "7|otherwise|koşul"
+    ],
+    [
+     "as a result",
+     "7|as a result|sonuç"
+    ]
+   ],
+   "tr": "Pek çok halk kütüphanesi, bu arada başka bir okur {ayırtmadığı sürece} okurların ödünç aldıkları kitapların süresini internetten tekrar tekrar uzatmasına izin veriyor.",
+   "konu": "kültür"
+  },
+  "not": "as long as: '-dığı sürece'; koşul bildirir, tam cümle alır. Until olmaz: '-e kadar' anlamında zaman bildirir."
+ },
+ {
+  "id": "7|as a result|sonuç",
+  "o": {
+   "en": "She practised every day for a year. {As a result}, her piano playing improved a lot.",
+   "tr": "Bir yıl boyunca her gün çalıştı. {Sonuç olarak} piyanoda çok ilerledi.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Britain's first postage stamps, introduced in 1840, allowed people to send a letter anywhere in the country for a single penny. ----, the number of letters posted each year rose dramatically.",
+   "a": "As a result",
+   "d": [
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ],
+    [
+     "In other words",
+     "7|in other words|açıklama"
+    ],
+    [
+     "As long as",
+     "7|as long as|koşul"
+    ],
+    [
+     "Until",
+     "7|until|zaman"
+    ]
+   ],
+   "tr": "Britanya'da 1840'ta kullanıma giren ilk posta pulları, insanların ülkenin her yerine tek bir peniye mektup gönderebilmesini sağladı. {Sonuç olarak} her yıl postaya verilen mektup sayısı büyük bir hızla arttı.",
+   "konu": "tarih"
+  },
+  "not": "as a result: 'sonuç olarak'; noktadan sonra virgülle sonucu bağlar. In other words olmaz: o, aynı şeyi başka sözlerle söyler; burada ikinci cümle bir sonuç."
+ },
+ {
+  "id": "7|for example|örnekleme",
+  "o": {
+   "en": "Our town has many old buildings. {For example}, the library is three hundred years old.",
+   "tr": "Kasabamızda pek çok eski bina var. {Örneğin} kütüphane üç yüz yıllık.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Several English words come from the names of real people. ----, 'boycott' comes from Charles Boycott, a land agent in Ireland whom local people refused to deal with in 1880.",
+   "a": "For example",
+   "d": [
+    [
+     "Otherwise",
+     "7|otherwise|koşul"
+    ],
+    [
+     "In order to",
+     "7|in order to|amaç"
+    ],
+    [
+     "As long as",
+     "7|as long as|koşul"
+    ],
+    [
+     "After",
+     "7|after|zaman"
+    ]
+   ],
+   "tr": "İngilizcedeki bazı sözcükler gerçek kişilerin adlarından gelir. {Örneğin} 'boycott' (boykot) sözcüğü, 1880'de İrlanda'da yöre halkının hiçbir ilişki kurmayı reddettiği arazi kâhyası Charles Boycott'un adından gelir.",
+   "konu": "dil"
+  },
+  "not": "for example: 'örneğin'; noktadan sonra virgülle önceki genel yargıya örnek verir. Otherwise olmaz: 'aksi takdirde' anlamında koşul bildirir."
+ }
+]

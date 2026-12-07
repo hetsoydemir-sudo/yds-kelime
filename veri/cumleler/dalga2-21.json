@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "4|go back to|",
+  "o": {
+   "en": "The friendship between our two families {goes back to} my grandparents' school days.",
+   "tr": "Ailelerimiz arasındaki dostluk, büyükanne ve büyükbabamın okul yıllarına {dayanıyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Although they were inspired by athletic contests held in ancient Greece, the modern Olympic Games only ---- 1896, when the first of them took place in Athens.",
+   "a": "go back to",
+   "d": [
+    [
+     "keep up with",
+     "4|keep up with|"
+    ],
+    [
+     "come across",
+     "4|come across|"
+    ],
+    [
+     "get over",
+     "4|get over|"
+    ],
+    [
+     "figure out",
+     "4|figure out|"
+    ]
+   ],
+   "tr": "Modern Olimpiyat Oyunları, Antik Yunan'da düzenlenen atletizm yarışmalarından esinlenmiş olsa da ancak 1896'ya, yani ilkinin Atina'da düzenlendiği yıla {dayanıyor}.",
+   "konu": "tarih"
+  },
+  "not": "go back to burada 'geçmişi ...'e dayanmak' (date back to gibi). 'Geri dönmek' anlamı da vardır: go back to work."
+ },
+ {
+  "id": "4|trace back to|",
+  "o": {
+   "en": "Doctors {traced} the food poisoning {back to} a small restaurant near the school.",
+   "tr": "Doktorlar gıda zehirlenmesinin {izini} okulun yakınındaki küçük bir lokantaya kadar {sürdü}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Linguists believe that many of the Italian words in the dialects of several Mediterranean ports ---- the merchants from Genoa and Venice who settled there during the Middle Ages.",
+   "a": "trace back to",
+   "d": [
+    [
+     "pick up",
+     "4|pick up|"
+    ],
+    [
+     "sort out",
+     "4|sort out|"
+    ],
+    [
+     "put up with",
+     "4|put up with|"
+    ],
+    [
+     "leave out",
+     "4|leave out|"
+    ]
+   ],
+   "tr": "Dilbilimcilere göre Akdeniz'deki birkaç liman kentinin ağızlarında geçen İtalyanca sözcüklerin pek çoğunun {kökeni}, Orta Çağ'da bu kentlere yerleşen Cenevizli ve Venedikli tüccarlara {dayanır}.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|die out|",
+  "o": {
+   "en": "Dinosaurs {died out} millions of years ago.",
+   "tr": "Dinozorların {nesli} milyonlarca yıl önce {tükendi}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "As automatic telephone exchanges spread during the twentieth century, the job of switchboard operator, once common among young women, gradually ---- in most industrialised countries.",
+   "a": "died out",
+   "d": [
+    [
+     "picked up",
+     "4|pick up|"
+    ],
+    [
+     "worked out",
+     "4|work out|"
+    ],
+    [
+     "set out",
+     "4|set out|"
+    ],
+    [
+     "backed up",
+     "4|back up|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılda otomatik telefon santralleri yayıldıkça, bir zamanlar genç kadınlar arasında sık görülen santral memurluğu mesleği sanayileşmiş ülkelerin çoğunda yavaş yavaş {yok oldu}.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|wipe out|",
+  "o": {
+   "en": "The flood {wiped out} almost all the crops in the valley.",
+   "tr": "Sel, vadideki ekinlerin neredeyse tamamını {silip süpürdü}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The hyperinflation that struck Germany in the early 1920s ---- the savings of many middle-class families within months, which, according to many historians, weakened their trust in the young republic.",
+   "a": "wiped out",
+   "d": [
+    [
+     "figured out",
+     "4|figure out|"
+    ],
+    [
+     "kept up with",
+     "4|keep up with|"
+    ],
+    [
+     "came across",
+     "4|come across|"
+    ],
+    [
+     "got over",
+     "4|get over|"
+    ]
+   ],
+   "tr": "1920'lerin başında Almanya'yı vuran hiperenflasyon, pek çok orta sınıf ailenin birikimlerini birkaç ay içinde {silip süpürdü}; birçok tarihçiye göre bu durum, söz konusu ailelerin genç cumhuriyete duyduğu güveni sarstı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|put off|",
+  "o": {
+   "en": "The airline {put off} our flight until the next morning.",
+   "tr": "Havayolu şirketi uçuşumuzu ertesi sabaha {erteledi}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Out of fear of receiving bad news, many people ---- a visit to the doctor even when they notice worrying symptoms, a delay that can allow treatable illnesses to become far more serious.",
+   "a": "put off",
+   "d": [
+    [
+     "pick up",
+     "4|pick up|"
+    ],
+    [
+     "back up",
+     "4|back up|"
+    ],
+    [
+     "put up with",
+     "4|put up with|"
+    ],
+    [
+     "break up",
+     "4|break up|"
+    ]
+   ],
+   "tr": "Pek çok kişi, endişe verici belirtiler fark ettiğinde bile kötü bir haber almaktan korktuğu için doktora gitmeyi {erteliyor}; bu gecikme, tedavi edilebilir hastalıkların çok daha ciddi bir hâl almasına yol açabilir.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|lay sb off|",
+  "o": {
+   "en": "The café {laid} my sister {off} because it had very few customers.",
+   "tr": "Kafe, müşterisi çok az olduğu için kız kardeşimi {işten çıkardı}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "When demand for their products falls, firms in some countries tend to ---- workers quickly, whereas in others strict labour laws encourage employers to reduce everyone's working hours instead.",
+   "a": "lay off",
+   "d": [
+    [
+     "back up",
+     "4|back up|"
+    ],
+    [
+     "split up",
+     "4|split up|"
+    ],
+    [
+     "pick up",
+     "4|pick up|"
+    ],
+    [
+     "mess up",
+     "4|mess up|"
+    ]
+   ],
+   "tr": "Ürünlerine olan talep düştüğünde bazı ülkelerde şirketler çalışanlarını hızla {işten çıkarma} eğilimindeyken, başka ülkelerde katı iş yasaları işverenleri bunun yerine herkesin çalışma saatlerini azaltmaya yöneltir.",
+   "konu": "ekonomi"
+  },
+  "not": "lay sb off ayrılabilir: lay off workers / lay them off. Edilgen: be laid off. Çekimi lay-laid-laid; lie (uzanmak) ile karıştırma."
+ },
+ {
+  "id": "4|leave out|",
+  "o": {
+   "en": "When she wrote the guest list, she {left out} her noisy cousin.",
+   "tr": "Davetli listesini yazarken gürültücü kuzenini {dışarıda bıraktı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Some early opinion polls produced misleading results because they ---- people without telephones, who tended to be poorer and to hold different political views from the rest of the population.",
+   "a": "left out",
+   "d": [
+    [
+     "laid off",
+     "4|lay sb off|"
+    ],
+    [
+     "backed up",
+     "4|back up|"
+    ],
+    [
+     "broke up",
+     "4|break up|"
+    ],
+    [
+     "wore away",
+     "4|wear away|"
+    ]
+   ],
+   "tr": "İlk kamuoyu yoklamalarından bazıları, telefonu olmayan insanları {dışarıda bıraktığı} için yanıltıcı sonuçlar verdi; oysa bu insanlar genellikle daha yoksuldu ve siyasi görüşleri toplumun geri kalanından farklıydı.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|be made up of|",
+  "o": {
+   "en": "Our choir {is made up of} twenty women and ten men.",
+   "tr": "Korumuz yirmi kadın ve on erkekten {oluşuyor}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In many low-income countries, the economy ---- millions of small farms and family businesses rather than large companies, so relatively few workers receive a regular wage or have a written contract.",
+   "a": "is made up of",
+   "d": [
+    [
+     "lives up to",
+     "4|live up to|"
+    ],
+    [
+     "lays off",
+     "4|lay sb off|"
+    ],
+    [
+     "breaks up",
+     "4|break up|"
+    ],
+    [
+     "sets apart",
+     "4|set apart|"
+    ]
+   ],
+   "tr": "Düşük gelirli pek çok ülkede ekonomi, büyük şirketlerden değil milyonlarca küçük çiftlikten ve aile işletmesinden {oluşur}; bu yüzden görece az sayıda işçi düzenli bir ücret alır ya da yazılı bir sözleşmeyle çalışır.",
+   "konu": "ekonomi"
+  },
+  "not": "be made up of edilgen yapıdadır. Aynı anlamdaki consist of ise etkendir ve edilgen yapılmaz: 'is consisted of' yanlıştır."
+ },
+ {
+  "id": "4|break up|",
+  "o": {
+   "en": "When the old empire {broke up}, many new countries appeared on the map.",
+   "tr": "Eski imparatorluk {parçalanınca} haritada pek çok yeni ülke belirdi.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "In 1911, the United States Supreme Court ordered that the country's largest oil company be ----, and the more than thirty smaller firms created from it had to operate as separate competitors.",
+   "a": "broken up",
+   "d": [
+    [
+     "backed up",
+     "4|back up|"
+    ],
+    [
+     "left out",
+     "4|leave out|"
+    ],
+    [
+     "brought forward",
+     "4|bring forward|"
+    ],
+    [
+     "ironed out",
+     "4|iron out|"
+    ]
+   ],
+   "tr": "1911'de ABD Yüksek Mahkemesi, ülkenin en büyük petrol şirketinin {parçalanmasına} hükmetti; şirketten doğan otuzdan fazla küçük firma da bundan sonra birbirinden bağımsız rakipler olarak faaliyet göstermek zorunda kaldı.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|break apart|",
+  "o": {
+   "en": "The ice on the lake {broke apart} as the weather got warmer.",
+   "tr": "Hava ısındıkça göldeki buz {parçalara ayrıldı}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "In parts of South Asia, workers with little more than hammers and gas torches ---- old cargo ships on open beaches, a dangerous job that offers many poor families a regular, if low, income.",
+   "a": "break apart",
+   "d": [
+    [
+     "back up",
+     "4|back up|"
+    ],
+    [
+     "leave out",
+     "4|leave out|"
+    ],
+    [
+     "hold back",
+     "4|hold back|"
+    ],
+    [
+     "bring forward",
+     "4|bring forward|"
+    ]
+   ],
+   "tr": "Güney Asya'nın bazı bölgelerinde, çekiç ve gazlı kesme aletinden başka pek bir donanımı olmayan işçiler eski yük gemilerini açık kumsallarda {parçalıyor}; bu tehlikeli iş pek çok yoksul aileye düşük de olsa düzenli bir gelir sağlıyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|set apart|",
+  "o": {
+   "en": "His kindness {sets} him {apart} from the other teachers at our school.",
+   "tr": "Nezaketi onu okulumuzdaki diğer öğretmenlerden {farklı kılıyor}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "According to many art historians, what ---- the painters of the Dutch Golden Age is their strong interest in scenes of ordinary daily life rather than in religious or historical subjects.",
+   "a": "sets apart",
+   "d": [
+    [
+     "boils down to",
+     "4|boil down to|"
+    ],
+    [
+     "leaves out",
+     "4|leave out|"
+    ],
+    [
+     "lives up to",
+     "4|live up to|"
+    ],
+    [
+     "wears away",
+     "4|wear away|"
+    ]
+   ],
+   "tr": "Pek çok sanat tarihçisine göre Hollanda Altın Çağı ressamlarını {farklı kılan}, dinî ya da tarihî konulardan çok gündelik yaşam sahnelerine duydukları güçlü ilgidir.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|split up|",
+  "o": {
+   "en": "The guide {split up} the large tour group into two smaller ones.",
+   "tr": "Rehber büyük tur grubunu iki küçük gruba {böldü}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In regions where custom required parents to ---- their land so that every child received an equal share, family farms became smaller with each generation and often too small to support a household.",
+   "a": "split up",
+   "d": [
+    [
+     "back up",
+     "4|back up|"
+    ],
+    [
+     "lay off",
+     "4|lay sb off|"
+    ],
+    [
+     "put off",
+     "4|put off|"
+    ],
+    [
+     "bring forward",
+     "4|bring forward|"
+    ]
+   ],
+   "tr": "Geleneğin, her çocuğun eşit pay alması için anne babaların topraklarını {bölmesini} gerektirdiği bölgelerde aile çiftlikleri her kuşakta biraz daha küçüldü ve çoğu zaman bir haneyi geçindiremeyecek kadar ufaldı.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|back up|",
+  "o": {
+   "en": "When the teacher didn't believe me, my classmates {backed up} my story.",
+   "tr": "Öğretmen bana inanmayınca sınıf arkadaşlarım anlattıklarımı {destekledi}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Satellite images showing a sharp rise in night-time lighting ---- the economists' claim that the region's economy had grown far faster than official statistics suggested.",
+   "a": "backed up",
+   "d": [
+    [
+     "split up",
+     "4|split up|"
+    ],
+    [
+     "laid off",
+     "4|lay sb off|"
+    ],
+    [
+     "phased out",
+     "4|phase out|"
+    ],
+    [
+     "left out",
+     "4|leave out|"
+    ]
+   ],
+   "tr": "Gece aydınlatmasında keskin bir artış olduğunu gösteren uydu görüntüleri, iktisatçıların şu iddiasını {destekledi}: Bölge ekonomisi, resmî istatistiklerin gösterdiğinden çok daha hızlı büyümüştü.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|go on|",
+  "o": {
+   "en": "The meeting {went on} for three hours, so everyone was very tired.",
+   "tr": "Toplantı üç saat {sürdü}, bu yüzden herkes çok yorgundu.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "The so-called Hundred Years' War between England and France actually ---- for more than a century, from 1337 until 1453, although the fighting was interrupted by long periods of truce.",
+   "a": "went on",
+   "d": [
+    [
+     "broke out",
+     "4|break out|"
+    ],
+    [
+     "showed up",
+     "4|show up|"
+    ],
+    [
+     "wore off",
+     "4|wear off|"
+    ],
+    [
+     "came across",
+     "4|come across|"
+    ]
+   ],
+   "tr": "İngiltere ile Fransa arasındaki Yüz Yıl Savaşları, çatışmalar uzun ateşkes dönemleriyle kesintiye uğramış olsa da aslında 1337'den 1453'e kadar, yani yüz yıldan uzun {sürdü}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|carry on|",
+  "o": {
+   "en": "Even after the rain started, the children {carried on} playing football.",
+   "tr": "Yağmur başladıktan sonra bile çocuklar futbol oynamayı {sürdürdü}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Studies of family firms suggest that relatively few survive into the third generation, partly because many grandchildren are unwilling to ---- the business that their grandparents founded.",
+   "a": "carry on",
+   "d": [
+    [
+     "use up",
+     "4|use up|"
+    ],
+    [
+     "wipe out",
+     "4|wipe out|"
+    ],
+    [
+     "rule out",
+     "4|rule out|"
+    ],
+    [
+     "get over",
+     "4|get over|"
+    ]
+   ],
+   "tr": "Aile şirketleri üzerine yapılan araştırmalar, bu şirketlerin görece azının üçüncü kuşağa ulaşabildiğini gösteriyor; bunun bir nedeni de pek çok torunun, büyükanne ve büyükbabalarının kurduğu işi {sürdürmeye} istekli olmaması.",
+   "konu": "ekonomi"
+  },
+  "not": "carry on: 'sürdürmek, devam etmek'. carry out ise 'yürütmek, gerçekleştirmek'tir: carry out a survey. İkisi sık karıştırılır."
+ },
+ {
+  "id": "4|boil down to|",
+  "o": {
+   "en": "Most arguments between my brothers {boil down to} one thing: who uses the computer.",
+   "tr": "Kardeşlerim arasındaki tartışmaların çoğu {özünde} tek bir meseleden {ibaret}: bilgisayarı kimin kullanacağı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Although the debate over the new housing law involved many technical details, it largely ---- a single question: who should pay the cost of making old homes more energy-efficient?",
+   "a": "boiled down to",
+   "d": [
+    [
+     "wore away",
+     "4|wear away|"
+    ],
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "laid off",
+     "4|lay sb off|"
+    ],
+    [
+     "phased out",
+     "4|phase out|"
+    ]
+   ],
+   "tr": "Yeni konut yasasına ilişkin tartışma pek çok teknik ayrıntı içerse de {özünde} tek bir sorudan {ibaretti}: Eski evleri daha enerji verimli hâle getirmenin maliyetini kim karşılamalı?",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|rule out|",
+  "o": {
+   "en": "The weather forecast does not {rule out} snow this weekend.",
+   "tr": "Hava tahmini bu hafta sonu kar yağışını {ihtimal dışı bırakmıyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "After a careful study of the skeleton, the researchers were able to ---- violence as the cause of death, since the bones showed no signs of injury and pointed instead to a long illness.",
+   "a": "rule out",
+   "d": [
+    [
+     "run out of",
+     "4|run out of|"
+    ],
+    [
+     "bring up",
+     "4|bring up|"
+    ],
+    [
+     "work out",
+     "4|work out|"
+    ],
+    [
+     "put up with",
+     "4|put up with|"
+    ]
+   ],
+   "tr": "Araştırmacılar iskeleti dikkatle inceledikten sonra şiddeti ölüm nedeni olarak {olasılık dışı bırakabildi}; çünkü kemiklerde hiçbir yaralanma izi yoktu, kemikler daha çok uzun süren bir hastalığa işaret ediyordu.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|phase out|",
+  "o": {
+   "en": "The government plans to {phase out} the old coins over three years.",
+   "tr": "Hükümet eski madenî paraları üç yıl içinde {aşamalı olarak kaldırmayı} planlıyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Between 2009 and 2012, the European Union ---- traditional light bulbs, starting with the most powerful ones and replacing them step by step with types that use far less electricity.",
+   "a": "phased out",
+   "d": [
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "stood up for",
+     "4|stand up for|"
+    ],
+    [
+     "looked down on",
+     "4|look down on|"
+    ],
+    [
+     "fell behind",
+     "4|fall behind|"
+    ]
+   ],
+   "tr": "Avrupa Birliği 2009-2012 yılları arasında geleneksel ampulleri, en yüksek güçte olanlardan başlayarak ve yerlerine çok daha az elektrik harcayan türleri koyarak {aşamalı olarak kaldırdı}.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|wear away|",
+  "o": {
+   "en": "Over many years, the sea {wore away} the rocks along the coast.",
+   "tr": "Deniz yıllar içinde kıyı boyunca uzanan kayaları {aşındırdı}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The feet of countless visitors over the centuries have gradually ---- the stone steps of many medieval churches and castles, leaving visible hollows in the middle of many of them.",
+   "a": "worn away",
+   "d": [
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "looked down on",
+     "4|look down on|"
+    ],
+    [
+     "stood up for",
+     "4|stand up for|"
+    ],
+    [
+     "held back",
+     "4|hold back|"
+    ]
+   ],
+   "tr": "Yüzyıllar boyunca gelen sayısız ziyaretçinin ayakları, pek çok Orta Çağ kilisesinin ve şatosunun taş basamaklarını zamanla {aşındırdı} ve bu basamakların birçoğunun ortasında gözle görülür çukurlar bıraktı.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|wear off|",
+  "o": {
+   "en": "The coffee helped at first, but it {wore off} after an hour.",
+   "tr": "Kahve başta işe yaradı ama bir saat sonra {etkisini yitirdi}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Studies of advertising suggest that the influence of a single television advertisement on shoppers usually ---- within a few weeks, which is why companies repeat the same message many times.",
+   "a": "wears off",
+   "d": [
+    [
+     "carries on",
+     "4|carry on|"
+    ],
+    [
+     "fits in",
+     "4|fit in|"
+    ],
+    [
+     "comes across",
+     "4|come across|"
+    ],
+    [
+     "breaks out",
+     "4|break out|"
+    ]
+   ],
+   "tr": "Reklamcılık üzerine yapılan araştırmalar, tek bir televizyon reklamının alışveriş yapanlar üzerinde genellikle birkaç hafta içinde {etkisini yitirdiğine} işaret ediyor; şirketlerin aynı mesajı defalarca yinelemesinin nedeni de bu.",
+   "konu": "medya"
+  },
+  "not": "wear off: bir etkinin, acının ya da heyecanın geçmesi. wear away ise 'aşındırmak, aşınmak'tır: The sea wore away the rocks."
+ },
+ {
+  "id": "4|make up for|",
+  "o": {
+   "en": "I'm sorry I forgot your birthday; let me {make up for} it with dinner.",
+   "tr": "Doğum gününü unuttuğum için üzgünüm; bunu bir akşam yemeğiyle {telafi edeyim}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "To ---- the long hours their staff work during the busy summer season, some seaside hotels give employees additional paid leave in the quieter winter months.",
+   "a": "make up for",
+   "d": [
+    [
+     "point out",
+     "4|point out|"
+    ],
+    [
+     "turn down",
+     "4|turn down|"
+    ],
+    [
+     "date back to",
+     "4|date back to|"
+    ],
+    [
+     "come up with",
+     "4|come up with|"
+    ]
+   ],
+   "tr": "Bazı sahil otelleri, çalışanlarının yoğun yaz sezonunda yaptığı uzun mesaiyi {telafi etmek} için onlara daha sakin geçen kış aylarında ek ücretli izin veriyor.",
+   "konu": "çalışma"
+  },
+  "not": "make up for: 'telafi etmek'. for olmadan make up genellikle 'oluşturmak' ya da 'uydurmak' demektir: make up a story."
+ },
+ {
+  "id": "4|narrow down|",
+  "o": {
+   "en": "We {narrowed down} our list of holiday places to just two cities.",
+   "tr": "Tatil için düşündüğümüz yerlerin listesini yalnızca iki şehre {daralttık}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Faced with dozens of possible locations for the new regional hospital, planners used data on travel times and population to ---- their options before consulting local residents on a shortlist.",
+   "a": "narrow down",
+   "d": [
+    [
+     "run out of",
+     "4|run out of|"
+    ],
+    [
+     "put up with",
+     "4|put up with|"
+    ],
+    [
+     "mess up",
+     "4|mess up|"
+    ],
+    [
+     "lay off",
+     "4|lay sb off|"
+    ]
+   ],
+   "tr": "Yeni bölge hastanesi için onlarca olası yerle karşı karşıya kalan planlamacılar, kısa listeyi yerel halka danışmadan önce yolculuk sürelerine ve nüfusa ilişkin verilerden yararlanarak seçeneklerini {daralttı}.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|iron out|",
+  "o": {
+   "en": "My sister and I sat down together to {iron out} our problems over sharing the car.",
+   "tr": "Kız kardeşimle, arabayı paylaşmakla ilgili sorunlarımızı {çözmek} için oturup konuştuk.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "After the merger of two regional banks, managers spent most of the first year trying to ---- disagreements among staff over working hours, pay and the way decisions should be made.",
+   "a": "iron out",
+   "d": [
+    [
+     "look down on",
+     "4|look down on|"
+    ],
+    [
+     "stand up for",
+     "4|stand up for|"
+    ],
+    [
+     "give off",
+     "4|give off|"
+    ],
+    [
+     "boil down to",
+     "4|boil down to|"
+    ]
+   ],
+   "tr": "İki bölgesel bankanın birleşmesinin ardından yöneticiler ilk yılın büyük kısmını, çalışanlar arasında çalışma saatleri, ücretler ve kararların nasıl alınması gerektiği konusundaki anlaşmazlıkları {çözmeye} çalışarak geçirdi.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|live up to|",
+  "o": {
+   "en": "The film did not {live up to} my expectations.",
+   "tr": "Film beklentilerimi {karşılamadı}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "Many experts in the 1960s believed that educational television would transform schooling, but it largely failed to ---- these expectations, as most teachers continued to rely on textbooks and classroom discussion.",
+   "a": "live up to",
+   "d": [
+    [
+     "look down on",
+     "4|look down on|"
+    ],
+    [
+     "give off",
+     "4|give off|"
+    ],
+    [
+     "wear away",
+     "4|wear away|"
+    ],
+    [
+     "come up against",
+     "4|come up against|"
+    ]
+   ],
+   "tr": "1960'larda pek çok uzman, eğitim televizyonunun okullardaki öğretimi kökten değiştireceğine inanıyordu; ancak öğretmenlerin çoğu ders kitaplarına ve sınıf içi tartışmaya dayanmayı sürdürdüğü için eğitim televizyonu bu beklentileri büyük ölçüde {karşılayamadı}.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|set aside|",
+  "o": {
+   "en": "I {set aside} an hour every evening for reading.",
+   "tr": "Her akşam kitap okumak için bir saat {ayırıyorum}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In some countries, developers of new housing estates are required by law to ---- part of the land for parks and playgrounds, so that families have green spaces close to home.",
+   "a": "set aside",
+   "d": [
+    [
+     "put up with",
+     "4|put up with|"
+    ],
+    [
+     "bring up",
+     "4|bring up|"
+    ],
+    [
+     "mess up",
+     "4|mess up|"
+    ],
+    [
+     "lay off",
+     "4|lay sb off|"
+    ]
+   ],
+   "tr": "Bazı ülkelerde yeni konut siteleri inşa eden şirketler, ailelerin evlerine yakın yeşil alanlara sahip olması için arazinin bir bölümünü yasa gereği parklara ve oyun alanlarına {ayırmak} zorunda.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|do away with|",
+  "o": {
+   "en": "The new manager {did away with} long Monday meetings.",
+   "tr": "Yeni müdür uzun pazartesi toplantılarını {ortadan kaldırdı}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "During the nineteenth century, several countries ---- imprisonment for unpaid debts, recognising that locking people up only made it harder for them to repay what they owed.",
+   "a": "did away with",
+   "d": [
+    [
+     "stood up for",
+     "4|stand up for|"
+    ],
+    [
+     "backed up",
+     "4|back up|"
+    ],
+    [
+     "gave off",
+     "4|give off|"
+    ],
+    [
+     "boiled down to",
+     "4|boil down to|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda birkaç ülke, insanları hapse atmanın borçlarını ödemelerini yalnızca zorlaştırdığını kabul ederek ödenmemiş borçlar yüzünden hapis cezası verilmesini {ortadan kaldırdı}.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|hold back|",
+  "o": {
+   "en": "His fear of speaking in public {held} him {back} at work.",
+   "tr": "Topluluk önünde konuşma korkusu iş yerinde ilerlemesini {engelledi}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Historians note that tolls and duties collected at dozens of internal borders ---- trade between the many small German states until a customs union removed most of them in 1834.",
+   "a": "held back",
+   "d": [
+    [
+     "gave off",
+     "4|give off|"
+    ],
+    [
+     "backed up",
+     "4|back up|"
+    ],
+    [
+     "boiled down to",
+     "4|boil down to|"
+    ],
+    [
+     "put aside",
+     "4|put aside|"
+    ]
+   ],
+   "tr": "Tarihçiler, onlarca iç sınırda alınan geçiş ücretlerinin ve gümrük vergilerinin, 1834'te bir gümrük birliği bunların çoğunu kaldırana kadar çok sayıda küçük Alman devleti arasındaki ticareti {engellediğini} belirtir.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|bring forward|",
+  "o": {
+   "en": "The exam was {brought forward} by a week, so we have less time to study.",
+   "tr": "Sınav bir hafta {öne alındı}, bu yüzden çalışmak için daha az vaktimiz var.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Because the number of young families moving into the district rose faster than expected, the council decided to ---- the opening of the new primary school by a full year.",
+   "a": "bring forward",
+   "d": [
+    [
+     "put aside",
+     "4|put aside|"
+    ],
+    [
+     "iron out",
+     "4|iron out|"
+    ],
+    [
+     "weed out",
+     "4|weed out|"
+    ],
+    [
+     "phase out",
+     "4|phase out|"
+    ]
+   ],
+   "tr": "İlçeye taşınan genç ailelerin sayısı beklenenden hızlı arttığı için belediye, yeni ilkokulun açılışını tam bir yıl {öne almaya} karar verdi.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|put down to|",
+  "o": {
+   "en": "He {puts} his success {down to} hard work and a bit of luck.",
+   "tr": "Başarısını sıkı çalışmaya ve biraz da şansa {bağlıyor}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "For centuries, outbreaks of fever in marshy regions ---- 'bad air' rising from the swamps, until scientists showed in the late nineteenth century that mosquitoes spread malaria.",
+   "a": "were put down to",
+   "d": [
+    [
+     "came up against",
+     "4|come up against|"
+    ],
+    [
+     "gave off",
+     "4|give off|"
+    ],
+    [
+     "wore away",
+     "4|wear away|"
+    ],
+    [
+     "weeded out",
+     "4|weed out|"
+    ]
+   ],
+   "tr": "Bataklık bölgelerde görülen ateşli hastalık salgınları yüzyıllar boyunca bataklıklardan yükselen 'kötü hava'ya {bağlandı}; ta ki bilim insanları on dokuzuncu yüzyılın sonlarında sıtmayı sivrisineklerin yaydığını gösterene dek.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|cut back on|",
+  "o": {
+   "en": "We need to {cut back on} eating out because money is tight this month.",
+   "tr": "Bu ay paramız kısıtlı olduğu için dışarıda yemeyi {azaltmamız} gerekiyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "When online meetings became common during the pandemic, many firms ---- business travel, and some never returned to their old habits after discovering how much money they had saved.",
+   "a": "cut back on",
+   "d": [
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "ironed out",
+     "4|iron out|"
+    ],
+    [
+     "gave off",
+     "4|give off|"
+    ],
+    [
+     "came up against",
+     "4|come up against|"
+    ]
+   ],
+   "tr": "Pandemi sırasında çevrimiçi toplantılar yaygınlaşınca pek çok şirket iş seyahatlerini {azalttı}; bazıları da ne kadar tasarruf ettiklerini fark edince bir daha eski alışkanlıklarına dönmedi.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|crack down on|",
+  "o": {
+   "en": "The city is {cracking down on} people who throw rubbish in the street.",
+   "tr": "Belediye, sokağa çöp atanlara karşı {sert önlemler alıyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Several coastal states have started to ---- illegal fishing in their waters, using satellites to track suspicious boats and imposing heavy fines on the companies that own them.",
+   "a": "crack down on",
+   "d": [
+    [
+     "live up to",
+     "4|live up to|"
+    ],
+    [
+     "give off",
+     "4|give off|"
+    ],
+    [
+     "back up",
+     "4|back up|"
+    ],
+    [
+     "split up",
+     "4|split up|"
+    ]
+   ],
+   "tr": "Birkaç kıyı devleti, karasularındaki yasa dışı balıkçılığa karşı {sert önlemler almaya} başladı: Şüpheli tekneleri uydularla izliyor, bu teknelerin sahibi olan şirketlere de ağır para cezaları veriyor.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|look down on|",
+  "o": {
+   "en": "Some people {look down on} others who didn't go to university.",
+   "tr": "Bazı insanlar üniversiteye gitmemiş olanları {küçümser}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In many pre-industrial societies, the upper classes ---- manual labour, regarding physical work as unsuitable for people of their social standing, and left such tasks to servants and labourers.",
+   "a": "looked down on",
+   "d": [
+    [
+     "gave off",
+     "4|give off|"
+    ],
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "backed up",
+     "4|back up|"
+    ],
+    [
+     "ironed out",
+     "4|iron out|"
+    ]
+   ],
+   "tr": "Sanayi öncesi pek çok toplumda üst sınıflar bedensel çalışmayı kendi toplumsal konumlarındaki insanlara yakışmayan bir şey olarak görür, el emeğini {küçümser} ve bu tür işleri hizmetçilere ve işçilere bırakırdı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|stand up for|",
+  "o": {
+   "en": "My older brother always {stood up for} me at school.",
+   "tr": "Ağabeyim okulda beni hep {savunurdu}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Linguists generally ---- regional dialects, arguing that they are not 'incorrect' versions of the standard language but complete systems with their own consistent grammatical rules.",
+   "a": "stand up for",
+   "d": [
+    [
+     "weed out",
+     "4|weed out|"
+    ],
+    [
+     "give off",
+     "4|give off|"
+    ],
+    [
+     "do away with",
+     "4|do away with|"
+    ],
+    [
+     "put aside",
+     "4|put aside|"
+    ]
+   ],
+   "tr": "Dilbilimciler, bölgesel ağızların standart dilin 'yanlış' biçimleri olmadığını, kendi tutarlı dil bilgisi kuralları olan eksiksiz sistemler olduğunu ileri sürerek genellikle bu ağızları {savunur}.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|keep up with|",
+  "o": {
+   "en": "I walk fast, so my little brother can't {keep up with} me.",
+   "tr": "Hızlı yürüdüğüm için küçük kardeşim bana {ayak uyduramıyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Courts in several countries have struggled to ---- the rising number of cases in recent years, so that some people now wait years for their disputes to be heard.",
+   "a": "keep up with",
+   "d": [
+    [
+     "come across",
+     "4|come across|"
+    ],
+    [
+     "throw away",
+     "4|throw away|"
+    ],
+    [
+     "put forward",
+     "4|put forward|"
+    ],
+    [
+     "use up",
+     "4|use up|"
+    ]
+   ],
+   "tr": "Son yıllarda birkaç ülkede mahkemeler artan dava sayısına {ayak uydurmakta} zorlanıyor; öyle ki bazı insanlar anlaşmazlıklarının görülmesi için yıllarca bekliyor.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|fall behind|",
+  "o": {
+   "en": "He was ill for a month and {fell behind} in maths.",
+   "tr": "Bir ay hasta olunca matematikte {geride kaldı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Towns that were bypassed by the new railway lines of the nineteenth century often ---- their better-connected neighbours, as trade and new industries moved to places with a station.",
+   "a": "fell behind",
+   "d": [
+    [
+     "gave off",
+     "4|give off|"
+    ],
+    [
+     "did away with",
+     "4|do away with|"
+    ],
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "weeded out",
+     "4|weed out|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda yeni demiryolu hatlarının uğramadığı kasabalar, ticaret ve yeni sanayiler istasyonu olan yerlere kaydıkça çoğu zaman ulaşım bağlantıları daha iyi olan komşularının {gerisinde kaldı}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|come into effect|",
+  "o": {
+   "en": "The new parking rules {come into effect} on the first of May.",
+   "tr": "Yeni otopark kuralları bir mayısta {yürürlüğe giriyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Although the law on flexible working was passed in March, it did not ---- until January of the following year, giving employers several months to adjust their contracts.",
+   "a": "come into effect",
+   "d": [
+    [
+     "hold back",
+     "4|hold back|"
+    ],
+    [
+     "wear away",
+     "4|wear away|"
+    ],
+    [
+     "split up",
+     "4|split up|"
+    ],
+    [
+     "back up",
+     "4|back up|"
+    ]
+   ],
+   "tr": "Esnek çalışmaya ilişkin yasa mart ayında kabul edilmiş olsa da ancak ertesi yılın ocak ayında {yürürlüğe girdi}; bu da işverenlere sözleşmelerini uyarlamaları için birkaç ay tanıdı.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|bring in|",
+  "o": {
+   "en": "The library {brought in} a new rule: no food near the books.",
+   "tr": "Kütüphane yeni bir kural {getirdi}: Kitapların yanında yiyecek yok.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "During the First World War, Germany and Britain ---- daylight saving time, moving clocks forward by an hour in summer so that less fuel would be needed for lighting in the evenings.",
+   "a": "brought in",
+   "d": [
+    [
+     "pointed out",
+     "4|point out|"
+    ],
+    [
+     "threw away",
+     "4|throw away|"
+    ],
+    [
+     "dated back to",
+     "4|date back to|"
+    ],
+    [
+     "made up for",
+     "4|make up for|"
+    ]
+   ],
+   "tr": "Birinci Dünya Savaşı sırasında Almanya ve İngiltere yaz saatini {uygulamaya soktu}: Akşamları aydınlatma için daha az yakıt gerekmesi amacıyla saatler yazın bir saat ileri alındı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|give off|",
+  "o": {
+   "en": "The old heater {gives off} a strange smell when we turn it on.",
+   "tr": "Eski soba, açtığımızda tuhaf bir koku {yayıyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Urban geographers note that asphalt roads and concrete buildings absorb heat during the day and ---- much of it at night, which helps explain why city centres stay warmer than the surrounding countryside.",
+   "a": "give off",
+   "d": [
+    [
+     "cut back on",
+     "4|cut back on|"
+    ],
+    [
+     "look down on",
+     "4|look down on|"
+    ],
+    [
+     "stand up for",
+     "4|stand up for|"
+    ],
+    [
+     "weed out",
+     "4|weed out|"
+    ]
+   ],
+   "tr": "Kent coğrafyacıları, asfalt yolların ve beton binaların gündüz ısıyı emip bunun büyük bölümünü geceleri {yaydığını} belirtiyor; kent merkezlerinin çevredeki kırsal alanlardan daha sıcak kalmasının bir nedeni de bu.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|break down|",
+  "o": {
+   "en": "Our car {broke down} on the way to the airport.",
+   "tr": "Havalimanına giderken arabamız {bozuldu}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Economists have observed that when diplomatic relations between two countries ----, trade between them often falls sharply, even if the governments never impose official sanctions.",
+   "a": "break down",
+   "d": [
+    [
+     "break out",
+     "4|break out|"
+    ],
+    [
+     "give up",
+     "4|give up|"
+    ],
+    [
+     "find out",
+     "4|find out|"
+    ],
+    [
+     "take up",
+     "4|take up|"
+    ]
+   ],
+   "tr": "İktisatçılar, iki ülke arasındaki diplomatik ilişkiler {bozulduğunda}, hükümetler resmî yaptırım uygulamasa bile aralarındaki ticaretin çoğu zaman keskin biçimde düştüğünü gözlemlemiştir.",
+   "konu": "siyaset"
+  },
+  "not": "break down: 'bozulmak, çökmek' (araba, görüşmeler, ilişkiler). break out ise 'patlak vermek'tir (savaş, salgın)."
+ },
+ {
+  "id": "4|put aside|",
+  "o": {
+   "en": "Let's {put aside} our differences and work together.",
+   "tr": "Gelin, aramızdaki farklılıkları {bir kenara bırakalım} ve birlikte çalışalım.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Even during the Cold War, American and Soviet scientists ---- their mutual distrust to test a new polio vaccine, which was given to millions of Soviet children in 1959.",
+   "a": "put aside",
+   "d": [
+    [
+     "stood up for",
+     "4|stand up for|"
+    ],
+    [
+     "brought forward",
+     "4|bring forward|"
+    ],
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "fell behind",
+     "4|fall behind|"
+    ]
+   ],
+   "tr": "Soğuk Savaş sırasında bile Amerikalı ve Sovyet bilim insanları, yeni bir çocuk felci aşısını denemek için karşılıklı güvensizliklerini {bir kenara bıraktı}; bu aşı 1959'da milyonlarca Sovyet çocuğuna uygulandı.",
+   "konu": "tarih"
+  },
+  "not": "put aside burada 'bir kenara bırakmak, görmezden gelmek'. Para için 'biriktirmek' anlamı da var: put aside money (set aside gibi)."
+ },
+ {
+  "id": "4|come up against|",
+  "o": {
+   "en": "Our plan for a new playground {came up against} strong opposition from neighbours.",
+   "tr": "Yeni oyun parkı planımız komşuların güçlü itirazıyla {karşılaştı}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Early efforts to persuade European peasants to grow potatoes often ---- deep suspicion, since many villagers believed that the unfamiliar plant from the Americas caused disease.",
+   "a": "came up against",
+   "d": [
+    [
+     "did away with",
+     "4|do away with|"
+    ],
+    [
+     "stood up for",
+     "4|stand up for|"
+    ],
+    [
+     "lived up to",
+     "4|live up to|"
+    ],
+    [
+     "gave off",
+     "4|give off|"
+    ]
+   ],
+   "tr": "Avrupalı köylüleri patates yetiştirmeye ikna etmeye yönelik ilk çabalar çoğu zaman derin bir kuşkuyla {karşılaştı}; çünkü pek çok köylü, Amerika kıtasından gelen bu yabancı bitkinin hastalığa yol açtığına inanıyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|get over|",
+  "o": {
+   "en": "It took her a long time to {get over} the death of her dog.",
+   "tr": "Köpeğinin ölümünü {atlatması} uzun zaman aldı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Sports psychologists report that athletes who lose an important final often need several months to ---- the disappointment, especially if they were widely expected to win.",
+   "a": "get over",
+   "d": [
+    [
+     "keep up with",
+     "4|keep up with|"
+    ],
+    [
+     "put forward",
+     "4|put forward|"
+    ],
+    [
+     "use up",
+     "4|use up|"
+    ],
+    [
+     "bring about",
+     "4|bring about|"
+    ]
+   ],
+   "tr": "Spor psikologları, önemli bir finali kaybeden sporcuların, özellikle de kazanmaları bekleniyorsa, bu hayal kırıklığını {atlatmak} için çoğu zaman birkaç aya ihtiyaç duyduğunu belirtiyor.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "4|weed out|",
+  "o": {
+   "en": "The teacher {weeded out} the weakest essays before choosing the winner.",
+   "tr": "Öğretmen kazananı seçmeden önce en zayıf kompozisyonları {eledi}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Many large employers now use online tests to ---- unsuitable applicants at an early stage, so that managers only need to interview the most promising candidates.",
+   "a": "weed out",
+   "d": [
+    [
+     "give off",
+     "4|give off|"
+    ],
+    [
+     "stand up for",
+     "4|stand up for|"
+    ],
+    [
+     "bring forward",
+     "4|bring forward|"
+    ],
+    [
+     "live up to",
+     "4|live up to|"
+    ]
+   ],
+   "tr": "Pek çok büyük işveren artık uygun olmayan adayları erken bir aşamada {elemek} için çevrimiçi testler kullanıyor; böylece yöneticilerin yalnızca en umut vadeden adaylarla görüşmesi yetiyor.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|impact on|",
+  "o": {
+   "en": "Music can have a big {impact on} how we feel.",
+   "tr": "Müzik, nasıl hissettiğimiz {üzerinde} büyük bir {etki} bırakabilir.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Studies suggest that the closure of a village's only bank or post office can have a serious ---- local life, especially for older residents who do not use online services.",
+   "a": "impact on",
+   "d": [
+    [
+     "consequence of",
+     "5|consequence of|"
+    ],
+    [
+     "focus on",
+     "5|focus on|"
+    ],
+    [
+     "source of",
+     "5|source of|"
+    ],
+    [
+     "lack of",
+     "5|lack of|"
+    ]
+   ],
+   "tr": "Araştırmalar, bir köydeki tek bankanın ya da postanenin kapanmasının, özellikle çevrimiçi hizmetleri kullanmayan yaşlı sakinler açısından, yerel yaşam {üzerinde} ciddi bir {etki} yaratabileceğini gösteriyor.",
+   "konu": "toplum"
+  },
+  "not": "impact ve effect isimleri on alır: an impact on sth. Fiil olan affect ise edat almaz: affect sth."
+ },
+ {
+  "id": "5|consequence of|",
+  "o": {
+   "en": "Feeling tired all day is often a {consequence of} sleeping too little.",
+   "tr": "Bütün gün yorgun hissetmek çoğu zaman az uyumanın bir {sonucudur}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Many linguists regard the spread of English as a global language as a direct ---- British colonial expansion and, in the twentieth century, the economic and cultural power of the United States.",
+   "a": "consequence of",
+   "d": [
+    [
+     "source of",
+     "5|source of|"
+    ],
+    [
+     "role in",
+     "5|role in|"
+    ],
+    [
+     "increase in",
+     "5|increase in|"
+    ],
+    [
+     "attention to",
+     "5|attention to|"
+    ]
+   ],
+   "tr": "Pek çok dilbilimci, İngilizcenin küresel bir dil olarak yayılmasını İngiliz sömürgeci genişlemesinin ve yirminci yüzyılda da ABD'nin ekonomik ve kültürel gücünün doğrudan bir {sonucu} olarak görür.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|information about/on|",
+  "o": {
+   "en": "Before the trip, I searched online for {information about} local bus routes.",
+   "tr": "Geziden önce internette yerel otobüs hatları {hakkında bilgi} aradım.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Many shoppers find the ---- the ingredients on food packaging hard to understand, since it is often printed in tiny letters and uses technical names that few people recognise.",
+   "a": "information about",
+   "d": [
+    [
+     "attention to",
+     "5|attention to|"
+    ],
+    [
+     "impact on",
+     "5|impact on|"
+    ],
+    [
+     "relationship with",
+     "5|relationship with/between|"
+    ],
+    [
+     "contrast with",
+     "5|contrast with/between|"
+    ]
+   ],
+   "tr": "Pek çok tüketici, gıda ambalajlarındaki içerikler {hakkında} verilen {bilgiyi} anlamakta zorlanıyor; çünkü bu bilgi çoğu zaman çok küçük harflerle basılıyor ve pek az kişinin tanıdığı teknik adlar içeriyor.",
+   "konu": "toplum"
+  },
+  "not": "information sayılamaz: 'an information' ya da 'informations' denmez; tek bir bilgi için a piece of information."
+ },
+ {
+  "id": "5|opposed to|",
+  "o": {
+   "en": "My grandfather is strongly {opposed to} selling the family house.",
+   "tr": "Dedem aile evinin satılmasına kesinlikle {karşı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In the 1840s, many doctors were strongly ---- the suggestion that they themselves were spreading infection through their unwashed hands, partly because it seemed to insult their professional standing.",
+   "a": "opposed to",
+   "d": [
+    [
+     "interested in",
+     "5|interested in|"
+    ],
+    [
+     "important to",
+     "5|important for/to|"
+    ],
+    [
+     "attention to",
+     "5|attention to|"
+    ],
+    [
+     "focus on",
+     "5|focus on|"
+    ]
+   ],
+   "tr": "1840'larda pek çok doktor, enfeksiyonu yıkanmamış elleriyle bizzat kendilerinin yaydığı düşüncesine kesinlikle {karşıydı}; bunun bir nedeni, bu düşüncenin mesleki saygınlıklarını zedeler gibi görünmesiydi.",
+   "konu": "tarih"
+  },
+  "not": "be opposed to + isim ya da -ing: opposed to selling. Buradaki to edattır; 'opposed to sell' yanlıştır."
+ },
+ {
+  "id": "5|relationship with/between|",
+  "o": {
+   "en": "My cousin does not have a good {relationship with} his father.",
+   "tr": "Kuzenimin babasıyla iyi bir {ilişkisi} yok.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Psychologists who timed pedestrians in towns of different sizes found a surprisingly close ---- the size of a place and the speed at which its residents walk, with people in larger cities moving faster.",
+   "a": "relationship between",
+   "d": [
+    [
+     "difference between",
+     "5|difference between/in|"
+    ],
+    [
+     "attention to",
+     "5|attention to|"
+    ],
+    [
+     "role in",
+     "5|role in|"
+    ],
+    [
+     "contrast between",
+     "5|contrast with/between|"
+    ]
+   ],
+   "tr": "Farklı büyüklükteki kasabalarda yayaların yürüme hızını ölçen psikologlar, bir yerin büyüklüğü ile sakinlerinin yürüme hızı {arasında} şaşırtıcı derecede güçlü bir {ilişki} buldu: Büyük kentlerde insanlar daha hızlı yürüyordu.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|increase in|",
+  "o": {
+   "en": "The {increase in} bus fares made many students angry.",
+   "tr": "Otobüs ücretlerindeki {artış} pek çok öğrenciyi kızdırdı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "The sharp ---- the price of cotton during the American Civil War, when supplies from the southern states were cut off, encouraged farmers in Egypt and India to grow far more of the crop.",
+   "a": "increase in",
+   "d": [
+    [
+     "relationship with",
+     "5|relationship with/between|"
+    ],
+    [
+     "risk of",
+     "5|risk of|"
+    ],
+    [
+     "role in",
+     "5|role in|"
+    ],
+    [
+     "source of",
+     "5|source of|"
+    ]
+   ],
+   "tr": "Amerikan İç Savaşı sırasında güney eyaletlerinden gelen arz kesilince pamuk fiyatlarında yaşanan keskin {artış}, Mısır'daki ve Hindistan'daki çiftçileri bu üründen çok daha fazla yetiştirmeye yöneltti.",
+   "konu": "ekonomi"
+  },
+  "not": "increase in + artan şey: an increase in prices. Artışın miktarı of ile verilir: an increase of ten per cent."
+ },
+ {
+  "id": "5|attention to|",
+  "o": {
+   "en": "Drivers should pay more {attention to} people crossing the road.",
+   "tr": "Sürücüler, yolun karşısına geçen insanlara daha fazla {dikkat} etmeli.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Until the second half of the twentieth century, most history textbooks paid little ---- the daily lives of ordinary women, concentrating instead on kings, generals and wars.",
+   "a": "attention to",
+   "d": [
+    [
+     "contrast with",
+     "5|contrast with/between|"
+    ],
+    [
+     "role in",
+     "5|role in|"
+    ],
+    [
+     "risk of",
+     "5|risk of|"
+    ],
+    [
+     "consequence of",
+     "5|consequence of|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın ikinci yarısına kadar tarih ders kitaplarının çoğu, sıradan kadınların gündelik yaşamını pek az {dikkate} alıyor, bunun yerine krallara, generallere ve savaşlara odaklanıyordu.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ }
+]

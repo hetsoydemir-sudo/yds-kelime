@@ -73,17 +73,9 @@
    "konu": "coğrafya"
   },
   "s": {
-   "en": "Before farming developed, most human groups survived by hunting animals and gathering ---- plants, nuts and berries, often moving from place to place as the seasons changed.",
+   "en": "After Spanish settlers brought horses to Mexico in the sixteenth century, some escaped and formed large ---- herds that gradually spread north into the grasslands of what is now the United States.",
    "a": "wild",
    "d": [
-    [
-     "personal",
-     "1|personal|sıfat"
-    ],
-    [
-     "emotional",
-     "1|emotional|sıfat"
-    ],
     [
      "academic",
      "1|academic|sıfat"
@@ -91,10 +83,18 @@
     [
      "technological",
      "1|technological|sıfat"
+    ],
+    [
+     "political",
+     "1|political|sıfat"
+    ],
+    [
+     "daily",
+     "1|daily|sıfat"
     ]
    ],
-   "tr": "Tarım gelişmeden önce insan topluluklarının çoğu hayvan avlayarak ve {yabani} bitkiler, kabuklu yemişler ve orman meyveleri toplayarak hayatta kalır, mevsimler değiştikçe çoğu zaman bir yerden bir yere göç ederdi.",
-   "konu": "antropoloji"
+   "tr": "On altıncı yüzyılda İspanyol yerleşimciler Meksika'ya at getirdikten sonra atların bir kısmı kaçıp büyük {yabani} sürüler oluşturdu; bu sürüler zamanla kuzeye, bugünkü Amerika Birleşik Devletleri'nin çayırlarına yayıldı.",
+   "konu": "tarih"
   },
   "not": ""
  },
@@ -898,7 +898,7 @@
    "konu": "kültür"
   },
   "s": {
-   "en": "The invention of the printing press in the fifteenth century made ---- far cheaper to produce, allowing new ideas to spread much more quickly across Europe.",
+   "en": "In much of eighteenth-century Europe, ---- were so expensive that many rural families owned only one or two, which were often read aloud to the whole household during long winter evenings.",
    "a": "books",
    "d": [
     [
@@ -918,7 +918,7 @@
      "1|application|isim"
     ]
    ],
-   "tr": "On beşinci yüzyılda matbaanın icadı {kitapların} çok daha ucuza üretilmesini sağladı ve yeni fikirlerin Avrupa'nın dört bir yanına çok daha hızlı yayılmasının yolunu açtı.",
+   "tr": "On sekizinci yüzyılda Avrupa'nın büyük bölümünde {kitaplar} o kadar pahalıydı ki kırsaldaki pek çok ailenin elinde yalnızca bir ya da iki tane bulunurdu; bunlar uzun kış akşamlarında çoğu zaman bütün haneye yüksek sesle okunurdu.",
    "konu": "tarih"
   },
   "not": ""
@@ -926,9 +926,9 @@
  {
   "id": "1|real|sıfat",
   "o": {
-   "en": "The flowers on the table look {real}, but they are made of plastic.",
-   "tr": "Masadaki çiçekler {gerçek} gibi görünüyor ama plastikten yapılmışlar.",
-   "konu": "kültür"
+   "en": "On TV she looks tall, but in {real} life she is quite short.",
+   "tr": "Televizyonda uzun boylu görünüyor ama {gerçek} hayatta oldukça kısa.",
+   "konu": "medya"
   },
   "s": {
    "en": "Although official figures showed low unemployment, some economists warned that the ---- number of people without work was much higher, since many had simply stopped looking for jobs.",

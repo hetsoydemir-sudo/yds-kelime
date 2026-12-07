@@ -233,8 +233,8 @@
  {
   "id": "3|dispose of|",
   "o": {
-   "en": "We {disposed of} our old furniture before moving to a smaller flat.",
-   "tr": "Daha küçük bir daireye taşınmadan önce eski mobilyalarımızı {elden çıkardık}.",
+   "en": "Hospitals must {dispose of} used needles safely, not in ordinary rubbish bins.",
+   "tr": "Hastaneler kullanılmış iğneleri sıradan çöp kutularına atmamalı, güvenli biçimde {bertaraf etmelidir}.",
    "konu": "toplum"
   },
   "s": {
@@ -695,9 +695,9 @@
  {
   "id": "4|bring up|",
   "o": {
-   "en": "She was {brought up} by her grandparents in a small village.",
-   "tr": "Küçük bir köyde büyükanne ve büyükbabası tarafından {yetiştirildi}.",
-   "konu": "toplum"
+   "en": "He was {brought up} in a big city, so village life felt strange to him.",
+   "tr": "Büyük bir şehirde {yetiştiği} için köy hayatı ona tuhaf geliyordu.",
+   "konu": "kent"
   },
   "s": {
    "en": "Linguists have found that children who are ---- in bilingual homes often switch between languages with ease, although their vocabulary in each language may grow more slowly at first.",
@@ -860,9 +860,9 @@
  {
   "id": "4|give rise to|",
   "o": {
-   "en": "Heavy rain {gave rise to} floods in several villages.",
-   "tr": "Şiddetli yağmur birkaç köyde sellere {yol açtı}.",
-   "konu": "coğrafya"
+   "en": "The change in school hours {gave rise to} many complaints from parents.",
+   "tr": "Okul saatlerindeki değişiklik, veliler arasında pek çok şikâyete {yol açtı}.",
+   "konu": "eğitim"
   },
   "s": {
    "en": "The rapid growth of cities during the Industrial Revolution ---- serious public health problems, as crowded housing and poor sanitation allowed diseases such as cholera to spread quickly.",
@@ -898,7 +898,7 @@
    "konu": "eğitim"
   },
   "s": {
-   "en": "In many European countries, people over the age of sixty-five now ---- a growing share of the population, which places increasing pressure on pension and health systems.",
+   "en": "Small firms with fewer than fifty employees ---- the vast majority of businesses in most economies, which is why their difficulties during a recession can affect millions of jobs.",
    "a": "make up",
    "d": [
     [
@@ -910,16 +910,16 @@
      "4|give up|"
     ],
     [
-     "carry out",
-     "4|carry out|"
-    ],
-    [
      "come up with",
      "4|come up with|"
+    ],
+    [
+     "turn down",
+     "4|turn down|"
     ]
    ],
-   "tr": "Pek çok Avrupa ülkesinde artık nüfusun giderek büyüyen bir kısmını altmış beş yaş üstündekiler {oluşturuyor}; bu da emeklilik ve sağlık sistemleri üzerindeki baskıyı artırıyor.",
-   "konu": "nüfus"
+   "tr": "Çoğu ekonomide işletmelerin büyük çoğunluğunu elliden az çalışanı olan küçük firmalar {oluşturur}; bu yüzden bu firmaların durgunluk dönemlerinde yaşadığı sıkıntılar milyonlarca kişinin işini etkileyebilir.",
+   "konu": "ekonomi"
   },
   "not": "make up: 'oluşturmak' (ya da 'uydurmak'). make up for ise 'telafi etmek'tir: for eklenince anlam değişir."
  },
@@ -1129,7 +1129,7 @@
    "konu": "eğitim"
   },
   "s": {
-   "en": "Archaeologists are still trying to ---- why the ancient city was suddenly abandoned, since the evidence found at the site points to neither a war nor a natural disaster.",
+   "en": "In a classic psychology test, many participants cannot ---- how to fix a candle to a wall using a box of pins, since they see the box only as a container.",
    "a": "work out",
    "d": [
     [
@@ -1149,8 +1149,8 @@
      "4|back up|"
     ]
    ],
-   "tr": "Arkeologlar, antik kentin neden birdenbire terk edildiğini hâlâ {çözmeye} çalışıyor; çünkü alanda bulunan kanıtlar ne bir savaşa ne de bir doğal afete işaret ediyor.",
-   "konu": "antropoloji"
+   "tr": "Klasik bir psikoloji testinde pek çok katılımcı, bir kutu raptiyeyi kullanarak bir mumu duvara nasıl tutturacağını {çözemez}; çünkü kutuyu yalnızca bir kap olarak görür.",
+   "konu": "psikoloji"
   },
   "not": ""
  },
@@ -1360,13 +1360,9 @@
    "konu": "medya"
   },
   "s": {
-   "en": "Linguists have long tried to ---- how young children manage to learn the complex grammar of their first language so quickly, without ever receiving formal lessons.",
+   "en": "For centuries, nobody could read Egyptian hieroglyphs, until a stone carrying the same official message in three different scripts was discovered and eventually helped scholars ---- what the symbols meant.",
    "a": "figure out",
    "d": [
-    [
-     "put forward",
-     "4|put forward|"
-    ],
     [
      "bring about",
      "4|bring about|"
@@ -1378,9 +1374,13 @@
     [
      "wipe out",
      "4|wipe out|"
+    ],
+    [
+     "keep up with",
+     "4|keep up with|"
     ]
    ],
-   "tr": "Dilbilimciler, küçük çocukların hiç resmî ders almadan ana dillerinin karmaşık dil bilgisini nasıl bu kadar hızlı öğrenebildiğini uzun zamandır {çözmeye} çalışıyor.",
+   "tr": "Mısır hiyeroglifleri, aynı resmî metni üç farklı yazıyla taşıyan bir taş bulunana kadar yüzyıllar boyunca okunamadı; bu taş sonunda bilim insanlarının simgelerin ne anlama geldiğini {çözmesine} yardımcı oldu.",
    "konu": "dil"
   },
   "not": ""

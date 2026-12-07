@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "5|contrast with/between|",
+  "o": {
+   "en": "The teacher's calm voice formed a sharp {contrast with} the noise in the classroom.",
+   "tr": "Öğretmenin sakin sesi, sınıftaki gürültüyle keskin bir {zıtlık} oluşturuyordu.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Visitors to the capital are often struck by the sharp ---- the quiet, tree-lined streets of the old quarter and the crowded markets that lie only a few minutes' walk away.",
+   "a": "contrast between",
+   "d": [
+    [
+     "increase in",
+     "5|increase in|"
+    ],
+    [
+     "risk of",
+     "5|risk of|"
+    ],
+    [
+     "attention to",
+     "5|attention to|"
+    ],
+    [
+     "consequence of",
+     "5|consequence of|"
+    ]
+   ],
+   "tr": "Başkente gelenlerin dikkatini çoğu zaman eski semtin sessiz, ağaçlıklı sokakları ile yalnızca birkaç dakikalık yürüme mesafesindeki kalabalık pazarlar {arasındaki} keskin {zıtlık} çeker.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|difference between/in|",
+  "o": {
+   "en": "Can you see the {difference between} these two photos?",
+   "tr": "Bu iki fotoğraf {arasındaki farkı} görebiliyor musun?",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "According to a popular view, the main ---- introverts and extroverts lies not in how much they enjoy other people's company but in how they regain their energy after social events.",
+   "a": "difference between",
+   "d": [
+    [
+     "relationship between",
+     "5|relationship with/between|"
+    ],
+    [
+     "risk of",
+     "5|risk of|"
+    ],
+    [
+     "increase in",
+     "5|increase in|"
+    ],
+    [
+     "consequence of",
+     "5|consequence of|"
+    ]
+   ],
+   "tr": "Yaygın bir görüşe göre içe dönük ve dışa dönük insanlar {arasındaki} temel {fark}, başkalarının arkadaşlığından ne kadar hoşlandıklarında değil, sosyal etkinliklerden sonra enerjilerini nasıl geri kazandıklarında yatar.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|risk of|",
+  "o": {
+   "en": "If you drive too fast, there is a high {risk of} an accident.",
+   "tr": "Çok hızlı araba kullanırsan kaza {riski} yüksektir.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Small firms that sell most of their goods to a single large customer run a high ---- going bankrupt if that customer suddenly decides to buy from a competitor instead.",
+   "a": "risk of",
+   "d": [
+    [
+     "understanding of",
+     "5|understanding of|"
+    ],
+    [
+     "attention to",
+     "5|attention to|"
+    ],
+    [
+     "consequence of",
+     "5|consequence of|"
+    ],
+    [
+     "information about",
+     "5|information about/on|"
+    ]
+   ],
+   "tr": "Mallarının çoğunu tek bir büyük müşteriye satan küçük firmalar, o müşteri birdenbire bir rakipten almaya karar verirse yüksek bir iflas {riskiyle} karşı karşıya kalır.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|interested in|",
+  "o": {
+   "en": "My brother is very {interested in} old cars and goes to every car show.",
+   "tr": "Kardeşim eski arabalarla çok {ilgileniyor} ve her otomobil fuarına gidiyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Teenagers who are genuinely ---- a subject tend to study it without being told to, so some teachers begin each unit by connecting the topic to students' own hobbies.",
+   "a": "interested in",
+   "d": [
+    [
+     "opposed to",
+     "5|opposed to|"
+    ],
+    [
+     "aware of",
+     "5|aware of|"
+    ],
+    [
+     "capable of",
+     "5|capable of|"
+    ],
+    [
+     "important for",
+     "5|important for/to|"
+    ]
+   ],
+   "tr": "Bir derse gerçekten {ilgi duyan} gençler, kimse söylemeden o dersi çalışma eğilimindedir; bu yüzden bazı öğretmenler her üniteye konuyu öğrencilerin kendi hobileriyle ilişkilendirerek başlar.",
+   "konu": "eğitim"
+  },
+  "not": "interested in: ilgilenen (kişi). interesting ise 'ilginç' demektir: an interesting subject. 'I am interesting in history' yanlıştır."
+ },
+ {
+  "id": "5|understanding of|",
+  "o": {
+   "en": "Travelling abroad gave her a better {understanding of} other cultures.",
+   "tr": "Yurt dışına yaptığı yolculuklar, başka kültürleri daha iyi {anlamasını} sağladı.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Brain-imaging studies have given researchers a much better ---- how the teenage brain develops, showing that the areas linked to planning and self-control are among the last to mature.",
+   "a": "understanding of",
+   "d": [
+    [
+     "risk of",
+     "5|risk of|"
+    ],
+    [
+     "contrast with",
+     "5|contrast with/between|"
+    ],
+    [
+     "difference between",
+     "5|difference between/in|"
+    ],
+    [
+     "increase in",
+     "5|increase in|"
+    ]
+   ],
+   "tr": "Beyin görüntüleme çalışmaları, araştırmacıların ergen beyninin nasıl geliştiğini çok daha iyi {anlamasını} sağladı; bu çalışmalar, planlama ve öz denetimle ilişkili bölgelerin en son olgunlaşanlar arasında olduğunu gösterdi.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|important for/to|",
+  "o": {
+   "en": "Rain is {important for} farmers in this region.",
+   "tr": "Yağmur bu bölgedeki çiftçiler {için önemlidir}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Learning to read fluently during the first years of school is ---- later success in almost every subject, since most lessons require pupils to follow written texts.",
+   "a": "important for",
+   "d": [
+    [
+     "interested in",
+     "5|interested in|"
+    ],
+    [
+     "capable of",
+     "5|capable of|"
+    ],
+    [
+     "opposed to",
+     "5|opposed to|"
+    ],
+    [
+     "characteristic of",
+     "5|characteristic of|"
+    ]
+   ],
+   "tr": "Derslerin çoğu öğrencilerin yazılı metinleri takip etmesini gerektirdiği için okulun ilk yıllarında akıcı okumayı öğrenmek, sonraki yıllarda hemen her dersteki başarı {için önemlidir}.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|essential to/for|",
+  "o": {
+   "en": "Fresh bread is {essential for} a Turkish breakfast.",
+   "tr": "Taze ekmek, Türk kahvaltısı {için vazgeçilmezdir}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Pollinating insects such as bees are ---- the production of many fruits and vegetables, which is why their decline worries farmers as well as ecologists.",
+   "a": "essential to",
+   "d": [
+    [
+     "capable of",
+     "5|capable of|"
+    ],
+    [
+     "aware of",
+     "5|aware of|"
+    ],
+    [
+     "interested in",
+     "5|interested in|"
+    ],
+    [
+     "characteristic of",
+     "5|characteristic of|"
+    ]
+   ],
+   "tr": "Arı gibi tozlaşmayı sağlayan böcekler pek çok meyve ve sebzenin üretimi {için vazgeçilmezdir}; bu yüzden sayılarının azalması ekologlar kadar çiftçileri de kaygılandırıyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|capable of|",
+  "o": {
+   "en": "Our teacher said we are {capable of} much more than we think.",
+   "tr": "Öğretmenimiz, sandığımızdan çok daha fazlasını {yapabileceğimizi} söyledi.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Some studies have suggested that babies as young as six months are ---- telling helpful and unhelpful puppet characters apart, which has led some psychologists to argue that moral judgement begins early in life.",
+   "a": "capable of",
+   "d": [
+    [
+     "aware of",
+     "5|aware of|"
+    ],
+    [
+     "essential to",
+     "5|essential to/for|"
+    ],
+    [
+     "responsible for",
+     "5|responsible for|"
+    ],
+    [
+     "characteristic of",
+     "5|characteristic of|"
+    ]
+   ],
+   "tr": "Bazı araştırmalar, altı aylık bebeklerin bile yardımsever olan ve olmayan kukla karakterlerini birbirinden ayırt {edebildiğine} işaret etmiştir; bu da bazı psikologları ahlaki yargının yaşamın erken döneminde başladığını savunmaya yöneltmiştir.",
+   "konu": "psikoloji"
+  },
+  "not": "capable of + -ing alır: capable of telling. Aynı anlamdaki able ise to + yalın fiil alır: able to tell."
+ },
+ {
+  "id": "5|concern about/over/for|",
+  "o": {
+   "en": "Farmers have expressed {concern about} the hot, dry weather this spring.",
+   "tr": "Çiftçiler bu bahar yaşanan sıcak ve kurak hava {hakkındaki endişelerini} dile getirdi.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Growing public ---- the safety of certain food additives has led several supermarket chains to remove artificial colours from many of their own products.",
+   "a": "concern about",
+   "d": [
+    [
+     "exposure to",
+     "5|exposure to|"
+    ],
+    [
+     "decline in",
+     "5|decline in|"
+    ],
+    [
+     "contrast with",
+     "5|contrast with/between|"
+    ],
+    [
+     "risk of",
+     "5|risk of|"
+    ]
+   ],
+   "tr": "Bazı gıda katkı maddelerinin güvenliği {hakkında} kamuoyunda giderek artan {endişe}, birkaç süpermarket zincirini kendi ürünlerinin birçoğundan yapay renklendiricileri çıkarmaya yöneltti.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|exposure to|",
+  "o": {
+   "en": "Firefighters face {exposure to} smoke and extreme heat at work.",
+   "tr": "İtfaiyeciler işlerinde dumana ve aşırı sıcağa {maruz kalır}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Early ---- a second language through everyday sources such as cartoons and songs often helps children develop a more natural accent than lessons begun later in life.",
+   "a": "exposure to",
+   "d": [
+    [
+     "risk of",
+     "5|risk of|"
+    ],
+    [
+     "concern about",
+     "5|concern about/over/for|"
+    ],
+    [
+     "research into",
+     "5|research into/on|"
+    ],
+    [
+     "decline in",
+     "5|decline in|"
+    ]
+   ],
+   "tr": "İkinci bir dile çizgi filmler ve şarkılar gibi gündelik kaynaklar aracılığıyla erken yaşta {maruz kalmak}, ileri yaşta başlanan derslere kıyasla çocukların çoğu zaman daha doğal bir aksan edinmesine yardımcı olur.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|aware of|",
+  "o": {
+   "en": "Are you {aware of} the new rules in the library?",
+   "tr": "Kütüphanedeki yeni kuralların {farkında} mısın?",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Native speakers are usually not consciously ---- the grammar rules they follow every day, even though they apply them correctly without thinking.",
+   "a": "aware of",
+   "d": [
+    [
+     "capable of",
+     "5|capable of|"
+    ],
+    [
+     "essential to",
+     "5|essential to/for|"
+    ],
+    [
+     "important for",
+     "5|important for/to|"
+    ],
+    [
+     "characteristic of",
+     "5|characteristic of|"
+    ]
+   ],
+   "tr": "Bir dili ana dili olarak konuşanlar, her gün uydukları dilbilgisi kurallarının genellikle bilinçli olarak {farkında} değildir; yine de bu kuralları düşünmeden doğru biçimde uygularlar.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|interest in|",
+  "o": {
+   "en": "My daughter has shown a strong {interest in} music since she was five.",
+   "tr": "Kızım beş yaşından beri müziğe büyük bir {ilgi} gösteriyor.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "A popular historical drama on television can spark a renewed ---- the period it portrays, with libraries, museums and bookshops often noticing more visitors asking about that era.",
+   "a": "interest in",
+   "d": [
+    [
+     "decline in",
+     "5|decline in|"
+    ],
+    [
+     "concern about",
+     "5|concern about/over/for|"
+    ],
+    [
+     "risk of",
+     "5|risk of|"
+    ],
+    [
+     "difference between",
+     "5|difference between/in|"
+    ]
+   ],
+   "tr": "Televizyonda sevilen tarihî bir dizi, anlattığı döneme olan {ilgiyi} yeniden canlandırabilir; kütüphaneler, müzeler ve kitapçılar da o dönemi soran ziyaretçilerin arttığını sık sık fark eder.",
+   "konu": "kültür"
+  },
+  "not": "interest in isimdir: show an interest in music. Sıfat hâli interested in'dir: be interested in music."
+ },
+ {
+  "id": "5|characteristic of|",
+  "o": {
+   "en": "Long, cold winters are {characteristic of} this northern country.",
+   "tr": "Uzun ve soğuk kışlar bu kuzey ülkesine {özgüdür}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "The use of bright colours and bold geometric patterns is ---- the region's traditional carpets, which allows experts to recognise where a piece was made almost at a glance.",
+   "a": "characteristic of",
+   "d": [
+    [
+     "responsible for",
+     "5|responsible for|"
+    ],
+    [
+     "aware of",
+     "5|aware of|"
+    ],
+    [
+     "capable of",
+     "5|capable of|"
+    ],
+    [
+     "interested in",
+     "5|interested in|"
+    ]
+   ],
+   "tr": "Parlak renklerin ve çarpıcı geometrik desenlerin kullanımı bölgenin geleneksel halılarına {özgüdür}; bu sayede uzmanlar bir halının nerede dokunduğunu neredeyse ilk bakışta anlayabilir.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|responsible for|",
+  "o": {
+   "en": "Who is {responsible for} cleaning the kitchen this week?",
+   "tr": "Bu hafta mutfağı temizlemekten kim {sorumlu}?",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Under the law of many countries, dog owners can be held ---- any damage or injury their animals cause, even if they were not present when it happened.",
+   "a": "responsible for",
+   "d": [
+    [
+     "capable of",
+     "5|capable of|"
+    ],
+    [
+     "aware of",
+     "5|aware of|"
+    ],
+    [
+     "dependent on",
+     "5|dependent on/upon|"
+    ],
+    [
+     "essential to",
+     "5|essential to/for|"
+    ]
+   ],
+   "tr": "Pek çok ülkenin yasalarına göre köpek sahipleri, olay sırasında orada bulunmasalar bile hayvanlarının yol açtığı her türlü hasar ya da yaralanmadan {sorumlu} tutulabilir.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|rise in|",
+  "o": {
+   "en": "When the snow melts in spring, there is a quick {rise in} the river's level.",
+   "tr": "İlkbaharda kar eridiğinde nehrin su seviyesinde hızlı bir {artış} olur.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "During the oil crisis of 1973, when a sudden ---- the price of oil was accompanied by fuel shortages, several European governments introduced car-free Sundays to reduce national fuel consumption.",
+   "a": "rise in",
+   "d": [
+    [
+     "decline in",
+     "5|decline in|"
+    ],
+    [
+     "research into",
+     "5|research into/on|"
+    ],
+    [
+     "sign of",
+     "5|sign of|"
+    ],
+    [
+     "opportunity for",
+     "5|opportunity for|"
+    ]
+   ],
+   "tr": "Petrol fiyatlarındaki ani {artışa} yakıt sıkıntısının da eşlik ettiği 1973 petrol krizi sırasında birkaç Avrupa hükümeti, ulusal yakıt tüketimini azaltmak için arabasız pazar günleri uygulamasını başlattı.",
+   "konu": "ekonomi"
+  },
+  "not": "rise in: -deki artış. Fiil olarak rise nesne almaz (Rents rose); bir şeyi artırmak raise'dir: raise rents."
+ },
+ {
+  "id": "5|decline in|",
+  "o": {
+   "en": "There has been a {decline in} the number of birds in our garden.",
+   "tr": "Bahçemizdeki kuş sayısında bir {düşüş} oldu.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Since the 1980s, many industrialised countries have seen a steady ---- trade union membership, partly because jobs have shifted from large factories to smaller service firms, where unions have traditionally been weaker.",
+   "a": "decline in",
+   "d": [
+    [
+     "rise in",
+     "5|rise in|"
+    ],
+    [
+     "influence on",
+     "5|influence on|"
+    ],
+    [
+     "sign of",
+     "5|sign of|"
+    ],
+    [
+     "opportunity for",
+     "5|opportunity for|"
+    ]
+   ],
+   "tr": "1980'lerden bu yana sanayileşmiş ülkelerin pek çoğunda sendika üyeliğinde sürekli bir {düşüş} yaşanıyor; bunun nedenlerinden biri, işlerin büyük fabrikalardan sendikaların geleneksel olarak daha zayıf olduğu küçük hizmet işletmelerine kaymasıdır.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|research into/on|",
+  "o": {
+   "en": "The university is doing {research into} why students leave school early.",
+   "tr": "Üniversite, öğrencilerin okulu neden erken bıraktığı {üzerine araştırma} yapıyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Much of the early ---- bilingualism, conducted in the first half of the twentieth century, suggested that bilingual children were slower learners, a conclusion that later studies largely rejected.",
+   "a": "research into",
+   "d": [
+    [
+     "attitude towards",
+     "5|attitude towards/toward/to|"
+    ],
+    [
+     "decline in",
+     "5|decline in|"
+    ],
+    [
+     "influence on",
+     "5|influence on|"
+    ],
+    [
+     "solution to",
+     "5|solution to|"
+    ]
+   ],
+   "tr": "İki dillilik {üzerine} yirminci yüzyılın ilk yarısında yapılan ilk {araştırmaların} çoğu, iki dilli çocukların daha yavaş öğrendiğini ileri sürmüştü; sonraki çalışmalar ise bu sonucu büyük ölçüde reddetti.",
+   "konu": "dil"
+  },
+  "not": "research genellikle sayılamaz: 'a research' yerine 'research' ya da 'a study' denir. Konu into ya da on ile gelir."
+ },
+ {
+  "id": "5|opportunity for|",
+  "o": {
+   "en": "The school trip was a great {opportunity for} us to make new friends.",
+   "tr": "Okul gezisi, yeni arkadaşlar edinmemiz {için} harika bir {fırsattı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Volunteering abroad is often promoted as a valuable ---- personal growth, although critics point out that short placements may do little for the communities that host the volunteers.",
+   "a": "opportunity for",
+   "d": [
+    [
+     "contact with",
+     "5|contact with|"
+    ],
+    [
+     "decline in",
+     "5|decline in|"
+    ],
+    [
+     "solution to",
+     "5|solution to|"
+    ],
+    [
+     "difficulty in",
+     "5|difficulty in/with|"
+    ]
+   ],
+   "tr": "Yurt dışında gönüllü çalışmak çoğu zaman kişisel gelişim {için} değerli bir {fırsat} olarak tanıtılır; ancak eleştirmenler, kısa süreli görevlerin gönüllüleri ağırlayan topluluklara pek az yarar sağlayabileceğine dikkat çeker.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|sign of|",
+  "o": {
+   "en": "Empty shops on the main street are a {sign of} a weak local economy.",
+   "tr": "Ana caddedeki boş dükkânlar, zayıf bir yerel ekonominin {belirtisidir}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Many archaeologists regard healed bone fractures in ancient skeletons as an important ---- care within early human communities, since a badly injured person could not have survived alone for long.",
+   "a": "sign of",
+   "d": [
+    [
+     "solution to",
+     "5|solution to|"
+    ],
+    [
+     "decline in",
+     "5|decline in|"
+    ],
+    [
+     "opportunity for",
+     "5|opportunity for|"
+    ],
+    [
+     "attitude towards",
+     "5|attitude towards/toward/to|"
+    ]
+   ],
+   "tr": "Pek çok arkeolog, eski iskeletlerde görülen iyileşmiş kemik kırıklarını ilk insan topluluklarında insanların birbirine baktığının önemli bir {belirtisi} olarak görür; çünkü ağır yaralanan biri uzun süre tek başına hayatta kalamazdı.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|dependent on/upon|",
+  "o": {
+   "en": "Our village is {dependent on} one small bus for transport.",
+   "tr": "Köyümüz ulaşım için tek bir küçük otobüse {bağımlı}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Before refrigerators became common, many urban households were ---- nearby markets for their fresh food, which could not be kept for long.",
+   "a": "dependent on",
+   "d": [
+    [
+     "responsible for",
+     "5|responsible for|"
+    ],
+    [
+     "good at",
+     "5|good at|"
+    ],
+    [
+     "vulnerable to",
+     "5|vulnerable to|"
+    ],
+    [
+     "sure about",
+     "5|sure about/of|"
+    ]
+   ],
+   "tr": "Buzdolapları yaygınlaşmadan önce pek çok kentli hane, uzun süre saklanamayan taze yiyecekleri için yakındaki pazarlara {bağımlıydı}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|influence on|",
+  "o": {
+   "en": "My grandfather had a big {influence on} my choice of job.",
+   "tr": "Dedemin meslek seçimim {üzerinde} büyük bir {etkisi} oldu.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Many art historians believe that the invention of photography had a strong ---- painting, since artists no longer needed to copy reality exactly and could explore colour and light instead.",
+   "a": "influence on",
+   "d": [
+    [
+     "attitude towards",
+     "5|attitude towards/toward/to|"
+    ],
+    [
+     "contact with",
+     "5|contact with|"
+    ],
+    [
+     "solution to",
+     "5|solution to|"
+    ],
+    [
+     "sign of",
+     "5|sign of|"
+    ]
+   ],
+   "tr": "Pek çok sanat tarihçisi, fotoğrafın icadının resim {üzerinde} güçlü bir {etkisi} olduğunu düşünür; çünkü ressamlar artık gerçekliği birebir kopyalamak zorunda değildi ve renk ile ışığı keşfetmeye yönelebiliyordu.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|good at|",
+  "o": {
+   "en": "My grandmother is very {good at} telling funny stories.",
+   "tr": "Babaannem komik hikâyeler anlatmakta çok {iyidir}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Studies in several countries have found that girls who are ---- mathematics often rate their own ability lower than boys with similar marks do, which may affect the subjects they later choose to study.",
+   "a": "good at",
+   "d": [
+    [
+     "vulnerable to",
+     "5|vulnerable to|"
+    ],
+    [
+     "sure about",
+     "5|sure about/of|"
+    ],
+    [
+     "dependent on",
+     "5|dependent on/upon|"
+    ],
+    [
+     "available to",
+     "5|available to/for|"
+    ]
+   ],
+   "tr": "Birçok ülkede yapılan araştırmalar, matematikte {iyi} olan kızların kendi yeteneklerini çoğu zaman benzer notlar alan erkeklerden daha düşük değerlendirdiğini ortaya koymuştur; bu da ileride hangi alanda okuyacaklarına ilişkin seçimlerini etkileyebilir.",
+   "konu": "eğitim"
+  },
+  "not": "good at: bir işte becerikli (good at maths). good for ise 'yararlı' demektir: Exercise is good for you."
+ },
+ {
+  "id": "5|vulnerable to|",
+  "o": {
+   "en": "Lonely people are often {vulnerable to} dishonest salesmen.",
+   "tr": "Yalnız insanlar çoğu zaman sahtekâr satıcılara {karşı savunmasızdır}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Medieval towns, with their narrow streets and closely packed wooden houses, were especially ---- fire, which is why many were later rebuilt in stone or brick.",
+   "a": "vulnerable to",
+   "d": [
+    [
+     "good at",
+     "5|good at|"
+    ],
+    [
+     "sure about",
+     "5|sure about/of|"
+    ],
+    [
+     "dependent on",
+     "5|dependent on/upon|"
+    ],
+    [
+     "available to",
+     "5|available to/for|"
+    ]
+   ],
+   "tr": "Dar sokakları ve birbirine sıkışık ahşap evleriyle Orta Çağ kasabaları yangına {karşı} özellikle {savunmasızdı}; bu yüzden pek çoğu daha sonra taş ya da tuğlayla yeniden inşa edildi.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|sure about/of|",
+  "o": {
+   "en": "Are you {sure about} the time of the meeting?",
+   "tr": "Toplantının saatinden {emin} misin?",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Scholars are still not entirely ---- the period in which humans first began to speak, since speech, unlike pottery or tools, leaves no physical traces that could be studied directly.",
+   "a": "sure about",
+   "d": [
+    [
+     "vulnerable to",
+     "5|vulnerable to|"
+    ],
+    [
+     "good at",
+     "5|good at|"
+    ],
+    [
+     "dependent on",
+     "5|dependent on/upon|"
+    ],
+    [
+     "available to",
+     "5|available to/for|"
+    ]
+   ],
+   "tr": "Bilim insanları, insanların ilk kez hangi dönemde konuşmaya başladığından hâlâ tam olarak {emin} değil; çünkü konuşma, çanak çömlek ya da aletlerin aksine, doğrudan incelenebilecek fiziksel izler bırakmaz.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|solution to|",
+  "o": {
+   "en": "We need to find a {solution to} the parking problem at our school.",
+   "tr": "Okulumuzdaki otopark sorununa bir {çözüm} bulmamız gerekiyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Researchers studying household habits argue that any lasting ---- food waste will require changes in how families shop and plan meals, not just better packaging.",
+   "a": "solution to",
+   "d": [
+    [
+     "sign of",
+     "5|sign of|"
+    ],
+    [
+     "difficulty in",
+     "5|difficulty in/with|"
+    ],
+    [
+     "demand for",
+     "5|demand for|"
+    ],
+    [
+     "opportunity for",
+     "5|opportunity for|"
+    ]
+   ],
+   "tr": "Hane alışkanlıklarını inceleyen araştırmacılara göre gıda israfına kalıcı bir {çözüm}, yalnızca daha iyi ambalajları değil, ailelerin alışveriş yapma ve yemek planlama biçiminde de değişiklikler gerektirecek.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|evidence for/of|",
+  "o": {
+   "en": "Scientists found {evidence of} ancient farming in the valley.",
+   "tr": "Bilim insanları vadide çok eski tarım faaliyetlerine {dair kanıtlar} buldu.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Researchers have found no reliable ---- the idea, popular among many teachers, that pupils learn better when lessons match their preferred 'learning style'.",
+   "a": "evidence for",
+   "d": [
+    [
+     "knowledge of",
+     "5|knowledge of/about|"
+    ],
+    [
+     "solution to",
+     "5|solution to|"
+    ],
+    [
+     "demand for",
+     "5|demand for|"
+    ],
+    [
+     "improvement in",
+     "5|improvement in|"
+    ]
+   ],
+   "tr": "Araştırmacılar, pek çok öğretmen arasında yaygın olan, derslerin öğrencilerin tercih ettiği 'öğrenme stiline' uyduğunda daha iyi öğrendikleri fikrine {dair} güvenilir bir {kanıt} bulamadı.",
+   "konu": "eğitim"
+  },
+  "not": "evidence sayılamaz: 'an evidence' ya da 'evidences' denmez; 'some evidence' ya da 'a piece of evidence' denir."
+ },
+ {
+  "id": "5|contact with|",
+  "o": {
+   "en": "Doctors should wash their hands after {contact with} patients.",
+   "tr": "Doktorlar hastalarla {temastan} sonra ellerini yıkamalıdır.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Linguists note that long periods of ---- speakers of other languages, through trade or migration, often lead a language to borrow large numbers of words.",
+   "a": "contact with",
+   "d": [
+    [
+     "knowledge of",
+     "5|knowledge of/about|"
+    ],
+    [
+     "attitude towards",
+     "5|attitude towards/toward/to|"
+    ],
+    [
+     "demand for",
+     "5|demand for|"
+    ],
+    [
+     "sign of",
+     "5|sign of|"
+    ]
+   ],
+   "tr": "Dilbilimcilere göre ticaret ya da göç yoluyla başka dilleri konuşanlarla uzun süreli {temas}, çoğu zaman bir dilin çok sayıda sözcük ödünç almasına yol açar.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|difficulty in/with|",
+  "o": {
+   "en": "My father has {difficulty with} new mobile phones.",
+   "tr": "Babam yeni cep telefonlarını kullanmakta {güçlük} çekiyor.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Many small farmers have great ---- obtaining bank loans because they do not own land that could be offered as security, which prevents them from buying better equipment.",
+   "a": "difficulty in",
+   "d": [
+    [
+     "improvement in",
+     "5|improvement in|"
+    ],
+    [
+     "knowledge of",
+     "5|knowledge of/about|"
+    ],
+    [
+     "opportunity for",
+     "5|opportunity for|"
+    ],
+    [
+     "demand for",
+     "5|demand for|"
+    ]
+   ],
+   "tr": "Pek çok küçük çiftçi, teminat olarak gösterebileceği bir araziye sahip olmadığı için banka kredisi almakta büyük {güçlük} çeker; bu da daha iyi ekipman satın almasını engeller.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|study on|",
+  "o": {
+   "en": "The professor published a {study on} traditional wedding songs.",
+   "tr": "Profesör, geleneksel düğün türküleri {üzerine} bir {çalışma} yayımladı.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "A reliable ---- how migration affects family life should follow the same households over several years, since a single survey can capture only one moment in a long process.",
+   "a": "study on",
+   "d": [
+    [
+     "solution to",
+     "5|solution to|"
+    ],
+    [
+     "improvement in",
+     "5|improvement in|"
+    ],
+    [
+     "difficulty in",
+     "5|difficulty in/with|"
+    ],
+    [
+     "cause of",
+     "5|cause of|"
+    ]
+   ],
+   "tr": "Göçün aile yaşamını nasıl etkilediği {üzerine} güvenilir bir {çalışma}, aynı haneleri birkaç yıl boyunca izlemelidir; çünkü tek bir anket uzun bir sürecin yalnızca bir anını yakalayabilir.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|available to/for|",
+  "o": {
+   "en": "The new sports hall is {available to} local schools on weekdays.",
+   "tr": "Yeni spor salonu hafta içi yerel okulların {kullanımına açık}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "During the Cold War, accurate maps of some countries were ---- only a small number of officials, while the versions sold to the public were deliberately distorted.",
+   "a": "available to",
+   "d": [
+    [
+     "sure about",
+     "5|sure about/of|"
+    ],
+    [
+     "vulnerable to",
+     "5|vulnerable to|"
+    ],
+    [
+     "good at",
+     "5|good at|"
+    ],
+    [
+     "dependent on",
+     "5|dependent on/upon|"
+    ]
+   ],
+   "tr": "Soğuk Savaş döneminde bazı ülkelerin doğru haritaları yalnızca az sayıda yetkilinin {erişimine açıktı}; halka satılan haritalar ise bilerek çarpıtılmıştı.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|knowledge of/about|",
+  "o": {
+   "en": "My uncle has a deep {knowledge of} local history.",
+   "tr": "Amcamın yerel tarih {hakkında} derin bir {bilgisi} var.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Drivers of London's traditional black taxis must pass a difficult test of their detailed ---- the city's streets, and preparing for it usually takes several years.",
+   "a": "knowledge of",
+   "d": [
+    [
+     "contact with",
+     "5|contact with|"
+    ],
+    [
+     "emphasis on",
+     "5|emphasis on|"
+    ],
+    [
+     "demand for",
+     "5|demand for|"
+    ],
+    [
+     "response to",
+     "5|response to|"
+    ]
+   ],
+   "tr": "Londra'nın geleneksel siyah taksilerinin sürücüleri, kentin sokakları {hakkındaki} ayrıntılı {bilgilerini} ölçen zor bir sınavı geçmek zorundadır ve bu sınava hazırlanmak genellikle birkaç yıl sürer.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|demand for|",
+  "o": {
+   "en": "The new phone was so popular that the shop could not meet the {demand for} it.",
+   "tr": "Yeni telefon o kadar sevildi ki mağaza ona olan {talebi} karşılayamadı.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "In several countries, as more households install solar panels, the ---- electricians with experience in renewable energy has grown faster than colleges can train new ones.",
+   "a": "demand for",
+   "d": [
+    [
+     "emphasis on",
+     "5|emphasis on|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "contribution to",
+     "5|contribution to|"
+    ],
+    [
+     "origin of",
+     "5|origin of|"
+    ]
+   ],
+   "tr": "Birkaç ülkede, güneş paneli takan hanelerin sayısı arttıkça yenilenebilir enerji konusunda deneyimli elektrikçilere olan {talep}, meslek okullarının yeni elektrikçi yetiştirebildiğinden daha hızlı arttı.",
+   "konu": "çalışma"
+  },
+  "not": "İsim demand for alır: demand for workers. Fiil demand ise edatsız kullanılır: demand higher wages."
+ },
+ {
+  "id": "5|improvement in|",
+  "o": {
+   "en": "After a month of practice, there was a clear {improvement in} his English.",
+   "tr": "Bir aylık alıştırmanın ardından İngilizcesinde belirgin bir {iyileşme} görüldü.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Since the old coal power station closed, residents of the nearby town have seen a noticeable ---- air quality, and local doctors report fewer cases of breathing problems among children.",
+   "a": "improvement in",
+   "d": [
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "difficulty in",
+     "5|difficulty in/with|"
+    ],
+    [
+     "need for",
+     "5|need for|"
+    ],
+    [
+     "demand for",
+     "5|demand for|"
+    ]
+   ],
+   "tr": "Eski kömürlü santral kapandığından beri yakındaki kasabanın sakinleri hava kalitesinde gözle görülür bir {iyileşme} yaşadı; yerel doktorlar da çocuklarda solunum sorunlarının daha az görüldüğünü bildiriyor.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|cause of|",
+  "o": {
+   "en": "Bad weather was the {cause of} the train's long delay.",
+   "tr": "Trenin uzun süre gecikmesinin {nedeni} kötü havaydı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Road traffic accidents are now the leading ---- death among children and young adults worldwide, so many cities have begun to redesign the streets around schools to make drivers slow down.",
+   "a": "cause of",
+   "d": [
+    [
+     "response to",
+     "5|response to|"
+    ],
+    [
+     "solution to",
+     "5|solution to|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "need for",
+     "5|need for|"
+    ]
+   ],
+   "tr": "Trafik kazaları bugün dünya genelinde çocuklar ve genç yetişkinler arasında başlıca ölüm {nedeni}; bu yüzden pek çok kent, sürücüleri yavaşlamaya zorlamak için okulların çevresindeki sokakları yeniden düzenlemeye başladı.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|contribution to|",
+  "o": {
+   "en": "Everyone in the class made a {contribution to} the school magazine.",
+   "tr": "Sınıftaki herkes okul dergisine bir {katkıda} bulundu.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Rosalind Franklin's ---- the discovery of the structure of DNA was long overlooked, even though her X-ray images provided crucial support for the double helix model.",
+   "a": "contribution to",
+   "d": [
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "need for",
+     "5|need for|"
+    ],
+    [
+     "difficulty in",
+     "5|difficulty in/with|"
+    ],
+    [
+     "demand for",
+     "5|demand for|"
+    ]
+   ],
+   "tr": "Rosalind Franklin'in DNA'nın yapısının keşfine yaptığı {katkı}, X ışını görüntüleri çift sarmal modeli için çok önemli bir dayanak oluşturduğu hâlde uzun süre göz ardı edildi.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|need for|",
+  "o": {
+   "en": "Our town has a real {need for} a bigger hospital.",
+   "tr": "Kasabamızın daha büyük bir hastaneye gerçekten {ihtiyacı} var.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "The rapid spread of online shopping has created a pressing ---- clearer consumer protection rules, since buyers often cannot inspect goods before paying for them.",
+   "a": "need for",
+   "d": [
+    [
+     "response to",
+     "5|response to|"
+    ],
+    [
+     "approach to",
+     "5|approach to|"
+    ],
+    [
+     "cause of",
+     "5|cause of|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ]
+   ],
+   "tr": "Çevrim içi alışverişin hızla yaygınlaşması, alıcılar çoğu zaman ödeme yapmadan önce ürünü inceleyemediği için daha açık tüketici koruma kurallarına acil bir {ihtiyaç} doğurdu.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|response to|",
+  "o": {
+   "en": "Her {response to} my question was short but polite.",
+   "tr": "Soruma verdiği {yanıt} kısa ama kibardı.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Numerous protest songs recorded in the United States in the late 1960s were written as a direct ---- the Vietnam War and the drafting of young men into the army.",
+   "a": "response to",
+   "d": [
+    [
+     "cause of",
+     "5|cause of|"
+    ],
+    [
+     "contribution to",
+     "5|contribution to|"
+    ],
+    [
+     "origin of",
+     "5|origin of|"
+    ],
+    [
+     "treatment for",
+     "5|treatment for|"
+    ]
+   ],
+   "tr": "1960'ların sonunda ABD'de kaydedilen pek çok protesto şarkısı, Vietnam Savaşı'na ve gençlerin zorunlu askerliğe alınmasına doğrudan bir {tepki} olarak yazılmıştı.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|emphasis on|",
+  "o": {
+   "en": "Our coach puts a lot of {emphasis on} teamwork.",
+   "tr": "Antrenörümüz takım çalışmasına büyük bir {vurgu} yapıyor.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Primary schools in Japan are known for placing a strong ---- cooperation and responsibility, with pupils taking turns to serve lunch and clean their classrooms together.",
+   "a": "emphasis on",
+   "d": [
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "obstacle to",
+     "5|obstacle to|"
+    ],
+    [
+     "origin of",
+     "5|origin of|"
+    ],
+    [
+     "cause of",
+     "5|cause of|"
+    ]
+   ],
+   "tr": "Japonya'daki ilkokullar iş birliğine ve sorumluluğa güçlü bir {vurgu} yapmalarıyla tanınır; öğrenciler sırayla öğle yemeğini dağıtır ve sınıflarını birlikte temizler.",
+   "konu": "eğitim"
+  },
+  "not": "İsim emphasis on alır: emphasis on teamwork. Fiil emphasise ise edatsız kullanılır: emphasise teamwork ('emphasise on' değil)."
+ },
+ {
+  "id": "5|origin of|",
+  "o": {
+   "en": "In history class, we learned about the {origin of} the Olympic Games.",
+   "tr": "Tarih dersinde Olimpiyat Oyunları'nın {kökenini} öğrendik.",
+   "konu": "tarih"
+  },
+  "s": {
+   "en": "Linguists have traced the ---- the word 'robot' to a Czech play first performed in the early 1920s, in which it described artificial workers produced in a factory.",
+   "a": "origin of",
+   "d": [
+    [
+     "response to",
+     "5|response to|"
+    ],
+    [
+     "emphasis on",
+     "5|emphasis on|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "approach to",
+     "5|approach to|"
+    ]
+   ],
+   "tr": "Dilbilimciler 'robot' sözcüğünün {kökenini}, 1920'lerin başında ilk kez sahnelenen bir Çek oyununa dayandırır; bu oyunda sözcük, bir fabrikada üretilen yapay işçileri anlatıyordu.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|threat to|",
+  "o": {
+   "en": "Rising rents are a real {threat to} small family shops.",
+   "tr": "Artan kiralar, küçük aile dükkânlarına yönelik gerçek bir {tehdit} oluşturuyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Conservation experts regard large numbers of visitors as a serious ---- ancient cave paintings, since the warmth and moisture of human breath can slowly damage them.",
+   "a": "threat to",
+   "d": [
+    [
+     "contribution to",
+     "5|contribution to|"
+    ],
+    [
+     "improvement in",
+     "5|improvement in|"
+    ],
+    [
+     "response to",
+     "5|response to|"
+    ],
+    [
+     "approach to",
+     "5|approach to|"
+    ]
+   ],
+   "tr": "Koruma uzmanları, kalabalık ziyaretçi gruplarını antik mağara resimlerine yönelik ciddi bir {tehdit} olarak görüyor: İnsan nefesinin sıcaklığı ve nemi bu resimlere yavaş yavaş zarar verebilir.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|approach to|",
+  "o": {
+   "en": "My boss has a calm {approach to} problems at work.",
+   "tr": "Patronumun iş yerindeki sorunlara sakin bir {yaklaşımı} var.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Instead of relying mainly on prison, some countries have adopted a different ---- youth crime that concentrates on education, counselling and repairing the harm done to victims.",
+   "a": "approach to",
+   "d": [
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "cause of",
+     "5|cause of|"
+    ],
+    [
+     "origin of",
+     "5|origin of|"
+    ],
+    [
+     "search for",
+     "5|search for|"
+    ]
+   ],
+   "tr": "Bazı ülkeler, ağırlıklı olarak hapis cezasına başvurmak yerine gençlerin işlediği suçlara eğitim, danışmanlık ve mağdurlara verilen zararın giderilmesi üzerinde duran farklı bir {yaklaşım} benimsedi.",
+   "konu": "hukuk"
+  },
+  "not": "İsim approach to alır: an approach to crime. Fiil approach ise edatsız kullanılır: approach the problem."
+ },
+ {
+  "id": "5|transition to/from|",
+  "o": {
+   "en": "The {transition to} life in a new country can take years.",
+   "tr": "Yeni bir ülkedeki yaşama {geçiş} yıllar sürebilir.",
+   "konu": "göç"
+  },
+  "s": {
+   "en": "For many children, the ---- secondary school is a stressful period, since they suddenly have to adapt to larger buildings, several different teachers and far greater independence.",
+   "a": "transition to",
+   "d": [
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "response to",
+     "5|response to|"
+    ],
+    [
+     "contribution to",
+     "5|contribution to|"
+    ],
+    [
+     "obstacle to",
+     "5|obstacle to|"
+    ]
+   ],
+   "tr": "Birdenbire daha büyük binalara, birkaç farklı öğretmene ve çok daha fazla bağımsızlığa uyum sağlamak zorunda kaldıkları için ortaokula {geçiş} pek çok çocuk için stresli bir dönemdir.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|search for|",
+  "o": {
+   "en": "The {search for} the lost child went on all night.",
+   "tr": "Kayıp çocuğu {arama} çalışmaları bütün gece sürdü.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "The long ---- a northern sea route between the Atlantic and Pacific oceans cost many explorers their lives before a ship finally completed the journey in the early twentieth century.",
+   "a": "search for",
+   "d": [
+    [
+     "origin of",
+     "5|origin of|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "obstacle to",
+     "5|obstacle to|"
+    ],
+    [
+     "treatment for",
+     "5|treatment for|"
+    ]
+   ],
+   "tr": "Atlas Okyanusu ile Büyük Okyanus'u birbirine bağlayan, kuzeyden geçen bir deniz yolu için uzun süren {arayış}, yirminci yüzyılın başlarında bir gemi bu yolculuğu nihayet tamamlayana kadar pek çok kâşifin hayatına mal oldu.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|treatment for|",
+  "o": {
+   "en": "My aunt went abroad to get {treatment for} her illness.",
+   "tr": "Teyzem hastalığı {için tedavi} görmek üzere yurt dışına gitti.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Before effective drugs were developed in the 1940s, a long stay in a mountain sanatorium was often the main ---- tuberculosis, so patients sometimes spent years away from their families.",
+   "a": "treatment for",
+   "d": [
+    [
+     "search for",
+     "5|search for|"
+    ],
+    [
+     "obstacle to",
+     "5|obstacle to|"
+    ],
+    [
+     "reference to",
+     "5|reference to|"
+    ],
+    [
+     "origin of",
+     "5|origin of|"
+    ]
+   ],
+   "tr": "1940'larda etkili ilaçlar geliştirilmeden önce, dağlık bir bölgedeki sanatoryumda uzun süre kalmak çoğu zaman verem {için} başlıca {tedaviydi}; bu yüzden hastalar bazen yıllarca ailelerinden uzak kalırdı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|reference to|",
+  "o": {
+   "en": "The film makes a funny {reference to} an old children's song.",
+   "tr": "Film, eski bir çocuk şarkısına komik bir {atıfta} bulunuyor.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Careful readers have noticed a hidden ---- the French Revolution in the poem's final lines, although the poet never mentions the event by name.",
+   "a": "reference to",
+   "d": [
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "obstacle to",
+     "5|obstacle to|"
+    ],
+    [
+     "treatment for",
+     "5|treatment for|"
+    ],
+    [
+     "origin of",
+     "5|origin of|"
+    ]
+   ],
+   "tr": "Dikkatli okurlar, şair olayın adını hiç anmasa da şiirin son dizelerinde Fransız Devrimi'ne örtük bir {atıf} bulunduğunu fark etmiştir.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|obstacle to|",
+  "o": {
+   "en": "Fear of failure can be an {obstacle to} learning new things.",
+   "tr": "Başarısız olma korkusu yeni şeyler öğrenmeye {engel} olabilir.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "For centuries, the Alps were a serious ---- trade between Italy and northern Europe, especially in winter, until railway tunnels built in the nineteenth century made crossing them much easier.",
+   "a": "obstacle to",
+   "d": [
+    [
+     "access to",
+     "5|access to|"
+    ],
+    [
+     "approach to",
+     "5|approach to|"
+    ],
+    [
+     "need for",
+     "5|need for|"
+    ],
+    [
+     "transition to",
+     "5|transition to/from|"
+    ]
+   ],
+   "tr": "Alpler, on dokuzuncu yüzyılda açılan demiryolu tünelleri geçişi çok daha kolay hâle getirene kadar yüzyıllar boyunca, özellikle kışın, İtalya ile Kuzey Avrupa arasındaki ticarete ciddi bir {engel} oluşturdu.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|harmful to/for|",
+  "o": {
+   "en": "Too much water is {harmful to} most house plants.",
+   "tr": "Fazla su, çoğu ev bitkisi {için zararlıdır}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Releasing unwanted pet fish and aquarium plants into lakes and rivers can be ---- local wildlife, since non-native species often spread quickly and crowd out native ones.",
+   "a": "harmful to",
+   "d": [
+    [
+     "good for",
+     "5|good for|"
+    ],
+    [
+     "limited to",
+     "5|limited to|"
+    ],
+    [
+     "access to",
+     "5|access to|"
+    ],
+    [
+     "treatment for",
+     "5|treatment for|"
+    ]
+   ],
+   "tr": "İstenmeyen evcil balıkları ve akvaryum bitkilerini göllere ve nehirlere bırakmak yerel yaban hayatı {için zararlı} olabilir; çünkü yerli olmayan türler çoğu zaman hızla yayılır ve yerli türlerin yerini alır.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|limited to|",
+  "o": {
+   "en": "This special price is {limited to} the first fifty customers.",
+   "tr": "Bu özel fiyat ilk elli müşteriyle {sınırlıdır}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "In many medieval European cities, membership of the powerful craft guilds was ---- those who had completed a long apprenticeship, which made it hard for outsiders to set up a business.",
+   "a": "limited to",
+   "d": [
+    [
+     "harmful to",
+     "5|harmful to/for|"
+    ],
+    [
+     "good for",
+     "5|good for|"
+    ],
+    [
+     "access to",
+     "5|access to|"
+    ],
+    [
+     "treatment for",
+     "5|treatment for|"
+    ]
+   ],
+   "tr": "Orta Çağ'da pek çok Avrupa kentinde güçlü zanaat loncalarına üyelik, uzun bir çıraklık dönemini tamamlamış kişilerle {sınırlıydı}; bu da dışarıdan gelenlerin iş kurmasını zorlaştırıyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "5|access to|",
+  "o": {
+   "en": "Everyone in the village now has {access to} the internet.",
+   "tr": "Köydeki herkesin artık internete {erişimi} var.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Freedom of information laws, now found in many countries, have greatly widened public ---- official documents, allowing journalists and ordinary citizens to request records held by government bodies.",
+   "a": "access to",
+   "d": [
+    [
+     "need for",
+     "5|need for|"
+    ],
+    [
+     "obstacle to",
+     "5|obstacle to|"
+    ],
+    [
+     "search for",
+     "5|search for|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ]
+   ],
+   "tr": "Bugün pek çok ülkede bulunan bilgi edinme yasaları, gazetecilerin ve sıradan yurttaşların kamu kurumlarının elindeki kayıtları talep edebilmesini sağlayarak resmî belgelere kamuoyunun {erişimini} büyük ölçüde genişletti.",
+   "konu": "hukuk"
+  },
+  "not": "İsim access to alır: access to education. Fiil access ise edatsız kullanılır: access the internet."
+ },
+ {
+  "id": "5|link between/to/with|",
+  "o": {
+   "en": "Is there a {link between} the weather and our mood?",
+   "tr": "Hava durumu ile ruh hâlimiz {arasında} bir {bağlantı} var mı?",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "There is a close historical ---- English and German, which explains why many basic words, such as 'hand', 'house' and 'water', are so similar in the two languages.",
+   "a": "link between",
+   "d": [
+    [
+     "reference to",
+     "5|reference to|"
+    ],
+    [
+     "threat to",
+     "5|threat to|"
+    ],
+    [
+     "approach to",
+     "5|approach to|"
+    ],
+    [
+     "need for",
+     "5|need for|"
+    ]
+   ],
+   "tr": "İngilizce ile Almanca {arasında} yakın bir tarihsel {bağlantı} vardır; 'hand', 'house' ve 'water' gibi pek çok temel sözcüğün iki dilde bu kadar benzer olmasının nedeni de budur.",
+   "konu": "dil"
+  },
+  "not": ""
+ }
+]

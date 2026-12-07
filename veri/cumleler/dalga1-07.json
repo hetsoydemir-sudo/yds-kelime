@@ -997,16 +997,12 @@
    "konu": "eğitim"
   },
   "s": {
-   "en": "Until the late nineteenth century, married women in Britain were not ---- to own property in their own name, so most of what they earned or inherited legally belonged to their husbands.",
+   "en": "In the early years of the modern Olympic Games, professional athletes were not ---- to compete, as the organisers believed that sport should be practised for love rather than for money.",
    "a": "allowed",
    "d": [
     [
      "required",
      "2|require|"
-    ],
-    [
-     "called",
-     "2|call|"
     ],
     [
      "compared",
@@ -1015,10 +1011,14 @@
     [
      "created",
      "2|create|"
+    ],
+    [
+     "presented",
+     "2|present|"
     ]
    ],
-   "tr": "On dokuzuncu yüzyılın sonlarına kadar Britanya'da evli kadınların kendi adlarına mülk sahibi olmasına {izin verilmiyordu}; bu yüzden kazandıklarının ya da miras aldıklarının çoğu yasal olarak kocalarına aitti.",
-   "konu": "hukuk"
+   "tr": "Modern Olimpiyat Oyunları'nın ilk yıllarında, sporun para için değil sevildiği için yapılması gerektiğine inanan düzenleyiciler, profesyonel sporcuların yarışmasına {izin vermiyordu}.",
+   "konu": "tarih"
   },
   "not": ""
  },
@@ -1289,9 +1289,9 @@
  {
   "id": "2|discard|",
   "o": {
-   "en": "We {discarded} the old furniture when we moved to a smaller flat.",
-   "tr": "Daha küçük bir daireye taşınırken eski mobilyaları {attık}.",
-   "konu": "kent"
+   "en": "Wash the vegetables and {discard} any brown leaves.",
+   "tr": "Sebzeleri yıkayın ve kararmış yaprakları {atın}.",
+   "konu": "kültür"
   },
   "s": {
    "en": "Archaeologists often learn more from the rubbish that ancient households ---- than from palaces and monuments, because broken pots and food remains reveal how ordinary people actually lived.",
@@ -1454,9 +1454,9 @@
  {
   "id": "2|ban|",
   "o": {
-   "en": "Many schools have {banned} mobile phones in classrooms.",
-   "tr": "Pek çok okul sınıflarda cep telefonu kullanımını {yasakladı}.",
-   "konu": "eğitim"
+   "en": "Many seaside towns have {banned} glass bottles on the beach to protect bare feet.",
+   "tr": "Pek çok sahil kasabası, çıplak ayakları korumak için plajlarda cam şişeleri {yasakladı}.",
+   "konu": "toplum"
   },
   "s": {
    "en": "Concerned about rising levels of air pollution, the city council decided to ---- private cars from the historic centre at weekends, allowing only buses, taxis and bicycles to enter.",

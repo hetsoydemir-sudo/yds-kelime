@@ -53,6 +53,7 @@ def bicimleri(w):
     """Bir sözcüğün tanınacak biçimleri (kök ve düzensiz biçimler)."""
     kok = w[: max(3, len(w) - 2)] if len(w) > 4 else w
     ek = [w[:-1] + "i"] if len(w) > 2 and w.endswith("y") and w[-2] not in "aeiou" else []  # deny → denied, rely → relies
+    if len(w) == 4 and w.endswith("e"): ek.append(w[:-1] + "ing")  # gaze → gazing, care → caring
     return [kok] + ek + DUZENSIZ.get(w, "").split()
 
 
@@ -79,12 +80,20 @@ def kelime_say(metin):
 
 
 # -ed ile biten yalın fiiller (geçmiş zaman sanılmasın)
-ED_YALIN = set("need feed proceed exceed succeed seed breed bleed speed shed embed".split())
+ED_YALIN = set("need feed proceed exceed succeed seed breed bleed speed shed embed weed heed".split())
 ING_YALIN = set("bring sing ring spring string swing sting cling fling wring thing king".split())
+
+
+# Yalın ve geçmiş biçimi aynı olan fiiller (set out, put aside…): ikisiyle de uyumlu sayılır. lay: lay (yalın) / lie'nin geçmişi.
+AYNI_BICIM = set("set put split cut let hit cost shut spread quit read burst cast hurt broadcast forecast upset bet lay".split())
+# Edilgen ya da 'be' ile kurulan boşlukta (are made up of, were put down to) zamanı 'be' biçimi taşır.
+BE_CEKIM = {"is": "s", "are": "yalın", "am": "yalın", "be": "yalın", "was": "ed", "were": "ed", "been": "ed", "being": "ing"}
 
 
 def cekim(f):
     w = f.lower().split()[0] if f.split() else f.lower()
+    if w in BE_CEKIM: return BE_CEKIM[w]
+    if w in AYNI_BICIM: return "yalın/ed"
     if w.endswith("ing") and w not in ING_YALIN: return "ing"
     if (w.endswith("ed") and w not in ED_YALIN) or w in DUZENSIZ_GECMIS: return "ed"
     if w.endswith("s") and not w.endswith(("ss", "us", "is")): return "s"
@@ -147,7 +156,8 @@ def denetle(girdi, hatalar, uyarilar, gorulen_cumle):
         if b and re.search(r"\b" + re.escape(b.lower()) + r"\b", sen.lower().replace("----", "")) and len(b) > 3: U(f"s.d: '{b}' cümlede de geçiyor")
     if a and (k["t"] in (2, 3, 4, 9) or (k["t"] == 8 and k["bicim"] == "parca")):
         c = cekim(a)
-        farkli = [b for b in bicimler if b and cekim(b) != c]
+        uyar_mi = lambda x, y: x == y or ("yalın/ed" in (x, y) and {x, y} <= {"yalın", "ed", "yalın/ed"})
+        farkli = [b for b in bicimler if b and not uyar_mi(cekim(b), c)]
         if farkli: U(f"çekim uyumu: cevap '{a}' ({c}), farklı: {farkli}")
     p = isaretler(s.get("tr", ""))
     if p is None: H("s.tr: süslü ayraçlar dengesiz")

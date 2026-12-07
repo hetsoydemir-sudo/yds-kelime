@@ -2,8 +2,8 @@
  {
   "id": "1|passage|isim",
   "o": {
-   "en": "Read the {passage} carefully, then answer the questions about it.",
-   "tr": "{Parçayı} dikkatlice okuyun, sonra onunla ilgili soruları cevaplayın.",
+   "en": "Memorise this short {passage} from the play for tomorrow's lesson.",
+   "tr": "Yarınki ders için oyundan bu kısa {parçayı} ezberleyin.",
    "konu": "eğitim"
   },
   "s": {
@@ -497,9 +497,9 @@
  {
   "id": "1|major|sıfat",
   "o": {
-   "en": "Traffic is a {major} problem in our city, especially in the morning.",
-   "tr": "Şehrimizde trafik, özellikle sabahları {büyük} bir sorundur.",
-   "konu": "kent"
+   "en": "Heart disease is a {major} cause of death in many countries.",
+   "tr": "Kalp hastalıkları pek çok ülkede {önemli} bir ölüm nedenidir.",
+   "konu": "toplum"
   },
   "s": {
    "en": "The invention of the printing press in the fifteenth century was a ---- turning point in European history, as it made books far cheaper and spread literacy beyond a narrow elite.",

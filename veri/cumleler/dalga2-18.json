@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "2|hold|",
+  "o": {
+   "en": "Our school {holds} a big book fair every spring.",
+   "tr": "Okulumuz her bahar büyük bir kitap fuarı {düzenler}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Switzerland ---- national referendums several times a year, giving its citizens a direct say on a wide range of issues, from taxes and transport to education.",
+   "a": "holds",
+   "d": [
+    [
+     "joins",
+     "2|join|"
+    ],
+    [
+     "discusses",
+     "2|discuss|"
+    ],
+    [
+     "controls",
+     "2|control|"
+    ],
+    [
+     "explains",
+     "2|explain|"
+    ]
+   ],
+   "tr": "İsviçre yılda birkaç kez ulusal referandum {düzenler}; böylece yurttaşlarına vergi ve ulaşımdan eğitime kadar pek çok konuda doğrudan söz hakkı tanır.",
+   "konu": "siyaset"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|serve|",
+  "o": {
+   "en": "This small library {serves} the whole neighbourhood.",
+   "tr": "Bu küçük kütüphane bütün mahalleye {hizmet veriyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Caravanserais, roadside inns built at regular distances along major trade routes, ---- merchants and their animals for centuries, offering them shelter, food and water for the night.",
+   "a": "served",
+   "d": [
+    [
+     "controlled",
+     "2|control|"
+    ],
+    [
+     "influenced",
+     "2|influence|"
+    ],
+    [
+     "released",
+     "2|release|"
+    ],
+    [
+     "discussed",
+     "2|discuss|"
+    ]
+   ],
+   "tr": "Büyük ticaret yolları boyunca belli aralıklarla kurulmuş yol hanları olan kervansaraylar, yüzyıllar boyunca tüccarlara ve hayvanlarına geceyi geçirebilecekleri bir barınak, yiyecek ve su sunarak {hizmet verdi}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|meet|",
+  "o": {
+   "en": "The hotel did not {meet} our expectations; the rooms were dirty.",
+   "tr": "Otel beklentilerimizi {karşılamadı}; odalar kirliydi.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Many pupils from low-income families who ---- the entry requirements of leading universities never apply, often because they believe that such places are not meant for people like them.",
+   "a": "meet",
+   "d": [
+    [
+     "influence",
+     "2|influence|"
+    ],
+    [
+     "serve",
+     "2|serve|"
+    ],
+    [
+     "control",
+     "2|control|"
+    ],
+    [
+     "release",
+     "2|release|"
+    ]
+   ],
+   "tr": "Düşük gelirli ailelerden gelip önde gelen üniversitelerin giriş koşullarını {karşılayan} pek çok öğrenci, çoğu zaman bu tür yerlerin kendileri gibi insanlara göre olmadığını düşündüğü için hiç başvurmuyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|speak|",
+  "o": {
+   "en": "Please {speak} quietly; the baby is sleeping.",
+   "tr": "Lütfen alçak sesle {konuşun}; bebek uyuyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Classroom observation studies have found that in many lessons the teacher ---- for most of the time, leaving pupils few opportunities to express their own ideas or ask questions.",
+   "a": "speaks",
+   "d": [
+    [
+     "meets",
+     "2|meet|"
+    ],
+    [
+     "suffers",
+     "2|suffer|"
+    ],
+    [
+     "practises",
+     "2|practise|"
+    ],
+    [
+     "turns",
+     "2|turn|"
+    ]
+   ],
+   "tr": "Sınıf gözlemine dayanan araştırmalar, pek çok derste zamanın büyük bölümünde öğretmenin {konuştuğunu}, öğrencilere ise kendi düşüncelerini dile getirmek ya da soru sormak için pek az fırsat kaldığını ortaya koymuştur.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|rely|",
+  "o": {
+   "en": "I {rely} on my old car; it always starts, even in winter.",
+   "tr": "Eski arabama {güvenirim}; kışın bile hep çalışır.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Farmers in regions without irrigation ---- almost entirely on seasonal rains, so a single unusually dry year can destroy their harvest and leave whole families short of food.",
+   "a": "rely",
+   "d": [
+    [
+     "suffer",
+     "2|suffer|"
+    ],
+    [
+     "overcome",
+     "2|overcome|"
+    ],
+    [
+     "prefer",
+     "2|prefer|"
+    ],
+    [
+     "share",
+     "2|share|"
+    ]
+   ],
+   "tr": "Sulama olanağı bulunmayan bölgelerdeki çiftçiler neredeyse tamamen mevsim yağmurlarına {bel bağlar}; bu yüzden olağandışı kurak tek bir yıl bile hasatlarını yok edip bütün aileleri yiyecek sıkıntısına düşürebilir.",
+   "konu": "coğrafya"
+  },
+  "not": "rely on/upon + isim: '-e güvenmek, dayanmak'. on edatı düşmez: 'rely my car' değil, 'rely on my car'."
+ },
+ {
+  "id": "2|overcome|",
+  "o": {
+   "en": "She {overcame} her fear of water and learned to swim.",
+   "tr": "Su korkusunun {üstesinden geldi} ve yüzmeyi öğrendi.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Immigrant entrepreneurs often have to ---- language barriers and unfamiliar regulations before their businesses can compete successfully with those run by people born in the country.",
+   "a": "overcome",
+   "d": [
+    [
+     "highlight",
+     "2|highlight|"
+    ],
+    [
+     "share",
+     "2|share|"
+    ],
+    [
+     "determine",
+     "2|determine|"
+    ],
+    [
+     "prefer",
+     "2|prefer|"
+    ]
+   ],
+   "tr": "Göçmen girişimciler, işletmeleri o ülkede doğmuş kişilerin işletmeleriyle başarıyla rekabet edebilmeden önce çoğu zaman dil engellerinin ve yabancısı oldukları düzenlemelerin {üstesinden gelmek} zorunda kalır.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|suffer|",
+  "o": {
+   "en": "Many animals {suffer} when people keep them in small cages.",
+   "tr": "Küçük kafeslerde tutulan pek çok hayvan {acı çeker}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "People who lose their partner after a long marriage may continue to ---- for years, psychologists note, particularly if they have few close friends or relatives living nearby.",
+   "a": "suffer",
+   "d": [
+    [
+     "overcome",
+     "2|overcome|"
+    ],
+    [
+     "speak",
+     "2|speak|"
+    ],
+    [
+     "practise",
+     "2|practise|"
+    ],
+    [
+     "share",
+     "2|share|"
+    ]
+   ],
+   "tr": "Psikologlar, uzun bir evliliğin ardından eşini kaybeden insanların, özellikle çevrelerinde pek az yakın dost ya da akraba varsa, yıllarca {acı çekmeye} devam edebildiğini belirtiyor.",
+   "konu": "psikoloji"
+  },
+  "not": "Tek başına suffer: 'acı çekmek'. suffer from + hastalık/sorun: '-den muzdarip olmak' (suffer from headaches)."
+ },
+ {
+  "id": "2|practise|",
+  "o": {
+   "en": "She {practises} her English with tourists every summer.",
+   "tr": "Her yaz turistlerle İngilizce {pratik yapıyor}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Research on expert musicians suggests that how they ---- matters more than how many hours they spend at their instrument, since repeating uncorrected mistakes makes them harder to unlearn.",
+   "a": "practise",
+   "d": [
+    [
+     "speak",
+     "2|speak|"
+    ],
+    [
+     "share",
+     "2|share|"
+    ],
+    [
+     "suffer",
+     "2|suffer|"
+    ],
+    [
+     "meet",
+     "2|meet|"
+    ]
+   ],
+   "tr": "Uzman müzisyenler üzerine yapılan araştırmalar, nasıl {pratik yaptıklarının} çalgılarının başında kaç saat geçirdiklerinden daha önemli olduğunu düşündürüyor; çünkü düzeltilmeyen hataları tekrarlamak, o hatalardan sonradan kurtulmayı zorlaştırıyor.",
+   "konu": "sanat"
+  },
+  "not": "İngiliz yazımında fiil practise, isim practice'tir. Amerikan yazımında ikisi de practice yazılır."
+ },
+ {
+  "id": "2|link|",
+  "o": {
+   "en": "A small bridge {links} the two villages on either side of the river.",
+   "tr": "Küçük bir köprü nehrin iki yakasındaki köyleri {birbirine bağlıyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "The Channel Tunnel, which opened in 1994, ---- Britain and mainland Europe by rail, cutting the journey time between London and Paris to about three hours.",
+   "a": "linked",
+   "d": [
+    [
+     "limited",
+     "2|limit|"
+    ],
+    [
+     "determined",
+     "2|determine|"
+    ],
+    [
+     "released",
+     "2|release|"
+    ],
+    [
+     "shared",
+     "2|share|"
+    ]
+   ],
+   "tr": "1994'te açılan Manş Tüneli, Britanya ile kıta Avrupası'nı demiryoluyla {birbirine bağladı} ve Londra ile Paris arasındaki yolculuk süresini yaklaşık üç saate indirdi.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|prefer|",
+  "o": {
+   "en": "Most children {prefer} sweet drinks, but water is better for them.",
+   "tr": "Çocukların çoğu şekerli içecekleri {tercih eder}, ama onlar için su daha iyidir.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "A growing number of consumers ---- locally produced food, even when it costs more, because they want to support nearby farmers and reduce the distance their meals travel.",
+   "a": "prefer",
+   "d": [
+    [
+     "limit",
+     "2|limit|"
+    ],
+    [
+     "release",
+     "2|release|"
+    ],
+    [
+     "determine",
+     "2|determine|"
+    ],
+    [
+     "link",
+     "2|link|"
+    ]
+   ],
+   "tr": "Giderek daha fazla tüketici, yakınındaki çiftçileri desteklemek ve yiyeceklerinin kat ettiği yolu kısaltmak istediği için, daha pahalı olsa bile yerel olarak üretilmiş gıdayı {tercih ediyor}.",
+   "konu": "ekonomi"
+  },
+  "not": "prefer A to B: 'A'yı B'ye tercih etmek'. İki isim karşılaştırılırken than değil to kullanılır: prefer tea to coffee."
+ },
+ {
+  "id": "2|limit|",
+  "o": {
+   "en": "The city {limits} the number of cars in the old town.",
+   "tr": "Belediye, eski şehirdeki araç sayısını {sınırlıyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Many historians regard the Magna Carta, agreed in England in 1215, as a turning point because it ---- the power of the king by establishing that even he had to obey the law.",
+   "a": "limited",
+   "d": [
+    [
+     "emphasised",
+     "2|emphasise|"
+    ],
+    [
+     "highlighted",
+     "2|highlight|"
+    ],
+    [
+     "released",
+     "2|release|"
+    ],
+    [
+     "preferred",
+     "2|prefer|"
+    ]
+   ],
+   "tr": "Pek çok tarihçi, 1215'te İngiltere'de kabul edilen Magna Carta'yı, kralın bile yasaya uymak zorunda olduğunu ortaya koyarak onun gücünü {sınırladığı} için bir dönüm noktası sayar.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|highlight|",
+  "o": {
+   "en": "In her speech, the head teacher {highlighted} the importance of reading.",
+   "tr": "Okul müdürü konuşmasında okumanın önemini {vurguladı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Studies published in several Western countries during the 1990s ---- the gap between the pay of senior managers and that of ordinary employees, which had widened sharply since the early 1980s.",
+   "a": "highlighted",
+   "d": [
+    [
+     "limited",
+     "2|limit|"
+    ],
+    [
+     "overcame",
+     "2|overcome|"
+    ],
+    [
+     "released",
+     "2|release|"
+    ],
+    [
+     "facilitated",
+     "2|facilitate|"
+    ]
+   ],
+   "tr": "1990'larda birkaç Batı ülkesinde yayımlanan araştırmalar, üst düzey yöneticilerin ücretleriyle sıradan çalışanların ücretleri arasında 1980'lerin başından beri hızla açılan farkı {vurguladı}.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|share|",
+  "o": {
+   "en": "My sister and I {share} a small bedroom.",
+   "tr": "Kız kardeşimle küçük bir yatak odasını {paylaşıyoruz}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In a workers' cooperative, the employees own the business together and ---- its profits according to rules that they have agreed on democratically.",
+   "a": "share",
+   "d": [
+    [
+     "highlight",
+     "2|highlight|"
+    ],
+    [
+     "practise",
+     "2|practise|"
+    ],
+    [
+     "read",
+     "2|read|"
+    ],
+    [
+     "break",
+     "2|break|"
+    ]
+   ],
+   "tr": "İşçi kooperatiflerinde çalışanlar işletmenin ortak sahibidir ve kârını demokratik yoldan belirledikleri kurallara göre {paylaşır}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|read|",
+  "o": {
+   "en": "I {read} a few pages of a novel every night before bed.",
+   "tr": "Her gece yatmadan önce bir romandan birkaç sayfa {okurum}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In the cigar factories of nineteenth-century Cuba, workers paid a 'lector' to ---- newspapers and novels aloud to them while they rolled cigars by hand.",
+   "a": "read",
+   "d": [
+    [
+     "highlight",
+     "2|highlight|"
+    ],
+    [
+     "limit",
+     "2|limit|"
+    ],
+    [
+     "determine",
+     "2|determine|"
+    ],
+    [
+     "emphasise",
+     "2|emphasise|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda Küba'daki puro fabrikalarında işçiler, elle puro sararken kendilerine yüksek sesle gazete ve roman {okuması} için 'lector' denen bir okuyucuya para öderdi.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|deal|",
+  "o": {
+   "en": "The manager {deals} with customer complaints every morning.",
+   "tr": "Müdür her sabah müşteri şikâyetleriyle {ilgileniyor}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Social workers who ---- with cases of child neglect often carry such heavy workloads that they cannot visit every family as often as they should.",
+   "a": "deal",
+   "d": [
+    [
+     "limit",
+     "2|limit|"
+    ],
+    [
+     "question",
+     "2|question|"
+    ],
+    [
+     "emphasise",
+     "2|emphasise|"
+    ],
+    [
+     "share",
+     "2|share|"
+    ]
+   ],
+   "tr": "Çocuk ihmali vakalarıyla {ilgilenen} sosyal hizmet uzmanlarının iş yükü çoğu zaman o kadar ağırdır ki her aileyi gerektiği sıklıkta ziyaret edemezler.",
+   "konu": "toplum"
+  },
+  "not": "deal with: 'ile ilgilenmek, ele almak'. with düşmez. Geçmiş zamanı dealt'tir."
+ },
+ {
+  "id": "2|break|",
+  "o": {
+   "en": "He {broke} his promise and did not come to my party.",
+   "tr": "Sözünü {bozdu} ve partime gelmedi.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In some medieval trading networks, a merchant who ---- an agreement with a partner could be excluded by all the others, since the whole system depended on mutual trust.",
+   "a": "broke",
+   "d": [
+    [
+     "emphasised",
+     "2|emphasise|"
+    ],
+    [
+     "facilitated",
+     "2|facilitate|"
+    ],
+    [
+     "limited",
+     "2|limit|"
+    ],
+    [
+     "shared",
+     "2|share|"
+    ]
+   ],
+   "tr": "Orta Çağ'daki bazı ticaret ağlarında, bir ortağıyla yaptığı anlaşmayı {bozan} tüccar öteki bütün tüccarlar tarafından dışlanabilirdi; çünkü sistemin tamamı karşılıklı güvene dayanıyordu.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|look|",
+  "o": {
+   "en": "You {look} tired today; did you sleep badly?",
+   "tr": "Bugün yorgun {görünüyorsun}; kötü mü uyudun?",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Job applicants who ---- confident during interviews are often judged more competent than equally qualified candidates who appear nervous, which suggests that interviewers may reward self-presentation as much as real ability.",
+   "a": "look",
+   "d": [
+    [
+     "face",
+     "2|face|"
+    ],
+    [
+     "emphasise",
+     "2|emphasise|"
+    ],
+    [
+     "manifest",
+     "2|manifest|"
+    ],
+    [
+     "expect",
+     "2|expect|"
+    ]
+   ],
+   "tr": "Mülakatlarda kendinden emin {görünen} iş adayları, aynı niteliklere sahip olup gergin bir izlenim bırakan adaylardan çoğu zaman daha yetkin bulunur; bu da mülakatçıların gerçek yetenek kadar kendini sunuş biçimini de ödüllendirebildiğini düşündürür.",
+   "konu": "çalışma"
+  },
+  "not": "look + sıfat: '… görünmek' (look tired). 'Bakmak' anlamında look at, 'benzemek' anlamında look like kullanılır."
+ },
+ {
+  "id": "2|question|",
+  "o": {
+   "en": "After the accident, many parents {questioned} the safety of the school bus.",
+   "tr": "Kazadan sonra pek çok veli okul servisinin güvenliğini {sorguladı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In the 1960s, a number of psychiatrists began to ---- the way society treated mental illness, arguing that large, isolated hospitals often harmed patients more than they helped them.",
+   "a": "question",
+   "d": [
+    [
+     "support",
+     "2|support|"
+    ],
+    [
+     "facilitate",
+     "2|facilitate|"
+    ],
+    [
+     "expect",
+     "2|expect|"
+    ],
+    [
+     "share",
+     "2|share|"
+    ]
+   ],
+   "tr": "1960'larda bazı psikiyatrlar, büyük ve dış dünyadan yalıtılmış hastanelerin hastalara çoğu zaman yarardan çok zarar verdiğini savunarak toplumun akıl hastalığına yaklaşımını {sorgulamaya} başladı.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|tell|",
+  "o": {
+   "en": "My little sister {tells} me all her secrets.",
+   "tr": "Küçük kız kardeşim bütün sırlarını bana {anlatır}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Doctors in many countries once thought it kinder to hide a serious diagnosis from their patients, but most now ---- the full truth to them, believing patients have a right to know.",
+   "a": "tell",
+   "d": [
+    [
+     "question",
+     "2|question|"
+    ],
+    [
+     "expect",
+     "2|expect|"
+    ],
+    [
+     "read",
+     "2|read|"
+    ],
+    [
+     "determine",
+     "2|determine|"
+    ]
+   ],
+   "tr": "Pek çok ülkede doktorlar bir zamanlar ağır bir teşhisi hastalarından saklamayı daha insancıl bulurdu; bugün ise çoğu, hastaların bilme hakkı olduğuna inanarak onlara gerçeğin tamamını {söylüyor}.",
+   "konu": "felsefe"
+  },
+  "not": "tell çoğu zaman kişiyle kullanılır: tell sb sth. say ise kişisiz kurulur: say sth (to sb). 'say me' yanlıştır."
+ },
+ {
+  "id": "2|exist|",
+  "o": {
+   "en": "Do you think life {exists} on other planets?",
+   "tr": "Sence başka gezegenlerde yaşam {var} mı?",
+   "konu": "felsefe"
+  },
+  "s": {
+   "en": "A comparative study of more than a hundred cultures found that romantic love ---- in the great majority of them, which challenges the old claim that it was invented in medieval Europe.",
+   "a": "existed",
+   "d": [
+    [
+     "looked",
+     "2|look|"
+    ],
+    [
+     "broke",
+     "2|break|"
+    ],
+    [
+     "engaged",
+     "2|engage|"
+    ],
+    [
+     "dealt",
+     "2|deal|"
+    ]
+   ],
+   "tr": "Yüzü aşkın kültürü karşılaştıran bir araştırma, romantik aşkın bunların büyük çoğunluğunda {var olduğunu} ortaya koydu; bu bulgu, romantik aşkın Orta Çağ Avrupası'nda icat edildiği yolundaki eski iddiayı sarsıyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|threaten|",
+  "o": {
+   "en": "The angry neighbour {threatened} to call the police because of the loud music.",
+   "tr": "Öfkeli komşu, yüksek sesli müzik yüzünden polisi aramakla {tehdit etti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Some residents of historic cities such as Venice complain that mass tourism ---- the very character that attracts visitors, as souvenir shops replace local businesses and rising rents push families out.",
+   "a": "threatens",
+   "d": [
+    [
+     "supports",
+     "2|support|"
+    ],
+    [
+     "facilitates",
+     "2|facilitate|"
+    ],
+    [
+     "expects",
+     "2|expect|"
+    ],
+    [
+     "faces",
+     "2|face|"
+    ]
+   ],
+   "tr": "Venedik gibi tarihî kentlerin bazı sakinleri, hediyelik eşya dükkânları yerel işletmelerin yerini aldıkça ve yükselen kiralar aileleri kentten uzaklaştırdıkça kitle turizminin ziyaretçileri çeken o özgün dokuyu {tehdit ettiğinden} yakınıyor.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|expect|",
+  "o": {
+   "en": "We {expect} a lot of visitors at the festival this weekend.",
+   "tr": "Bu hafta sonu festivalde çok ziyaretçi {bekliyoruz}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Some studies suggest that teachers who ---- more from certain pupils give them extra attention and encouragement, which can in turn raise those pupils' achievement.",
+   "a": "expect",
+   "d": [
+    [
+     "support",
+     "2|support|"
+    ],
+    [
+     "emphasise",
+     "2|emphasise|"
+    ],
+    [
+     "threaten",
+     "2|threaten|"
+    ],
+    [
+     "question",
+     "2|question|"
+    ]
+   ],
+   "tr": "Kimi araştırmalar, belirli öğrencilerden daha fazlasını {bekleyen} öğretmenlerin bu öğrencilere daha çok ilgi gösterip onları daha çok cesaretlendirdiğini, bunun da zamanla o öğrencilerin başarısını artırabildiğini ortaya koyuyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|manifest|",
+  "o": {
+   "en": "Some children {manifest} their worries by refusing to eat.",
+   "tr": "Bazı çocuklar kaygılarını yemek yemeyi reddederek {gösterir}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Workplace researchers note that, long before any formal complaint is made, employees often ---- their growing dissatisfaction through quieter means, such as working more slowly, taking more sick days or leaving their jobs.",
+   "a": "manifest",
+   "d": [
+    [
+     "face",
+     "2|face|"
+    ],
+    [
+     "support",
+     "2|support|"
+    ],
+    [
+     "alter",
+     "2|alter|"
+    ],
+    [
+     "embrace",
+     "2|embrace|"
+    ]
+   ],
+   "tr": "Çalışma hayatını inceleyen araştırmacılar, çalışanların resmî bir şikâyette bulunmadan çok önce artan hoşnutsuzluklarını çoğu zaman daha sessiz yollarla {ortaya koyduğunu} belirtiyor: Daha yavaş çalışıyor, daha sık hastalık izni alıyor ya da işlerinden ayrılıyorlar.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|engage|",
+  "o": {
+   "en": "Older people who {engage} in hobbies often feel happier.",
+   "tr": "Hobileriyle {uğraşan} yaşlılar çoğu zaman kendilerini daha mutlu hisseder.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "According to some political scientists, citizens who ---- in voluntary associations, such as sports clubs and neighbourhood groups, develop the habits of trust and cooperation on which democracy depends.",
+   "a": "engage",
+   "d": [
+    [
+     "exist",
+     "2|exist|"
+    ],
+    [
+     "reflect",
+     "2|reflect|"
+    ],
+    [
+     "receive",
+     "2|receive|"
+    ],
+    [
+     "monitor",
+     "2|monitor|"
+    ]
+   ],
+   "tr": "Bazı siyaset bilimcilere göre spor kulüpleri ve mahalle grupları gibi gönüllü derneklerin etkinliklerine {katılan} yurttaşlar, demokrasinin dayandığı güven ve iş birliği alışkanlıklarını geliştirir.",
+   "konu": "siyaset"
+  },
+  "not": "engage in + isim/-ing: '-e katılmak, ile uğraşmak' (engage in sport)."
+ },
+ {
+  "id": "2|hear|",
+  "o": {
+   "en": "Grandpa can't {hear} well, so we speak loudly to him.",
+   "tr": "Dedem iyi {duyamıyor}; bu yüzden onunla yüksek sesle konuşuyoruz.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Research suggests that babies can ---- their mother's voice during the last months before birth, which may explain why newborns often prefer it to the voices of strangers.",
+   "a": "hear",
+   "d": [
+    [
+     "monitor",
+     "2|monitor|"
+    ],
+    [
+     "embrace",
+     "2|embrace|"
+    ],
+    [
+     "reflect",
+     "2|reflect|"
+    ],
+    [
+     "predict",
+     "2|predict|"
+    ]
+   ],
+   "tr": "Araştırmalar, bebeklerin doğumdan önceki son aylarda annelerinin sesini {duyabildiğini} gösteriyor; bu da yenidoğanların bu sesi yabancıların sesine neden çoğu zaman tercih ettiğini açıklayabilir.",
+   "konu": "psikoloji"
+  },
+  "not": "hear: 'duymak' (ses kulağa kendiliğinden gelir). listen to: 'dinlemek' (dikkatle, isteyerek)."
+ },
+ {
+  "id": "2|pose|",
+  "o": {
+   "en": "Ice on the roads {poses} a danger to drivers in winter.",
+   "tr": "Kışın yollardaki buz sürücüler için tehlike {oluşturur}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Unregulated building on steep hillsides ---- a serious danger to residents of many fast-growing cities, since heavy rain can trigger landslides that destroy entire neighbourhoods within minutes.",
+   "a": "poses",
+   "d": [
+    [
+     "solves",
+     "2|solve|"
+    ],
+    [
+     "monitors",
+     "2|monitor|"
+    ],
+    [
+     "predicts",
+     "2|predict|"
+    ],
+    [
+     "estimates",
+     "2|estimate|"
+    ]
+   ],
+   "tr": "Dik yamaçlarda denetimsiz yapılaşma, hızla büyüyen pek çok kentte yaşayanlar için ciddi bir tehlike {oluşturur}; çünkü şiddetli yağmurlar, koca mahalleleri dakikalar içinde yok edebilen toprak kaymalarını tetikleyebilir.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|free|",
+  "o": {
+   "en": "The police {freed} the man after two days because he was innocent.",
+   "tr": "Polis, masum olduğu için adamı iki gün sonra {serbest bıraktı}.",
+   "konu": "hukuk"
+  },
+  "s": {
+   "en": "In 1861, a reform in the Russian Empire legally ---- millions of serfs, although many of them remained poor because they had to pay heavily for the land they received.",
+   "a": "freed",
+   "d": [
+    [
+     "monitored",
+     "2|monitor|"
+    ],
+    [
+     "estimated",
+     "2|estimate|"
+    ],
+    [
+     "embraced",
+     "2|embrace|"
+    ],
+    [
+     "overlooked",
+     "2|overlook|"
+    ]
+   ],
+   "tr": "1861'de Rus İmparatorluğu'nda yapılan bir reform milyonlarca toprak kölesini yasal olarak {serbest bıraktı}; ancak bunların pek çoğu aldıkları toprak için ağır bedeller ödemek zorunda kaldığından yoksul kalmaya devam etti.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|embrace|",
+  "o": {
+   "en": "Our town has {embraced} cycling; now there are bikes everywhere.",
+   "tr": "Kasabamız bisikleti {benimsedi}; artık her yerde bisiklet var.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "During the 1920s, many young women in Western cities ---- new styles of dress and behaviour, such as shorter skirts and dancing to jazz, which older generations often regarded as shocking.",
+   "a": "embraced",
+   "d": [
+    [
+     "overlooked",
+     "2|overlook|"
+    ],
+    [
+     "monitored",
+     "2|monitor|"
+    ],
+    [
+     "predicted",
+     "2|predict|"
+    ],
+    [
+     "posed",
+     "2|pose|"
+    ]
+   ],
+   "tr": "1920'lerde Batı kentlerindeki pek çok genç kadın, daha kısa etekler ve caz eşliğinde dans gibi yeni giyim ve davranış biçimlerini {benimsedi}; yaşlı kuşaklar ise bunları çoğu zaman şok edici buluyordu.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|monitor|",
+  "o": {
+   "en": "The teacher {monitored} the students closely during the exam.",
+   "tr": "Öğretmen sınav boyunca öğrencileri yakından {izledi}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Public health agencies ---- the spread of seasonal flu by collecting weekly reports from doctors across the country, so that hospitals can be warned before the number of cases peaks.",
+   "a": "monitor",
+   "d": [
+    [
+     "overlook",
+     "2|overlook|"
+    ],
+    [
+     "absorb",
+     "2|absorb|"
+    ],
+    [
+     "embrace",
+     "2|embrace|"
+    ],
+    [
+     "alter",
+     "2|alter|"
+    ]
+   ],
+   "tr": "Halk sağlığı kurumları, ülkenin dört bir yanındaki doktorlardan haftalık raporlar toplayarak mevsimsel gribin yayılışını {izler}; böylece vaka sayısı zirveye ulaşmadan hastaneler uyarılabilir.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|reflect|",
+  "o": {
+   "en": "Her colourful clothes {reflect} her cheerful personality.",
+   "tr": "Rengârenk giysileri neşeli kişiliğini {yansıtıyor}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Street names in many European cities ---- the political history of their countries, since they were frequently changed after revolutions or changes of regime in order to honour new heroes.",
+   "a": "reflect",
+   "d": [
+    [
+     "predict",
+     "2|predict|"
+    ],
+    [
+     "monitor",
+     "2|monitor|"
+    ],
+    [
+     "overlook",
+     "2|overlook|"
+    ],
+    [
+     "solve",
+     "2|solve|"
+    ]
+   ],
+   "tr": "Avrupa'nın pek çok kentindeki sokak adları, devrimlerden ya da rejim değişikliklerinden sonra yeni kahramanları onurlandırmak için sık sık değiştirildiğinden, o ülkelerin siyasi tarihini {yansıtır}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|estimate|",
+  "o": {
+   "en": "The builder {estimated} the cost of the repairs before starting work.",
+   "tr": "Usta, işe başlamadan önce onarımın maliyetini {tahmin etti}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "By examining the growth rings in wooden beams, researchers can ---- the age of old buildings quite accurately, sometimes to within a single year.",
+   "a": "estimate",
+   "d": [
+    [
+     "predict",
+     "2|predict|"
+    ],
+    [
+     "monitor",
+     "2|monitor|"
+    ],
+    [
+     "overlook",
+     "2|overlook|"
+    ],
+    [
+     "alter",
+     "2|alter|"
+    ]
+   ],
+   "tr": "Araştırmacılar, ahşap kirişlerdeki büyüme halkalarını inceleyerek eski binaların yaşını oldukça doğru biçimde, kimi zaman bir yıllık yanılma payıyla {tahmin edebilir}.",
+   "konu": "tarih"
+  },
+  "not": "estimate: bir miktarı, yaşı ya da maliyeti yaklaşık olarak hesaplamak. Gelecekte ne olacağını önceden söylemek için predict kullanılır."
+ },
+ {
+  "id": "2|receive|",
+  "o": {
+   "en": "I {received} a letter from my old school friend last week.",
+   "tr": "Geçen hafta eski okul arkadaşımdan bir mektup {aldım}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "During the Renaissance, many Italian painters ---- financial support from wealthy families such as the Medici, who expected flattering portraits and impressive works of art in return.",
+   "a": "received",
+   "d": [
+    [
+     "predicted",
+     "2|predict|"
+    ],
+    [
+     "monitored",
+     "2|monitor|"
+    ],
+    [
+     "reflected",
+     "2|reflect|"
+    ],
+    [
+     "estimated",
+     "2|estimate|"
+    ]
+   ],
+   "tr": "Rönesans döneminde pek çok İtalyan ressam Medici gibi varlıklı ailelerden maddi destek {alırdı}; bu aileler de karşılığında kendilerini yücelten portreler ve göz alıcı sanat eserleri beklerdi.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|predict|",
+  "o": {
+   "en": "Nobody {predicted} the heavy snow, so the city was not ready for it.",
+   "tr": "Kimse yoğun kar yağışını {öngörmemişti}; bu yüzden kent hazırlıksız yakalandı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "In 1798, the economist Thomas Malthus ---- widespread hunger, arguing that population would grow faster than food supplies, but he failed to foresee how much new farming methods would increase harvests.",
+   "a": "predicted",
+   "d": [
+    [
+     "overlooked",
+     "2|overlook|"
+    ],
+    [
+     "solved",
+     "2|solve|"
+    ],
+    [
+     "fostered",
+     "2|foster|"
+    ],
+    [
+     "employed",
+     "2|employ|"
+    ]
+   ],
+   "tr": "1798'de iktisatçı Thomas Malthus, nüfusun gıda arzından daha hızlı artacağını öne sürerek yaygın bir açlık {öngördü}; ancak yeni tarım yöntemlerinin hasadı ne kadar artıracağını kestiremedi.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|solve|",
+  "o": {
+   "en": "My little brother {solved} the puzzle in only five minutes.",
+   "tr": "Küçük kardeşim bulmacayı yalnızca beş dakikada {çözdü}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "At the turn of the twentieth century, police in several countries began to use fingerprints left at crime scenes to ---- cases that would otherwise have remained a mystery.",
+   "a": "solve",
+   "d": [
+    [
+     "foster",
+     "2|foster|"
+    ],
+    [
+     "predict",
+     "2|predict|"
+    ],
+    [
+     "estimate",
+     "2|estimate|"
+    ],
+    [
+     "embrace",
+     "2|embrace|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın eşiğinde birçok ülkede polis, aksi hâlde sır olarak kalacak vakaları {çözmek} için suç mahallinde bırakılan parmak izlerinden yararlanmaya başladı.",
+   "konu": "hukuk"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|put|",
+  "o": {
+   "en": "She {put} the keys on the table and sat down.",
+   "tr": "Anahtarları masaya {koydu} ve oturdu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Around 1700, the Russian ruler Peter the Great ---- a tax on beards, hoping to push his male subjects towards the clean-shaven style that was fashionable in Western Europe at the time.",
+   "a": "put",
+   "d": [
+    [
+     "paid",
+     "2|pay|"
+    ],
+    [
+     "spent",
+     "2|spend|"
+    ],
+    [
+     "estimated",
+     "2|estimate|"
+    ],
+    [
+     "absorbed",
+     "2|absorb|"
+    ]
+   ],
+   "tr": "1700 yılı civarında Rus hükümdarı Büyük Petro, erkek tebaasını o dönem Batı Avrupa'da moda olan sakalsız görünüme yöneltmeyi umarak sakala vergi {koydu}.",
+   "konu": "tarih"
+  },
+  "not": "put düzensiz bir fiildir: put – put – put. Bu cümlede put geçmiş zamandır."
+ },
+ {
+  "id": "2|absorb|",
+  "o": {
+   "en": "During her year in Spain, she {absorbed} the local culture quickly.",
+   "tr": "İspanya'da geçirdiği bir yıl boyunca yerel kültürü hızla {özümsedi}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Because young children ---- the attitudes of the adults around them long before they can explain them, prejudice is often learned at home before a child ever starts school.",
+   "a": "absorb",
+   "d": [
+    [
+     "overlook",
+     "2|overlook|"
+    ],
+    [
+     "predict",
+     "2|predict|"
+    ],
+    [
+     "characterise",
+     "2|characterise|"
+    ],
+    [
+     "estimate",
+     "2|estimate|"
+    ]
+   ],
+   "tr": "Küçük çocuklar çevrelerindeki yetişkinlerin tutumlarını, bunları açıklayabilecek yaşa gelmelerinden çok önce {özümsediği} için önyargı çoğu zaman daha okula başlamadan evde öğrenilir.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|pay|",
+  "o": {
+   "en": "You can {pay} by card or in cash.",
+   "tr": "Kartla ya da nakit {ödeyebilirsiniz}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "In the early Middle Ages, many peasants had to ---- rent to their lord in the form of labour or crops rather than money, since coins were scarce in the countryside.",
+   "a": "pay",
+   "d": [
+    [
+     "receive",
+     "2|receive|"
+    ],
+    [
+     "spend",
+     "2|spend|"
+    ],
+    [
+     "estimate",
+     "2|estimate|"
+    ],
+    [
+     "absorb",
+     "2|absorb|"
+    ]
+   ],
+   "tr": "Erken Orta Çağ'da kırsal kesimde madenî para kıt olduğundan pek çok köylü, lordlarına kirayı para yerine emek ya da ürün olarak {ödemek} zorundaydı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|impact|",
+  "o": {
+   "en": "The road works {impacted} business at the small café on our street.",
+   "tr": "Yol çalışmaları sokağımızdaki küçük kafenin işlerini {etkiledi}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Noise from nearby airports can negatively ---- the reading skills of schoolchildren, studies suggest, since frequent interruptions make it harder for pupils to follow their lessons.",
+   "a": "impact",
+   "d": [
+    [
+     "employ",
+     "2|employ|"
+    ],
+    [
+     "endure",
+     "2|endure|"
+    ],
+    [
+     "process",
+     "2|process|"
+    ],
+    [
+     "absorb",
+     "2|absorb|"
+    ]
+   ],
+   "tr": "Araştırmalar, yakındaki havalimanlarından gelen gürültünün okul çocuklarının okuma becerilerini olumsuz {etkileyebildiğini} düşündürüyor; çünkü sık sık yaşanan kesintiler, öğrencilerin dersi takip etmesini zorlaştırıyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|inform|",
+  "o": {
+   "en": "The school {informed} parents that classes would start late.",
+   "tr": "Okul, derslerin geç başlayacağı konusunda velileri {bilgilendirdi}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Long before radio and television existed, many towns had a 'town crier', who walked through the streets ringing a bell to ---- residents, announcing new laws, local events and other official news.",
+   "a": "inform",
+   "d": [
+    [
+     "feed",
+     "2|feed|"
+    ],
+    [
+     "employ",
+     "2|employ|"
+    ],
+    [
+     "pay",
+     "2|pay|"
+    ],
+    [
+     "process",
+     "2|process|"
+    ]
+   ],
+   "tr": "Radyo ve televizyon ortaya çıkmadan çok önce pek çok kasabada, sokaklarda zil çalarak dolaşan ve yeni yasaları, yerel etkinlikleri ve öteki resmî haberleri duyurarak kasaba halkını {bilgilendiren} bir tellal bulunurdu.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|respond|",
+  "o": {
+   "en": "I called her twice, but she didn't {respond}.",
+   "tr": "Onu iki kez aradım ama {yanıt vermedi}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "When petrol prices rise sharply, drivers usually ---- at first by making fewer short trips, and only later do many switch to smaller cars or public transport.",
+   "a": "respond",
+   "d": [
+    [
+     "decrease",
+     "2|decrease|"
+    ],
+    [
+     "spend",
+     "2|spend|"
+    ],
+    [
+     "pay",
+     "2|pay|"
+    ],
+    [
+     "process",
+     "2|process|"
+    ]
+   ],
+   "tr": "Benzin fiyatları hızla yükseldiğinde sürücüler genellikle önce kısa yolculuklarını azaltarak buna {yanıt verir}; pek çoğu daha küçük arabalara ya da toplu taşımaya ancak sonradan geçer.",
+   "konu": "ekonomi"
+  },
+  "not": "respond to + isim: '-e yanıt vermek'. respond by + -ing: '… yaparak karşılık vermek'."
+ },
+ {
+  "id": "2|feed|",
+  "o": {
+   "en": "She {feeds} the street cats every morning before work.",
+   "tr": "İşe gitmeden önce her sabah sokak kedilerini {besliyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Before modern agricultural methods were introduced, a single farming family could ---- only a few people besides its own members, which meant that most of the population had to work on the land.",
+   "a": "feed",
+   "d": [
+    [
+     "process",
+     "2|process|"
+    ],
+    [
+     "define",
+     "2|define|"
+    ],
+    [
+     "inform",
+     "2|inform|"
+    ],
+    [
+     "decrease",
+     "2|decrease|"
+    ]
+   ],
+   "tr": "Modern tarım yöntemleri yaygınlaşmadan önce tek bir çiftçi ailesi kendi üyeleri dışında ancak birkaç kişiyi {besleyebiliyordu}; bu da nüfusun büyük bölümünün toprakta çalışmak zorunda olduğu anlamına geliyordu.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|process|",
+  "o": {
+   "en": "This factory {processes} milk to make cheese and butter.",
+   "tr": "Bu fabrika sütü {işleyerek} peynir ve tereyağı üretiyor.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Because the immigration office had too few staff to ---- the rising number of visa applications, some families had to wait more than a year for a decision.",
+   "a": "process",
+   "d": [
+    [
+     "decrease",
+     "2|decrease|"
+    ],
+    [
+     "define",
+     "2|define|"
+    ],
+    [
+     "foster",
+     "2|foster|"
+    ],
+    [
+     "inform",
+     "2|inform|"
+    ]
+   ],
+   "tr": "Göç idaresinde artan vize başvurularını {işleme koyacak} kadar personel bulunmadığından bazı aileler bir karar için bir yıldan uzun süre beklemek zorunda kaldı.",
+   "konu": "göç"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|yield|",
+  "o": {
+   "en": "These old apple trees still {yield} a lot of fruit every year.",
+   "tr": "Bu yaşlı elma ağaçları hâlâ her yıl bol meyve {veriyor}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Long-term studies that follow the same group of children into adulthood have ---- valuable insights into how early poverty affects later health and income, although they are costly to maintain.",
+   "a": "yielded",
+   "d": [
+    [
+     "processed",
+     "2|process|"
+    ],
+    [
+     "absorbed",
+     "2|absorb|"
+    ],
+    [
+     "decreased",
+     "2|decrease|"
+    ],
+    [
+     "defined",
+     "2|define|"
+    ]
+   ],
+   "tr": "Aynı çocuk grubunu yetişkinliğe kadar izleyen uzun soluklu araştırmalar, sürdürülmeleri pahalı olsa da erken yaşta yaşanan yoksulluğun ileriki yıllardaki sağlığı ve geliri nasıl etkilediğine dair değerli bilgiler {sağladı}.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|evolve|",
+  "o": {
+   "en": "Languages {evolve} slowly over hundreds of years.",
+   "tr": "Diller yüzlerce yıl içinde yavaş yavaş {gelişir}.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Historians have shown how European table manners ---- between the Middle Ages and the eighteenth century, as eating with the fingers from shared dishes gradually gave way to individual plates and forks.",
+   "a": "evolved",
+   "d": [
+    [
+     "decreased",
+     "2|decrease|"
+    ],
+    [
+     "passed",
+     "2|pass|"
+    ],
+    [
+     "warmed",
+     "2|warm|"
+    ],
+    [
+     "responded",
+     "2|respond|"
+    ]
+   ],
+   "tr": "Tarihçiler, Avrupa'da sofra adabının Orta Çağ'dan on sekizinci yüzyıla kadar nasıl {geliştiğini} ortaya koydu: Ortak kaplardan elle yemek yeme alışkanlığı yavaş yavaş yerini kişisel tabaklara ve çatallara bıraktı.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|pass|",
+  "o": {
+   "en": "You must answer forty questions correctly to {pass} the exam.",
+   "tr": "Sınavı {geçmek} için kırk soruyu doğru yanıtlaman gerekiyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "For over a thousand years, men in imperial China who ---- a series of demanding examinations on classical texts could become government officials, in principle regardless of their family background.",
+   "a": "passed",
+   "d": [
+    [
+     "explored",
+     "2|explore|"
+    ],
+    [
+     "addressed",
+     "2|address|"
+    ],
+    [
+     "viewed",
+     "2|view|"
+    ],
+    [
+     "defined",
+     "2|define|"
+    ]
+   ],
+   "tr": "Bin yılı aşkın bir süre boyunca İmparatorluk Çin'inde klasik metinlere dayanan bir dizi zorlu sınavı {geçen} erkekler, ilke olarak aile geçmişleri ne olursa olsun devlet memuru olabiliyordu.",
+   "konu": "tarih"
+  },
+  "not": "pass an exam: 'sınavı geçmek'. take an exam ise 'sınava girmek' demektir."
+ },
+ {
+  "id": "2|warm|",
+  "o": {
+   "en": "A cup of hot tea {warms} you on a cold day.",
+   "tr": "Soğuk bir günde bir fincan sıcak çay insanı {ısıtır}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Before chimneys became common, a single open fire in the middle of the main room was often used to ---- the whole household, while smoke escaped through a hole in the roof.",
+   "a": "warm",
+   "d": [
+    [
+     "exhibit",
+     "2|exhibit|"
+    ],
+    [
+     "view",
+     "2|view|"
+    ],
+    [
+     "address",
+     "2|address|"
+    ],
+    [
+     "explore",
+     "2|explore|"
+    ]
+   ],
+   "tr": "Bacalar yaygınlaşmadan önce bütün hane halkını {ısıtmak} için çoğu zaman ana odanın ortasında yanan tek bir açık ateş kullanılırdı; duman da çatıdaki bir delikten çıkardı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|train|",
+  "o": {
+   "en": "The hospital {trains} new nurses for six months.",
+   "tr": "Hastane yeni hemşireleri altı ay boyunca {eğitiyor}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "During the nineteenth century, several European states opened special colleges to ---- primary school teachers, believing that mass education could not succeed without a professional teaching staff.",
+   "a": "train",
+   "d": [
+    [
+     "address",
+     "2|address|"
+    ],
+    [
+     "exhibit",
+     "2|exhibit|"
+    ],
+    [
+     "interest",
+     "2|interest|"
+    ],
+    [
+     "view",
+     "2|view|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda birkaç Avrupa devleti, kitlesel eğitimin profesyonel bir öğretmen kadrosu olmadan başarılı olamayacağına inanarak ilkokul öğretmenlerini {eğitmek} için özel okullar açtı.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|age|",
+  "o": {
+   "en": "My father has {aged} a lot since he retired.",
+   "tr": "Babam emekli olduğundan beri çok {yaşlandı}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "As the populations of many wealthy countries have ----, companies have begun to design more products for older customers, such as phones with larger buttons and easy-to-open packaging.",
+   "a": "aged",
+   "d": [
+    [
+     "emerged",
+     "2|emerge|"
+    ],
+    [
+     "agreed",
+     "2|agree|"
+    ],
+    [
+     "warmed",
+     "2|warm|"
+    ],
+    [
+     "passed",
+     "2|pass|"
+    ]
+   ],
+   "tr": "Pek çok varlıklı ülkede nüfus {yaşlandıkça} şirketler, büyük tuşlu telefonlar ve kolay açılan ambalajlar gibi yaşlı müşterilere yönelik daha fazla ürün tasarlamaya başladı.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "2|interest|",
+  "o": {
+   "en": "History has always {interested} my brother more than science.",
+   "tr": "Tarih, erkek kardeşimin her zaman fen bilimlerinden daha çok {ilgisini çekmiştir}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "After Napoleon's expedition at the end of the eighteenth century, ancient Egypt ---- European scholars so much that a new academic field, Egyptology, developed within a few decades.",
+   "a": "interested",
+   "d": [
+    [
+     "explored",
+     "2|explore|"
+    ],
+    [
+     "addressed",
+     "2|address|"
+    ],
+    [
+     "abandoned",
+     "2|abandon|"
+    ],
+    [
+     "tested",
+     "2|test|"
+    ]
+   ],
+   "tr": "Napolyon'un on sekizinci yüzyılın sonunda Mısır'a düzenlediği seferden sonra antik Mısır, Avrupalı bilim insanlarının o kadar çok {ilgisini çekti} ki birkaç on yıl içinde yeni bir akademik alan, Mısırbilim doğdu.",
+   "konu": "tarih"
+  },
+  "not": "interest sb: 'birinin ilgisini çekmek' (History interests me). Kişi özne olunca: be interested in (I am interested in history)."
+ },
+ {
+  "id": "2|kill|",
+  "o": {
+   "en": "The disease {killed} all the chickens on the farm.",
+   "tr": "Hastalık çiftlikteki bütün tavukları {öldürdü}.",
+   "konu": "ekonomi"
+  },
+  "s": {
+   "en": "Health researchers estimate that air pollution ---- millions of people around the world every year, far more than road accidents, yet it receives much less public attention.",
+   "a": "kills",
+   "d": [
+    [
+     "cures",
+     "2|cure|"
+    ],
+    [
+     "interests",
+     "2|interest|"
+    ],
+    [
+     "tests",
+     "2|test|"
+    ],
+    [
+     "manages",
+     "2|manage|"
+    ]
+   ],
+   "tr": "Sağlık araştırmacılarının tahminlerine göre hava kirliliği her yıl dünya genelinde milyonlarca insanı, yani trafik kazalarından çok daha fazla kişiyi {öldürüyor}; yine de kamuoyunda çok daha az ilgi görüyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ }
+]

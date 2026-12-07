@@ -431,12 +431,12 @@
  {
   "id": "2|find|",
   "o": {
-   "en": "After months of searching, my brother finally {found} a job in a hotel.",
-   "tr": "Aylarca aradıktan sonra kardeşim sonunda bir otelde iş {buldu}.",
-   "konu": "çalışma"
+   "en": "My dog got lost, but luckily a neighbour {found} him two streets away.",
+   "tr": "Köpeğim kayboldu ama neyse ki bir komşu onu iki sokak ötede {buldu}.",
+   "konu": "toplum"
   },
   "s": {
-   "en": "While repairing an old farmhouse, builders ---- a box of letters hidden under the floorboards, which later helped historians understand everyday rural life in the nineteenth century.",
+   "en": "Traffic researchers have estimated that, in some busy city centres, a surprising share of the cars on the road are driven by people who have not yet ---- a parking space.",
    "a": "found",
    "d": [
     [
@@ -452,12 +452,12 @@
      "2|develop|"
     ],
     [
-     "knew",
+     "known",
      "2|know|"
     ]
    ],
-   "tr": "Eski bir çiftlik evini onaran işçiler, döşeme tahtalarının altına saklanmış bir kutu mektup {buldu}; bu mektuplar daha sonra tarihçilerin on dokuzuncu yüzyılda kırsaldaki gündelik yaşamı anlamasına yardımcı oldu.",
-   "konu": "tarih"
+   "tr": "Trafik araştırmacıları, bazı kalabalık kent merkezlerinde yoldaki araçların şaşırtıcı bir bölümünü henüz park yeri {bulamamış} sürücülerin kullandığını tahmin ediyor.",
+   "konu": "kent"
   },
   "not": ""
  },
@@ -596,9 +596,9 @@
  {
   "id": "2|portray|",
   "o": {
-   "en": "The film {portrays} life in a small village during the war.",
-   "tr": "Film, savaş yıllarında küçük bir köydeki yaşamı {tasvir ediyor}.",
-   "konu": "sanat"
+   "en": "Old fairy tales often {portray} wolves as dangerous and cruel creatures.",
+   "tr": "Eski masallar kurtları çoğu zaman tehlikeli ve acımasız yaratıklar olarak {tasvir eder}.",
+   "konu": "kültür"
   },
   "s": {
    "en": "Television news programmes have been criticised for the way they ---- young people from poor neighbourhoods, often showing them only in stories about crime and rarely in reports about education or work.",
@@ -865,7 +865,7 @@
    "konu": "dil"
   },
   "s": {
-   "en": "Economists ---- the departure of doctors, engineers and scientists from poorer countries to richer ones a 'brain drain', since it leaves developing nations without many of the skilled workers they need.",
+   "en": "Sociologists ---- people born roughly between the early 1980s and the mid-1990s 'millennials', a generation that grew up as the internet spread into everyday life.",
    "a": "call",
    "d": [
     [
@@ -885,10 +885,10 @@
      "2|require|"
     ]
    ],
-   "tr": "Ekonomistler doktorların, mühendislerin ve bilim insanlarının yoksul ülkelerden zengin ülkelere gitmesini 'beyin göçü' olarak {adlandırır}; çünkü bu durum gelişmekte olan ülkeleri ihtiyaç duydukları nitelikli çalışanların birçoğundan yoksun bırakır.",
-   "konu": "göç"
+   "tr": "Sosyologlar, kabaca 1980'lerin başı ile 1990'ların ortası arasında doğanları 'milenyum kuşağı' olarak {adlandırır}; bu kuşak, internetin gündelik hayata yayıldığı yıllarda büyüdü.",
+   "konu": "toplum"
   },
-  "not": "call + nesne + ad: 'bir şeyi ... olarak adlandırmak' (call it a 'brain drain'). Araya as girmez: 'call it as' denmez."
+  "not": "call + nesne + ad: 'birini/bir şeyi ... olarak adlandırmak' (call them 'millennials'). Araya as girmez: 'call them as' denmez."
  },
  {
   "id": "2|accept|",
@@ -997,7 +997,7 @@
    "konu": "eğitim"
   },
   "s": {
-   "en": "Later excavations ---- the theory that the ancient city had been abandoned slowly rather than suddenly, since archaeologists found no signs of fire or war in its final layers.",
+   "en": "Weather records kept over half a century ---- local farmers' impression that the rainy season now starts later than it once did, showing a steady shift in the timing of the first rains.",
    "a": "confirmed",
    "d": [
     [
@@ -1017,8 +1017,8 @@
      "2|allocate|"
     ]
    ],
-   "tr": "Sonraki kazılar, antik kentin birdenbire değil yavaş yavaş terk edildiği yönündeki kuramı {doğruladı}; çünkü arkeologlar kentin son katmanlarında hiçbir yangın ya da savaş izine rastlamadı.",
-   "konu": "antropoloji"
+   "tr": "Yarım yüzyıl boyunca tutulan meteoroloji kayıtları, yerel çiftçilerin yağmur mevsiminin artık eskisinden daha geç başladığı yönündeki izlenimini {doğruladı}; kayıtlar ilk yağmurların zamanlamasında düzenli bir kayma olduğunu gösteriyordu.",
+   "konu": "coğrafya"
   },
   "not": ""
  },

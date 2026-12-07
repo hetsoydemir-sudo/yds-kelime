@@ -1256,9 +1256,9 @@
  {
   "id": "1|basis|isim",
   "o": {
-   "en": "Good food and enough sleep are the {basis} of a healthy life.",
-   "tr": "İyi beslenme ve yeterli uyku, sağlıklı bir yaşamın {temelidir}.",
-   "konu": "toplum"
+   "en": "These old notes will be the {basis} of my new book.",
+   "tr": "Bu eski notlar yeni kitabımın {temeli} olacak.",
+   "konu": "kültür"
   },
   "s": {
    "en": "Roman law, which was collected and organised under Emperor Justinian in the sixth century, later formed the ---- of the legal systems of many continental European countries.",
@@ -1487,8 +1487,8 @@
  {
   "id": "1|advance|isim",
   "o": {
-   "en": "Thanks to {advances} in medicine, people now live longer.",
-   "tr": "Tıptaki {ilerlemeler} sayesinde insanlar artık daha uzun yaşıyor.",
+   "en": "{Advances} in transport mean that people can now cross an ocean in a few hours.",
+   "tr": "Ulaşımdaki {ilerlemeler} sayesinde insanlar artık bir okyanusu birkaç saatte geçebiliyor.",
    "konu": "toplum"
   },
   "s": {

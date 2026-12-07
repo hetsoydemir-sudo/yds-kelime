@@ -761,9 +761,9 @@
  {
   "id": "1|adversely|zarf",
   "o": {
-   "en": "Too much screen time can {adversely} affect children's sleep.",
-   "tr": "Ekran karşısında çok fazla vakit geçirmek çocukların uykusunu {olumsuz yönde} etkileyebilir.",
-   "konu": "medya"
+   "en": "A knee injury {adversely} affected her performance for the rest of the season.",
+   "tr": "Dizindeki sakatlık, sezonun geri kalanında performansını {olumsuz yönde} etkiledi.",
+   "konu": "toplum"
   },
   "s": {
    "en": "The closure of the town's only factory ---- affected local shops, many of which lost most of their customers and were forced to close within a year.",
@@ -893,12 +893,12 @@
  {
   "id": "1|seemingly|zarf",
   "o": {
-   "en": "The shop was {seemingly} closed: the lights were off and nobody answered the door.",
-   "tr": "Dükkân {görünüşe göre} kapalıydı: ışıklar sönüktü ve kapıyı kimse açmadı.",
-   "konu": "kent"
+   "en": "The restaurant is {seemingly} popular: there is always a long queue outside.",
+   "tr": "Restoran {görünüşe göre} çok seviliyor: kapısında hep uzun bir kuyruk oluyor.",
+   "konu": "toplum"
   },
   "s": {
-   "en": "The ancient city was ---- abandoned within a few decades of its founding, as archaeologists have found no buildings or objects dating from any later period, although the reason for this remains unclear.",
+   "en": "Behavioural economists have found that ---- small details, such as which option on a form is already ticked, can greatly change the choices people make about saving or organ donation.",
    "a": "seemingly",
    "d": [
     [
@@ -918,8 +918,8 @@
      "1|respectively|zarf"
     ]
    ],
-   "tr": "Antik kent {görünüşe göre} kuruluşundan sonraki birkaç on yıl içinde terk edilmişti; nitekim arkeologlar daha sonraki bir döneme ait hiçbir yapı ya da nesne bulamadı, ancak bunun nedeni hâlâ belirsiz.",
-   "konu": "tarih"
+   "tr": "Davranışsal iktisatçılar, bir formda hangi seçeneğin önceden işaretlenmiş olduğu gibi {görünüşte} küçük ayrıntıların, insanların birikim ya da organ bağışı konusundaki tercihlerini büyük ölçüde değiştirebildiğini ortaya koymuştur.",
+   "konu": "ekonomi"
   },
   "not": ""
  },

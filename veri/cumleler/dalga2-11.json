@@ -2,9 +2,9 @@
  {
   "id": "1|contact|isim",
   "o": {
-   "en": "After moving abroad, she kept in {contact} with her old friends by email.",
-   "tr": "Yurt dışına taşındıktan sonra eski arkadaşlarıyla e-posta yoluyla {iletişimini} sürdürdü.",
-   "konu": "göç"
+   "en": "The nurse wore gloves to avoid {contact} with the patient's blood.",
+   "tr": "Hemşire, hastanın kanıyla {temastan} kaçınmak için eldiven taktı.",
+   "konu": "çalışma"
   },
   "s": {
    "en": "Anthropologists note that isolated communities which had little ---- with the outside world often preserved older forms of their language long after neighbouring groups had abandoned them.",
@@ -35,9 +35,9 @@
  {
   "id": "1|night|isim",
   "o": {
-   "en": "The library is open until ten at {night} during exam week.",
-   "tr": "Kütüphane sınav haftası boyunca {gece} saat ona kadar açık.",
-   "konu": "eğitim"
+   "en": "Owls sleep during the day and hunt at {night}.",
+   "tr": "Baykuşlar gündüz uyur, {gece} avlanır.",
+   "konu": "coğrafya"
   },
   "s": {
    "en": "Studies of shift workers suggest that people who regularly work during the ---- are more likely to suffer from sleep problems, since the human body is naturally inclined to rest in darkness.",
@@ -200,8 +200,8 @@
  {
   "id": "1|bad|sıfat",
   "o": {
-   "en": "The weather was so {bad} that the school trip was cancelled.",
-   "tr": "Hava o kadar {kötüydü} ki okul gezisi iptal edildi.",
+   "en": "The food in the canteen was so {bad} that most students brought lunch from home.",
+   "tr": "Yemekhanedeki yemekler o kadar {kötüydü} ki öğrencilerin çoğu öğle yemeğini evden getiriyordu.",
    "konu": "eğitim"
   },
   "s": {
@@ -893,9 +893,9 @@
  {
   "id": "1|network|isim",
   "o": {
-   "en": "The city has a good bus {network}, so you don't need a car.",
-   "tr": "Şehrin iyi bir otobüs {ağı} var, bu yüzden arabaya ihtiyacınız yok.",
-   "konu": "kent"
+   "en": "The railway {network} connects all the big cities in the country.",
+   "tr": "Demiryolu {ağı} ülkedeki bütün büyük şehirleri birbirine bağlıyor.",
+   "konu": "coğrafya"
   },
   "s": {
    "en": "Sociologists have found that recent migrants often rely on a ---- of relatives and friends who arrived before them when looking for housing and work in their new country.",
@@ -1256,9 +1256,9 @@
  {
   "id": "1|late|zarf",
   "o": {
-   "en": "The bus came {late}, so I missed the start of the lesson.",
-   "tr": "Otobüs {geç} geldi, bu yüzden dersin başını kaçırdım.",
-   "konu": "eğitim"
+   "en": "She worked {late} every night, so she was always tired in the morning.",
+   "tr": "Her gece {geç} saatlere kadar çalıştığı için sabahları hep yorgundu.",
+   "konu": "çalışma"
   },
   "s": {
    "en": "Because more and more Europeans now marry and start families ---- in life, often in their thirties, the average age of women having their first child has risen steadily in recent decades.",

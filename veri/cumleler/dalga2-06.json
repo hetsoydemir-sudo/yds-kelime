@@ -662,9 +662,9 @@
  {
   "id": "1|science|isim",
   "o": {
-   "en": "Thanks to modern {science}, people today live much longer than in the past.",
-   "tr": "Modern {bilim} sayesinde insanlar bugün geçmişte olduğundan çok daha uzun yaşıyor.",
-   "konu": "toplum"
+   "en": "Modern {science} can explain why earthquakes happen, but it cannot predict them yet.",
+   "tr": "Modern {bilim} depremlerin neden olduğunu açıklayabiliyor ama onları henüz önceden tahmin edemiyor.",
+   "konu": "coğrafya"
   },
   "s": {
    "en": "During the Enlightenment, many thinkers believed that ----, based on observation and experiment, could explain how the world worked without relying on tradition or ancient authority.",
@@ -1025,9 +1025,9 @@
  {
   "id": "1|traditional|sıfat",
   "o": {
-   "en": "At weddings in our village, people still wear {traditional} clothes.",
-   "tr": "Köyümüzdeki düğünlerde insanlar hâlâ {geleneksel} kıyafetler giyiyor.",
-   "konu": "antropoloji"
+   "en": "At the festival, old men played {traditional} music on drums and flutes.",
+   "tr": "Festivalde yaşlı adamlar davul ve flütle {geleneksel} müzik çaldı.",
+   "konu": "sanat"
   },
   "s": {
    "en": "In many villages, ---- crafts such as weaving and pottery, once passed from parents to children, are disappearing as young people move to cities in search of paid work.",
@@ -1586,8 +1586,8 @@
  {
   "id": "1|text|isim",
   "o": {
-   "en": "Read the {text} carefully and then answer the questions below it.",
-   "tr": "{Metni} dikkatlice okuyun ve ardından altındaki soruları cevaplayın.",
+   "en": "She copied the {text} from the board into her notebook.",
+   "tr": "Tahtadaki {metni} defterine geçirdi.",
    "konu": "eğitim"
   },
   "s": {

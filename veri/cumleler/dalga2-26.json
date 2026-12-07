@@ -1,0 +1,1652 @@
+[
+ {
+  "id": "8|cultural heritage|",
+  "o": {
+   "en": "We must protect our {cultural heritage} so that our grandchildren can enjoy it too.",
+   "tr": "Torunlarımız da yararlanabilsin diye {kültürel mirasımızı} korumalıyız.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Flamenco, a style of music and dance that developed over several centuries in southern Spain, is now internationally recognised as an important part of the country's ----.",
+   "a": "cultural heritage",
+   "d": [
+    [
+     "mental health",
+     "8|mental health|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "cognitive development",
+     "8|cognitive development|"
+    ],
+    [
+     "human body",
+     "8|human body|"
+    ]
+   ],
+   "tr": "Güney İspanya'da birkaç yüzyıl boyunca gelişen bir müzik ve dans türü olan flamenko, bugün uluslararası alanda ülkenin {kültürel mirasının} önemli bir parçası olarak kabul ediliyor.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|long period of time|",
+  "o": {
+   "en": "After sitting at a desk for a {long period of time}, I often get backache.",
+   "tr": "Masa başında {uzun süre} oturduktan sonra sık sık sırtım ağrıyor.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Isolated from the mainland for a ---- before a bridge was finally built, the island's small community developed a dialect that visitors from nearby regions could barely understand.",
+   "a": "long period of time",
+   "d": [
+    [
+     "cultural heritage",
+     "8|cultural heritage|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "cognitive development",
+     "8|cognitive development|"
+    ],
+    [
+     "human body",
+     "8|human body|"
+    ]
+   ],
+   "tr": "Sonunda bir köprü yapılana kadar anakaradan {uzun süre} kopuk kalan adanın küçük topluluğu, yakın bölgelerden gelen ziyaretçilerin güçlükle anlayabildiği bir ağız geliştirdi.",
+   "konu": "dil"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|cognitive development|",
+  "o": {
+   "en": "Learning to recognise faces and words is an important step in a baby's {cognitive development}.",
+   "tr": "Yüzleri ve sözcükleri tanımayı öğrenmek, bebeğin {bilişsel gelişiminde} önemli bir adımdır.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Studies of children who grew up in understaffed orphanages suggest that a lack of conversation and play in the first years of life can slow their ----, affecting language, memory and reasoning.",
+   "a": "cognitive development",
+   "d": [
+    [
+     "mental health",
+     "8|mental health|"
+    ],
+    [
+     "cultural heritage",
+     "8|cultural heritage|"
+    ],
+    [
+     "economic growth",
+     "8|economic growth|"
+    ],
+    [
+     "daily life",
+     "8|daily life|"
+    ]
+   ],
+   "tr": "Personeli yetersiz yetimhanelerde büyüyen çocuklar üzerine yapılan araştırmalar, yaşamın ilk yıllarındaki konuşma ve oyun eksikliğinin bu çocukların {bilişsel gelişimini} yavaşlatabileceğini, dil, bellek ve akıl yürütme becerilerini de etkileyebileceğini gösteriyor.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|draw attention (to)|",
+  "o": {
+   "en": "The singer used her concert to {draw attention to} poor children in her city.",
+   "tr": "Şarkıcı, konserini kentindeki yoksul çocuklara {dikkat çekmek} için kullandı.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "In the 1880s, a widely read pamphlet ---- attention to the overcrowded and unhealthy housing in London's poorest districts, and a royal commission was soon set up to investigate the problem.",
+   "a": "drew",
+   "d": [
+    [
+     "took",
+     null
+    ],
+    [
+     "made",
+     null
+    ],
+    [
+     "played",
+     null
+    ],
+    [
+     "had",
+     null
+    ]
+   ],
+   "tr": "1880'lerde çok okunan bir broşür, Londra'nın en yoksul semtlerindeki kalabalık ve sağlıksız konutlara {dikkat çekti}; kısa süre sonra sorunu incelemek üzere bir kraliyet komisyonu kuruldu.",
+   "konu": "tarih"
+  },
+  "not": "draw attention to: 'dikkat çekmek'. pay attention to ise 'dikkat etmek'tir; ikisi sık karıştırılır."
+ },
+ {
+  "id": "8|high blood pressure|",
+  "o": {
+   "en": "My grandfather takes medicine every day for his {high blood pressure}.",
+   "tr": "Dedem {yüksek tansiyonu} için her gün ilaç kullanıyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "As diets in rapidly growing cities shift towards salty processed food, ----, once seen mainly in older people, is increasingly found among young adults as well.",
+   "a": "high blood pressure",
+   "d": [
+    [
+     "mental health",
+     "8|mental health|"
+    ],
+    [
+     "cognitive ability",
+     "8|cognitive ability|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "economic growth",
+     "8|economic growth|"
+    ]
+   ],
+   "tr": "Hızla büyüyen kentlerde beslenme alışkanlıkları tuzlu ve işlenmiş gıdalara kaydıkça, eskiden daha çok yaşlılarda görülen {yüksek tansiyona} artık genç yetişkinlerde de giderek daha sık rastlanıyor.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|mental health|",
+  "o": {
+   "en": "Too much work and too little rest can harm your {mental health}.",
+   "tr": "Çok çalışıp az dinlenmek {ruh sağlığına} zarar verebilir.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Aid agencies now often offer psychological support alongside food and shelter after natural disasters, recognising that survivors' ---- may suffer for years after the event itself.",
+   "a": "mental health",
+   "d": [
+    [
+     "high blood pressure",
+     "8|high blood pressure|"
+    ],
+    [
+     "economic growth",
+     "8|economic growth|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "human body",
+     "8|human body|"
+    ]
+   ],
+   "tr": "Yardım kuruluşları, afetzedelerin {ruh sağlığının} olayın ardından yıllarca zarar görebileceğini bildikleri için doğal afetlerden sonra yiyecek ve barınağın yanı sıra artık çoğu zaman psikolojik destek de sağlıyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|cognitive ability|",
+  "o": {
+   "en": "Older people who do crosswords may keep their {cognitive abilities} for longer.",
+   "tr": "Bulmaca çözen yaşlılar {bilişsel yeteneklerini} daha uzun süre koruyabilir.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Air traffic controllers must follow many aircraft at once and make quick decisions under pressure, so applicants take demanding tests of ---- before being accepted for training.",
+   "a": "cognitive ability",
+   "d": [
+    [
+     "cultural heritage",
+     "8|cultural heritage|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "economic growth",
+     "8|economic growth|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ]
+   ],
+   "tr": "Hava trafik kontrolörleri aynı anda çok sayıda uçağı izlemek ve baskı altında hızlı kararlar vermek zorunda olduğundan, adaylar eğitime kabul edilmeden önce {bilişsel yeteneklerini} ölçen zorlu sınavlara girer.",
+   "konu": "çalışma"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|human activity|",
+  "o": {
+   "en": "Scientists say the forest fires were caused by {human activity}, not by lightning.",
+   "tr": "Bilim insanları orman yangınlarının yıldırımdan değil, {insan faaliyetlerinden} kaynaklandığını söylüyor.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Burnt bones, stone tools and the remains of ancient fireplaces found at the riverside site provide clear evidence of ---- dating back tens of thousands of years.",
+   "a": "human activity",
+   "d": [
+    [
+     "economic growth",
+     "8|economic growth|"
+    ],
+    [
+     "mental health",
+     "8|mental health|"
+    ],
+    [
+     "high blood pressure",
+     "8|high blood pressure|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ]
+   ],
+   "tr": "Nehir kıyısındaki kazı alanında bulunan yanmış kemikler, taş aletler ve eski ocak kalıntıları, on binlerce yıl öncesine uzanan {insan faaliyetlerinin} açık kanıtlarını sunuyor.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|serve the needs|",
+  "o": {
+   "en": "The new bus line {serves the needs} of workers in the industrial area.",
+   "tr": "Yeni otobüs hattı, sanayi bölgesindeki işçilerin {ihtiyaçlarına hizmet ediyor}.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "With most of its residents now over sixty-five, the village council has turned the old school into a health and social centre to better ---- the needs of an ageing population.",
+   "a": "serve",
+   "d": [
+    [
+     "solve",
+     null
+    ],
+    [
+     "take",
+     null
+    ],
+    [
+     "make",
+     null
+    ],
+    [
+     "pay",
+     null
+    ]
+   ],
+   "tr": "Sakinlerinin çoğu artık altmış beş yaşın üzerinde olan köyün yönetimi, yaşlanan nüfusun {ihtiyaçlarına} daha iyi {hizmet etmek} için eski okul binasını bir sağlık ve sosyal yaşam merkezine dönüştürdü.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|economic growth|",
+  "o": {
+   "en": "The country's {economic growth} slowed last year, so fewer people found jobs.",
+   "tr": "Ülkenin {ekonomik büyümesi} geçen yıl yavaşladı, bu yüzden daha az kişi iş bulabildi.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Rapid ---- in South Korea from the 1960s onwards transformed one of the poorest countries in the world into a major industrial power within a few decades.",
+   "a": "economic growth",
+   "d": [
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "mental health",
+     "8|mental health|"
+    ],
+    [
+     "cognitive development",
+     "8|cognitive development|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ]
+   ],
+   "tr": "Güney Kore'de 1960'lardan itibaren yaşanan hızlı {ekonomik büyüme}, dünyanın en yoksul ülkelerinden birini birkaç on yıl içinde büyük bir sanayi gücüne dönüştürdü.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|take time|",
+  "o": {
+   "en": "Painting the whole house will {take} a lot of {time}.",
+   "tr": "Bütün evi boyamak çok {zaman alacak}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Linguists note that a newly coined word usually ---- time to enter major dictionaries, since editors prefer to wait and see whether it stays in common use for several years.",
+   "a": "takes",
+   "d": [
+    [
+     "pays",
+     null
+    ],
+    [
+     "causes",
+     null
+    ],
+    [
+     "draws",
+     null
+    ],
+    [
+     "solves",
+     null
+    ]
+   ],
+   "tr": "Dilbilimcilerin belirttiğine göre yeni türetilmiş bir sözcüğün büyük sözlüklere girmesi genellikle {zaman alır}; sözlük editörleri, sözcüğün birkaç yıl boyunca yaygın biçimde kullanılıp kullanılmadığını görmek için beklemeyi tercih eder.",
+   "konu": "dil"
+  },
+  "not": "take time: '(bir iş) zaman almak'. spend time ise '(biri) zaman geçirmek, harcamak' demektir."
+ },
+ {
+  "id": "8|human body|",
+  "o": {
+   "en": "At school, children learn the names of the parts of the {human body}.",
+   "tr": "Çocuklar okulda {insan vücudunun} bölümlerinin adlarını öğrenir.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Unlike many medieval painters, Renaissance artists often studied anatomy closely, convinced that an accurate understanding of the ---- was essential for realistic painting and sculpture.",
+   "a": "human body",
+   "d": [
+    [
+     "immune system",
+     "8|immune system|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "economic growth",
+     "8|economic growth|"
+    ]
+   ],
+   "tr": "Ortaçağ ressamlarının çoğundan farklı olarak Rönesans sanatçıları, gerçekçi resim ve heykel için {insan vücudunu} doğru kavramanın şart olduğuna inandıklarından anatomiyi çoğu zaman yakından incelerdi.",
+   "konu": "sanat"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|make sure|",
+  "o": {
+   "en": "The teacher {made sure} that every child had a book.",
+   "tr": "Öğretmen her çocuğun bir kitabı {olmasını sağladı}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "To ---- sure that every household is counted, census officials in many countries visit homes that did not send back their forms, sometimes more than once.",
+   "a": "make",
+   "d": [
+    [
+     "take",
+     null
+    ],
+    [
+     "find",
+     null
+    ],
+    [
+     "have",
+     null
+    ],
+    [
+     "pay",
+     null
+    ]
+   ],
+   "tr": "Birçok ülkede nüfus sayımı görevlileri, her hanenin sayıldığından {emin olmak} için formunu geri göndermemiş evleri kimi zaman birden fazla kez ziyaret eder.",
+   "konu": "nüfus"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|widely used|",
+  "o": {
+   "en": "Smartphones are now {widely used} by older people too.",
+   "tr": "Akıllı telefonlar artık yaşlılar arasında da {yaygın olarak kullanılıyor}.",
+   "konu": "medya"
+  },
+  "s": {
+   "en": "Although the barcode was patented in the early 1950s, it did not become ---- in shops until the 1980s, after cheap laser scanners had made reading it at the checkout practical.",
+   "a": "widely used",
+   "d": [
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "economic growth",
+     "8|economic growth|"
+    ]
+   ],
+   "tr": "Barkodun patenti 1950'lerin başında alınmış olsa da barkod, ucuz lazer tarayıcılar kasada okunmasını kolaylaştırdıktan sonra, ancak 1980'lerde mağazalarda {yaygın olarak kullanılır} hâle geldi.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|cause disease|",
+  "o": {
+   "en": "Dirty drinking water can {cause disease} in poor villages.",
+   "tr": "Kirli içme suyu yoksul köylerde {hastalığa yol açabilir}.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "In the nineteenth century, scientists such as Louis Pasteur showed that tiny organisms invisible to the naked eye could ---- disease, a discovery that transformed public hygiene in crowded cities.",
+   "a": "cause",
+   "d": [
+    [
+     "make",
+     null
+    ],
+    [
+     "take",
+     null
+    ],
+    [
+     "solve",
+     null
+    ],
+    [
+     "pay",
+     null
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda Louis Pasteur gibi bilim insanları, çıplak gözle görülemeyen minik organizmaların {hastalığa yol açabildiğini} gösterdi; bu buluş kalabalık kentlerde temizlik ve halk sağlığı anlayışını kökten değiştirdi.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|scientific method|",
+  "o": {
+   "en": "In the {scientific method}, you test an idea before you accept it.",
+   "tr": "{Bilimsel yöntemde} bir fikri kabul etmeden önce sınarsınız.",
+   "konu": "felsefe"
+  },
+  "s": {
+   "en": "Some sociologists doubt that the ---- of the natural sciences can be applied to the study of society, since people may change their behaviour once they know they are being observed.",
+   "a": "scientific method",
+   "d": [
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "economic growth",
+     "8|economic growth|"
+    ],
+    [
+     "human activity",
+     "8|human activity|"
+    ],
+    [
+     "immune system",
+     "8|immune system|"
+    ]
+   ],
+   "tr": "Bazı sosyologlar, insanlar gözlemlendiklerini anlayınca davranışlarını değiştirebildiği için doğa bilimlerindeki {bilimsel yöntemin} toplum araştırmalarına uygulanabileceğinden kuşku duyuyor.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|wide variety of|",
+  "o": {
+   "en": "Our university offers a {wide variety of} clubs, from chess to dance.",
+   "tr": "Üniversitemiz satrançtan dansa kadar {çok çeşitli} kulüpler sunuyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Situated at the crossroads of several trade routes, medieval Samarkand had markets that offered a ---- goods, from Chinese porcelain and Indian spices to Persian carpets.",
+   "a": "wide variety of",
+   "d": [
+    [
+     "natural resources",
+     "8|natural resources|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "native speaker",
+     "8|native speaker|"
+    ],
+    [
+     "natural gas",
+     "8|natural gas|"
+    ]
+   ],
+   "tr": "Birkaç ticaret yolunun kesiştiği bir noktada bulunan ortaçağ Semerkant'ının pazarlarında, Çin porseleninden Hint baharatlarına ve İran halılarına kadar {çok çeşitli} mallar satılıyordu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|immune system|",
+  "o": {
+   "en": "Older people have a weaker {immune system}, so flu is more dangerous for them.",
+   "tr": "Yaşlıların {bağışıklık sistemi} daha zayıf olduğu için grip onlar için daha tehlikelidir.",
+   "konu": "nüfus"
+  },
+  "s": {
+   "en": "Psychologists who followed university students through their exam periods observed that prolonged stress can weaken the ----, leaving them more open to colds and other infections.",
+   "a": "immune system",
+   "d": [
+    [
+     "blood pressure",
+     "8|blood pressure|"
+    ],
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ]
+   ],
+   "tr": "Üniversite öğrencilerini sınav dönemleri boyunca izleyen psikologlar, uzun süren stresin {bağışıklık sistemini} zayıflatarak öğrencileri soğuk algınlığına ve başka enfeksiyonlara karşı daha korumasız bırakabildiğini gözlemledi.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|popular culture|",
+  "o": {
+   "en": "Pop songs, TV series and video games are all part of {popular culture}.",
+   "tr": "Pop şarkıları, televizyon dizileri ve video oyunlarının hepsi {popüler kültürün} parçasıdır.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Until the mid-twentieth century, many literary scholars regarded ----, such as comics and radio dramas, as unworthy of serious study, an attitude that changed as cultural studies emerged as a discipline.",
+   "a": "popular culture",
+   "d": [
+    [
+     "natural resources",
+     "8|natural resources|"
+    ],
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ],
+    [
+     "native speaker",
+     "8|native speaker|"
+    ]
+   ],
+   "tr": "Yirminci yüzyılın ortalarına kadar pek çok edebiyat araştırmacısı, çizgi romanlar ve radyo oyunları gibi {popüler kültür} ürünlerini ciddi bir incelemeye değer görmüyordu; bu tutum, kültürel çalışmaların bir disiplin olarak ortaya çıkmasıyla değişti.",
+   "konu": "medya"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|same time|",
+  "o": {
+   "en": "My sister and I spoke at the {same time}, so nobody understood us.",
+   "tr": "Kız kardeşimle {aynı anda} konuşunca kimse bizi anlamadı.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "The English physicist Isaac Newton and the German philosopher Gottfried Leibniz developed calculus independently at roughly the ----, which later led to a bitter dispute over who deserved the credit.",
+   "a": "same time",
+   "d": [
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "natural gas",
+     "8|natural gas|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ]
+   ],
+   "tr": "İngiliz fizikçi Isaac Newton ile Alman filozof Gottfried Leibniz, diferansiyel ve integral hesabı birbirlerinden bağımsız olarak ve aşağı yukarı {aynı zamanda} geliştirdi; bu da daha sonra buluşun asıl sahibinin kim olduğu konusunda sert bir tartışmaya yol açtı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|spend time|",
+  "o": {
+   "en": "Students {spend} a lot of {time} in the library before exams.",
+   "tr": "Öğrenciler sınavlardan önce kütüphanede çok {zaman geçirir}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Before piped water reached their villages, women in many rural areas ---- a great deal of time each day carrying water from distant wells, leaving them little chance to earn money or study.",
+   "a": "spent",
+   "d": [
+    [
+     "paid",
+     null
+    ],
+    [
+     "drew",
+     null
+    ],
+    [
+     "played",
+     null
+    ],
+    [
+     "solved",
+     null
+    ]
+   ],
+   "tr": "Köylerine borularla su gelmeden önce kırsal bölgelerdeki pek çok kadın, her gün uzaktaki kuyulardan su taşımak için çok {zaman harcardı}; bu da onlara para kazanmak ya da okumak için pek fırsat bırakmazdı.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|clearly stated|",
+  "o": {
+   "en": "The exam rules are {clearly stated} on the first page.",
+   "tr": "Sınav kuralları ilk sayfada {açıkça belirtilmiş}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Because the purpose of the survey was not ---- on the form, many participants suspected that it was linked to tax collection and refused to answer questions about their income.",
+   "a": "clearly stated",
+   "d": [
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "recent research",
+     "8|recent research|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ]
+   ],
+   "tr": "Anketin amacı formda {açıkça belirtilmediği} için katılımcıların çoğu anketin vergi toplamayla bağlantılı olduğundan şüphelendi ve gelirleriyle ilgili soruları yanıtlamayı reddetti.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|natural resources|",
+  "o": {
+   "en": "This region is rich in {natural resources} such as water, forests and coal.",
+   "tr": "Bu bölge su, orman ve kömür gibi {doğal kaynaklar} bakımından zengindir.",
+   "konu": "coğrafya"
+  },
+  "s": {
+   "en": "Environmental economists point out that a country which rapidly uses up its ----, such as forests, fish and fresh water, may look richer on paper while in fact becoming poorer.",
+   "a": "natural resources",
+   "d": [
+    [
+     "natural gas",
+     "8|natural gas|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "recent research",
+     "8|recent research|"
+    ],
+    [
+     "social norm",
+     "8|social norm|"
+    ]
+   ],
+   "tr": "Çevre ekonomistleri, ormanlar, balıklar ve tatlı su gibi {doğal kaynaklarını} hızla tüketen bir ülkenin kâğıt üzerinde daha zengin görünürken aslında yoksullaşıyor olabileceğine dikkat çekiyor.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|native speaker|",
+  "o": {
+   "en": "She is a {native speaker} of Spanish, but her English is perfect too.",
+   "tr": "{Anadili İspanyolca}, ama İngilizcesi de kusursuz.",
+   "konu": "dil"
+  },
+  "s": {
+   "en": "Private language schools often advertise that every one of their teachers is a ----, although many researchers argue that training and experience matter more than the language a teacher grew up speaking.",
+   "a": "native speaker",
+   "d": [
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "natural gas",
+     "8|natural gas|"
+    ],
+    [
+     "blood pressure",
+     "8|blood pressure|"
+    ]
+   ],
+   "tr": "Özel dil okulları reklamlarında çoğu zaman bütün öğretmenlerinin, öğrettikleri dili {anadili olarak konuşan} kişiler olduğunu vurgular; oysa pek çok araştırmacı, eğitimin ve deneyimin, öğretmenin hangi dili konuşarak büyüdüğünden daha önemli olduğunu savunuyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|natural gas|",
+  "o": {
+   "en": "My grandmother cooks on a stove that uses {natural gas}.",
+   "tr": "Büyükannem {doğal gazla} çalışan bir ocakta yemek pişiriyor.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "When cheap ---- began to reach homes through pipelines in the 1960s and 1970s, many European families replaced their coal fires with central heating that was cleaner and easier to use.",
+   "a": "natural gas",
+   "d": [
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "recent research",
+     "8|recent research|"
+    ],
+    [
+     "blood pressure",
+     "8|blood pressure|"
+    ],
+    [
+     "social norm",
+     "8|social norm|"
+    ]
+   ],
+   "tr": "1960'larda ve 1970'lerde ucuz {doğal gaz} boru hatlarıyla evlere ulaşmaya başlayınca pek çok Avrupalı aile kömür sobalarını bırakıp daha temiz ve kullanımı daha kolay merkezî ısıtma sistemlerine geçti.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|blood pressure|",
+  "o": {
+   "en": "The nurse checked my {blood pressure} before the doctor saw me.",
+   "tr": "Doktor beni görmeden önce hemşire {tansiyonumu} ölçtü.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In laboratory studies of stress, volunteers asked to give a speech in front of strangers typically show a rise in heart rate and ----, both of which usually return to normal within an hour.",
+   "a": "blood pressure",
+   "d": [
+    [
+     "immune system",
+     "8|immune system|"
+    ],
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "natural gas",
+     "8|natural gas|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ]
+   ],
+   "tr": "Stres üzerine yapılan laboratuvar çalışmalarında, yabancıların önünde konuşma yapması istenen gönüllülerin kalp atış hızı ve {kan basıncı} genellikle yükselir; ikisi de çoğunlukla bir saat içinde normale döner.",
+   "konu": "psikoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|large amount of|",
+  "o": {
+   "en": "After the festival, there was a {large amount of} rubbish in the park.",
+   "tr": "Festivalden sonra parkta {büyük miktarda} çöp vardı.",
+   "konu": "kent"
+  },
+  "s": {
+   "en": "Building a single medieval cathedral required a ---- stone, timber and labour, which is one reason why many took more than a century to complete.",
+   "a": "large amount of",
+   "d": [
+    [
+     "natural resources",
+     "8|natural resources|"
+    ],
+    [
+     "natural gas",
+     "8|natural gas|"
+    ],
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "recent research",
+     "8|recent research|"
+    ]
+   ],
+   "tr": "Ortaçağda tek bir katedral inşa etmek {büyük miktarda} taş, kereste ve işgücü gerektiriyordu; pek çoğunun tamamlanmasının yüz yıldan uzun sürmesinin bir nedeni de buydu.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|social norm|",
+  "o": {
+   "en": "In many countries, shaking hands when you meet someone is a {social norm}.",
+   "tr": "Birçok ülkede biriyle tanışınca tokalaşmak bir {toplumsal normdur}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Unlike a law, which is written down and enforced by courts, a ---- is usually an unwritten rule that people obey mainly because they fear the disapproval of others.",
+   "a": "social norm",
+   "d": [
+    [
+     "scientific method",
+     "8|scientific method|"
+    ],
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "native speaker",
+     "8|native speaker|"
+    ],
+    [
+     "blood pressure",
+     "8|blood pressure|"
+    ]
+   ],
+   "tr": "Yazıya dökülen ve mahkemelerce uygulanan yasalardan farklı olarak {toplumsal norm}, insanların çoğunlukla başkalarının hoşnutsuzluğundan çekindikleri için uydukları yazılı olmayan bir kuraldır.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|recent research|",
+  "o": {
+   "en": "Our textbook is old, so it does not include {recent research} on the topic.",
+   "tr": "Ders kitabımız eski olduğu için konuyla ilgili {son araştırmalara} yer vermiyor.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Although the Vikings are often imagined as a single people from Scandinavia, ---- based on DNA from ancient graves suggests that they were far more genetically mixed than was once believed.",
+   "a": "recent research",
+   "d": [
+    [
+     "popular culture",
+     "8|popular culture|"
+    ],
+    [
+     "scientific method",
+     "8|scientific method|"
+    ],
+    [
+     "social norm",
+     "8|social norm|"
+    ],
+    [
+     "natural resources",
+     "8|natural resources|"
+    ]
+   ],
+   "tr": "Vikingler çoğu zaman İskandinavya'dan gelen tek bir halk olarak düşünülse de eski mezarlardan alınan DNA'ya dayanan {son araştırmalar}, sanıldığından çok daha karışık bir genetik kökene sahip olduklarını gösteriyor.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "8|take advantage of|",
+  "o": {
+   "en": "We {took advantage of} the cheap tickets and visited Rome.",
+   "tr": "Ucuz biletleri {fırsat bilip} Roma'yı gezdik.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Some coastal towns have ---- advantage of their abandoned harbours by turning old fish markets and boat sheds into museums, restaurants and artists' studios that attract visitors throughout the year.",
+   "a": "taken",
+   "d": [
+    [
+     "made",
+     null
+    ],
+    [
+     "paid",
+     null
+    ],
+    [
+     "found",
+     null
+    ],
+    [
+     "played",
+     null
+    ]
+   ],
+   "tr": "Bazı kıyı kentleri, eski balık hallerini ve tekne barınaklarını yıl boyunca ziyaretçi çeken müzelere, restoranlara ve sanatçı atölyelerine dönüştürerek terk edilmiş limanlarından {yararlandı}.",
+   "konu": "kent"
+  },
+  "not": "take advantage of: 'yararlanmak, fırsat bilmek'. Bir kişiyle kullanılınca 'birini kullanmak, iyi niyetini sömürmek' anlamına da gelir."
+ },
+ {
+  "id": "9|make sb do|",
+  "o": {
+   "en": "My mother {made} me {clean} my room before I could go out.",
+   "tr": "Annem, dışarı çıkmama izin vermeden önce bana odamı {temizletti}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "In many nineteenth-century British prisons, the authorities ---- inmates walk for hours on a large turning wheel, in the belief that hard, boring work would discourage them from committing crimes again.",
+   "a": "made",
+   "d": [
+    [
+     "caused",
+     "9|cause sb to do|"
+    ],
+    [
+     "enabled",
+     "9|enable sb to do|"
+    ],
+    [
+     "led",
+     "9|lead sb to do|"
+    ],
+    [
+     "wanted",
+     "9|want to do|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılda pek çok İngiliz hapishanesinde yetkililer, ağır ve sıkıcı bir işin mahkûmları yeniden suç işlemekten caydıracağına inanarak onları dönen büyük bir çarkın üzerinde saatlerce {yürütürdü}.",
+   "konu": "hukuk"
+  },
+  "not": "make sb do: 'birine yaptırmak', to'suz yalın fiille kurulur. cause, enable ve lead ise to ister: 'caused inmates to walk'."
+ },
+ {
+  "id": "9|reveal that|",
+  "o": {
+   "en": "The report {revealed that} many students skip breakfast before school.",
+   "tr": "Rapor, pek çok öğrencinin okuldan önce kahvaltı {yapmadığını ortaya koydu}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Chemical analysis of residues inside prehistoric pottery ---- that farmers in northern Europe were already making cheese in the Stone Age, when most adults probably could not yet digest fresh milk.",
+   "a": "revealed",
+   "d": [
+    [
+     "believed",
+     "9|believe that|"
+    ],
+    [
+     "knew",
+     "9|know that|"
+    ],
+    [
+     "thought",
+     "9|think that|"
+    ],
+    [
+     "enabled",
+     "9|enable sb to do|"
+    ]
+   ],
+   "tr": "Tarih öncesi çanak çömleğin içindeki kalıntıların kimyasal analizi, Kuzey Avrupa'daki çiftçilerin, yetişkinlerin çoğunun büyük olasılıkla henüz taze sütü sindiremediği Taş Devri'nde bile peynir {yaptığını ortaya koydu}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|know that|",
+  "o": {
+   "en": "We all {know that} smoking is bad for our health.",
+   "tr": "Sigaranın sağlığa zararlı {olduğunu} hepimiz {biliyoruz}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Long before scientists could explain the chemistry involved, farmers in many regions ---- from experience that planting beans or peas in a field helped the next crop grow better.",
+   "a": "knew",
+   "d": [
+    [
+     "caused",
+     "9|cause sb to do|"
+    ],
+    [
+     "enabled",
+     "9|enable sb to do|"
+    ],
+    [
+     "led",
+     "9|lead sb to do|"
+    ],
+    [
+     "began",
+     "9|begin to do|"
+    ]
+   ],
+   "tr": "Bilim insanları işin kimyasını açıklayabilmeden çok önce, birçok bölgedeki çiftçiler bir tarlaya fasulye ya da bezelye ekmenin sonraki ürünün daha iyi yetişmesine yardımcı {olduğunu} deneyimlerinden {biliyordu}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|cause sb to do|",
+  "o": {
+   "en": "The strike {caused} many passengers {to miss} their flights.",
+   "tr": "Grev, pek çok yolcunun uçağını {kaçırmasına neden oldu}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "When a tiny insect destroyed vineyards across France in the late nineteenth century, it ---- many wine growers to abandon their land and seek work in cities or overseas.",
+   "a": "caused",
+   "d": [
+    [
+     "enabled",
+     "9|enable sb to do|"
+    ],
+    [
+     "made",
+     "9|make sb do|"
+    ],
+    [
+     "started",
+     "9|start to do|"
+    ],
+    [
+     "showed",
+     "9|show that|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyılın sonlarında Fransa'nın dört bir yanındaki bağları yok eden küçük bir böcek, pek çok bağcının topraklarını bırakıp kentlerde ya da denizaşırı ülkelerde iş {aramasına neden oldu}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|enable sb to do|",
+  "o": {
+   "en": "A part-time job {enabled} him {to pay} for his own studies.",
+   "tr": "Yarı zamanlı bir iş, okul masraflarını kendi başına {karşılayabilmesini sağladı}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "The system of raised dots developed by Louis Braille in the 1820s ---- blind people to read and write independently, and it is still used around the world today.",
+   "a": "enabled",
+   "d": [
+    [
+     "made",
+     "9|make sb do|"
+    ],
+    [
+     "started",
+     "9|start to do|"
+    ],
+    [
+     "showed",
+     "9|show that|"
+    ],
+    [
+     "indicated",
+     "9|indicate that|"
+    ]
+   ],
+   "tr": "Louis Braille'in 1820'lerde geliştirdiği kabartma noktalardan oluşan sistem, görme engellilerin bağımsız olarak {okuyup yazabilmesini sağladı} ve bugün hâlâ dünyanın her yerinde kullanılıyor.",
+   "konu": "eğitim"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|lead sb to do|",
+  "o": {
+   "en": "His love of animals {led} him {to become} a vet.",
+   "tr": "Hayvan sevgisi onu veteriner {olmaya yöneltti}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "The discovery of large hoards of Roman coins in southern India ---- historians to conclude that trade between the two regions was far more extensive than earlier scholars had imagined.",
+   "a": "led",
+   "d": [
+    [
+     "made",
+     "9|make sb do|"
+    ],
+    [
+     "indicated",
+     "9|indicate that|"
+    ],
+    [
+     "revealed",
+     "9|reveal that|"
+    ],
+    [
+     "assumed",
+     "9|assume that|"
+    ]
+   ],
+   "tr": "Güney Hindistan'da büyük Roma sikkesi definelerinin bulunması, tarihçileri iki bölge arasındaki ticaretin önceki araştırmacıların sandığından çok daha geniş olduğu {sonucuna varmaya yöneltti}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|indicate that|",
+  "o": {
+   "en": "The footprints in the snow {indicate that} someone was here this morning.",
+   "tr": "Kardaki ayak izleri, bu sabah buraya birinin {geldiğini gösteriyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Falling rates of driving licences among young adults in many large cities may ---- that owning a car is no longer the status symbol it once was.",
+   "a": "indicate",
+   "d": [
+    [
+     "believe",
+     "9|believe that|"
+    ],
+    [
+     "assume",
+     "9|assume that|"
+    ],
+    [
+     "lead",
+     "9|lead sb to do|"
+    ],
+    [
+     "encourage",
+     "9|encourage sb to do|"
+    ]
+   ],
+   "tr": "Pek çok büyük kentte ehliyet alan genç yetişkinlerin oranındaki düşüş, araba sahibi olmanın artık eskisi gibi bir statü simgesi {olmadığını gösteriyor} olabilir.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|believe that|",
+  "o": {
+   "en": "Many young people {believe that} they can change the world.",
+   "tr": "Pek çok genç dünyayı {değiştirebileceğine inanıyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Throughout the early modern period, many European rulers ---- that a country's wealth depended mainly on the gold and silver it held, an idea that Adam Smith and later economists rejected as mistaken.",
+   "a": "believed",
+   "d": [
+    [
+     "knew",
+     "9|know that|"
+    ],
+    [
+     "attempted",
+     "9|attempt to do|"
+    ],
+    [
+     "led",
+     "9|lead sb to do|"
+    ],
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ]
+   ],
+   "tr": "Erken modern dönem boyunca pek çok Avrupalı hükümdar, bir ülkenin zenginliğinin büyük ölçüde elindeki altın ve gümüşe {bağlı olduğuna inanıyordu}; Adam Smith ve ondan sonraki iktisatçılar bu düşünceyi yanlış bularak reddetti.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|find that|",
+  "o": {
+   "en": "When I checked the bill, I {found that} the waiter had made a mistake.",
+   "tr": "Hesabı kontrol ettiğimde garsonun bir hata {yaptığını fark ettim}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Analysing household budgets from nineteenth-century Belgium, the German statistician Ernst Engel ---- that the poorer a family was, the larger the share of its income that it spent on food.",
+   "a": "found",
+   "d": [
+    [
+     "attempted",
+     "9|attempt to do|"
+    ],
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ],
+    [
+     "led",
+     "9|lead sb to do|"
+    ]
+   ],
+   "tr": "On dokuzuncu yüzyıl Belçika'sındaki hane bütçelerini inceleyen Alman istatistikçi Ernst Engel, bir aile ne kadar yoksulsa gelirinin o kadar büyük bir bölümünü gıdaya {harcadığını tespit etti}.",
+   "konu": "ekonomi"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|be used to do|",
+  "o": {
+   "en": "In our school, tablets {are used to teach} maths.",
+   "tr": "Okulumuzda tabletler matematik {öğretmek için kullanılıyor}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Before telegraph lines connected Europe's major cities, trained pigeons ---- to carry short messages over long distances, and some news agencies relied on them for the latest stock prices.",
+   "a": "were used",
+   "d": [
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ],
+    [
+     "caused",
+     "9|cause sb to do|"
+    ],
+    [
+     "led",
+     "9|lead sb to do|"
+    ]
+   ],
+   "tr": "Telgraf hatları Avrupa'nın büyük kentlerini birbirine bağlamadan önce eğitilmiş güvercinler uzun mesafelere kısa mesajlar {taşımak için kullanılıyordu}; bazı haber ajansları en güncel borsa fiyatları için bu güvercinlere güveniyordu.",
+   "konu": "medya"
+  },
+  "not": "be used to do: 'yapmak için kullanılmak'. be used to doing ise 'alışkın olmak' demektir: 'I am used to working late.'"
+ },
+ {
+  "id": "9|think that|",
+  "o": {
+   "en": "I {think that} this film is better than the book.",
+   "tr": "Bu filmin kitaptan daha iyi {olduğunu düşünüyorum}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "When asked about the future in several European surveys, many teenagers said they ---- that their generation would end up worse off financially than their parents had been.",
+   "a": "thought",
+   "d": [
+    [
+     "revealed",
+     "9|reveal that|"
+    ],
+    [
+     "continued",
+     "9|continue to do|"
+    ],
+    [
+     "attempted",
+     "9|attempt to do|"
+    ],
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ]
+   ],
+   "tr": "Avrupa'da yapılan birkaç ankette gelecekleri sorulan pek çok genç, kendi kuşaklarının maddi açıdan anne babalarından daha kötü durumda {olacağını düşündüğünü} söyledi.",
+   "konu": "toplum"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|continue to do|",
+  "o": {
+   "en": "Even after she retired, my aunt {continued to} teach music to children.",
+   "tr": "Teyzem emekli olduktan sonra bile çocuklara müzik {öğretmeye devam etti}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "Long after the Western Roman Empire collapsed, many of its roads ---- to carry traders, travellers and armies across Europe for centuries.",
+   "a": "continued",
+   "d": [
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ],
+    [
+     "found",
+     "9|find that|"
+    ],
+    [
+     "believed",
+     "9|believe that|"
+    ]
+   ],
+   "tr": "Batı Roma İmparatorluğu çöktükten çok sonra da imparatorluğun yollarının birçoğu, yüzyıllar boyunca Avrupa'nın dört bir yanında tüccarları, yolcuları ve orduları {taşımaya devam etti}.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|claim that|",
+  "o": {
+   "en": "My little brother {claimed that} the dog ate his homework.",
+   "tr": "Küçük kardeşim ödevini köpeğin {yediğini iddia etti}.",
+   "konu": "eğitim"
+  },
+  "s": {
+   "en": "In ancient times, several Greek cities ---- that the poet Homer had been born there, but no reliable evidence survives to show which of them, if any, was right.",
+   "a": "claimed",
+   "d": [
+    [
+     "knew",
+     "9|know that|"
+    ],
+    [
+     "revealed",
+     "9|reveal that|"
+    ],
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ]
+   ],
+   "tr": "Antik çağda birkaç Yunan kenti, şair Homeros'un kendi topraklarında {doğduğunu iddia ediyordu}; ancak bunlardan hangisinin haklı olduğunu, hatta herhangi birinin haklı olup olmadığını gösterecek güvenilir bir kanıt günümüze ulaşmadı.",
+   "konu": "tarih"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|encourage sb to do|",
+  "o": {
+   "en": "My teacher {encouraged} me {to enter} the poetry competition.",
+   "tr": "Öğretmenim beni şiir yarışmasına {katılmaya teşvik etti}.",
+   "konu": "sanat"
+  },
+  "s": {
+   "en": "By abolishing fines for overdue books, several public libraries hope to ---- families who were put off by the fees to start borrowing again.",
+   "a": "encourage",
+   "d": [
+    [
+     "prevent",
+     "9|prevent sb from doing|"
+    ],
+    [
+     "assume",
+     "9|assume that|"
+    ],
+    [
+     "claim",
+     "9|claim that|"
+    ],
+    [
+     "attempt",
+     "9|attempt to do|"
+    ]
+   ],
+   "tr": "Birkaç halk kütüphanesi, geç iade edilen kitaplar için para cezasını kaldırarak bu cezalar yüzünden kütüphaneden uzaklaşan aileleri yeniden kitap ödünç {almaya teşvik etmeyi} umuyor.",
+   "konu": "kültür"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|assume that|",
+  "o": {
+   "en": "The meeting room was empty, so I {assumed that} the meeting was cancelled.",
+   "tr": "Toplantı odası boştu, bu yüzden toplantının iptal {edildiğini varsaydım}.",
+   "konu": "çalışma"
+  },
+  "s": {
+   "en": "Many early anthropologists simply ---- that all human societies pass through the same fixed stages of development, an idea that later fieldwork showed to be far too simple.",
+   "a": "assumed",
+   "d": [
+    [
+     "continued",
+     "9|continue to do|"
+    ],
+    [
+     "attempted",
+     "9|attempt to do|"
+    ],
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ]
+   ],
+   "tr": "İlk antropologların birçoğu, bütün insan toplumlarının aynı sabit gelişim aşamalarından {geçtiğini} sorgulamadan {varsaymıştı}; sonraki saha çalışmaları bu düşüncenin fazlasıyla basit olduğunu gösterdi.",
+   "konu": "antropoloji"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|prevent sb from doing|",
+  "o": {
+   "en": "The security guard {prevented} the visitors {from touching} the paintings.",
+   "tr": "Güvenlik görevlisi, ziyaretçilerin tablolara {dokunmasını engelledi}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "In medieval and early modern Europe, many towns passed laws that ---- ordinary people from wearing silk, fur and other luxurious materials reserved for the nobility.",
+   "a": "prevented",
+   "d": [
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "led",
+     "9|lead sb to do|"
+    ],
+    [
+     "assumed",
+     "9|assume that|"
+    ],
+    [
+     "found",
+     "9|find that|"
+    ]
+   ],
+   "tr": "Ortaçağ ve erken modern dönem Avrupa'sında pek çok kent, sıradan halkın soylulara ayrılmış ipek ve kürk gibi lüks malzemelerden giysiler {giymesini engelleyen} yasalar çıkardı.",
+   "konu": "hukuk"
+  },
+  "not": "prevent sb from doing: from + -ing ile kurulur; 'prevent sb to do' yanlıştır."
+ },
+ {
+  "id": "9|attempt to do|",
+  "o": {
+   "en": "The thief {attempted to} open the door, but the alarm stopped him.",
+   "tr": "Hırsız kapıyı {açmaya teşebbüs etti}, ama alarm onu durdurdu.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "Several European expeditions in the late eighteenth and early nineteenth centuries ---- to trace the course of the Niger River, but disease and exhaustion defeated most of them long before they reached the sea.",
+   "a": "attempted",
+   "d": [
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ],
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "assumed",
+     "9|assume that|"
+    ],
+    [
+     "appeared",
+     "9|appear to do|"
+    ]
+   ],
+   "tr": "On sekizinci yüzyılın sonları ile on dokuzuncu yüzyılın başlarında birkaç Avrupa keşif heyeti Nijer Nehri'nin izlediği yolu {belirlemeye teşebbüs etti}; ancak heyetlerin çoğu, denize varmadan çok önce hastalığa ve bitkinliğe yenik düştü.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|be likely to do|",
+  "o": {
+   "en": "The new museum {is likely to} attract many tourists this summer.",
+   "tr": "Yeni müze bu yaz {muhtemelen} pek çok turist {çekecek}.",
+   "konu": "kültür"
+  },
+  "s": {
+   "en": "Archaeologists warn that many prehistoric sites along the North Sea coast ---- to disappear within a few decades, as rising sea levels and stronger storms wear away the soft coastline.",
+   "a": "are likely",
+   "d": [
+    [
+     "attempt",
+     "9|attempt to do|"
+    ],
+    [
+     "claim",
+     "9|claim that|"
+    ],
+    [
+     "assume",
+     "9|assume that|"
+    ],
+    [
+     "argue",
+     "9|argue that|"
+    ]
+   ],
+   "tr": "Arkeologlar, deniz seviyesinin yükselmesi ve fırtınaların şiddetlenmesi yumuşak kıyı şeridini aşındırdıkça Kuzey Denizi kıyısındaki tarih öncesinden kalma pek çok arkeolojik alanın birkaç on yıl içinde {muhtemelen yok olacağı} uyarısında bulunuyor.",
+   "konu": "coğrafya"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|appear to do|",
+  "o": {
+   "en": "The new neighbours {appear to} be very friendly people.",
+   "tr": "Yeni komşular çok cana yakın insanlar {gibi görünüyor}.",
+   "konu": "toplum"
+  },
+  "s": {
+   "en": "From the outside, many of the old wooden houses in the historic district ---- to be in good condition, but inspectors discovered that termites had badly damaged much of the wood inside.",
+   "a": "appeared",
+   "d": [
+    [
+     "aimed",
+     "9|aim to do|"
+    ],
+    [
+     "attempted",
+     "9|attempt to do|"
+    ],
+    [
+     "claimed",
+     "9|claim that|"
+    ],
+    [
+     "required",
+     "9|require sb to do|"
+    ]
+   ],
+   "tr": "Tarihî semtteki eski ahşap evlerin birçoğu dışarıdan bakıldığında sağlam {gibi görünüyordu}; ancak yapılan incelemede içerideki ahşabın büyük bölümünün termitler yüzünden ciddi biçimde zarar gördüğü anlaşıldı.",
+   "konu": "kent"
+  },
+  "not": ""
+ },
+ {
+  "id": "9|be shown to do|",
+  "o": {
+   "en": "Walking every day {has been shown to} reduce stress.",
+   "tr": "Her gün yürümenin stresi {azalttığı gösterilmiştir}.",
+   "konu": "psikoloji"
+  },
+  "s": {
+   "en": "Regular contact between members of different ethnic groups, especially when they work together as equals towards a common goal, has been ---- in many studies to be an effective way of reducing prejudice.",
+   "a": "shown",
+   "d": [
+    [
+     "encouraged",
+     "9|encourage sb to do|"
+    ],
+    [
+     "required",
+     "9|be required to do|"
+    ],
+    [
+     "prevented",
+     "9|prevent sb from doing|"
+    ],
+    [
+     "aimed",
+     "9|aim to do|"
+    ]
+   ],
+   "tr": "Pek çok araştırmada, farklı etnik gruplardan insanların düzenli olarak bir araya gelmesinin, özellikle de ortak bir hedef için eşit koşullarda birlikte çalıştıklarında, önyargıyı azaltmanın etkili bir yolu {olduğu gösterilmiştir}.",
+   "konu": "toplum"
+  },
+  "not": ""
+ }
+]

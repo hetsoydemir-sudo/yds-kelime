@@ -68,9 +68,9 @@
  {
   "id": "1|detrimental|sıfat",
   "o": {
-   "en": "Too much screen time can be {detrimental} to children's sleep.",
-   "tr": "Ekran karşısında çok fazla zaman geçirmek çocukların uykusuna {zararlı} olabilir.",
-   "konu": "medya"
+   "en": "Listening to loud music through headphones can be {detrimental} to your hearing.",
+   "tr": "Kulaklıkla yüksek sesli müzik dinlemek kulak sağlığınız için {zararlı} olabilir.",
+   "konu": "toplum"
   },
   "s": {
    "en": "Doctors and sociologists agree that long working hours without proper rest can be ---- to both physical health and family life, as tired parents have less time and energy for their children.",
@@ -370,7 +370,7 @@
    "konu": "kent"
   },
   "s": {
-   "en": "Because the wording of the contract was ----, the two companies interpreted the same clause in completely different ways and eventually had to settle their dispute in court.",
+   "en": "When a survey asks people whether they 'often' feel lonely without explaining what 'often' means, the question is ----, so respondents interpret it in different ways and the results become hard to compare.",
    "a": "ambiguous",
    "d": [
     [
@@ -390,8 +390,8 @@
      "1|abundant|sıfat"
     ]
    ],
-   "tr": "Sözleşmenin ifadesi {muğlak} olduğu için iki şirket aynı maddeyi bambaşka biçimlerde yorumladı ve sonunda anlaşmazlıklarını mahkemede çözmek zorunda kaldı.",
-   "konu": "hukuk"
+   "tr": "Bir anket, 'sık sık' sözcüğünün ne anlama geldiğini açıklamadan insanlara 'sık sık' yalnızlık hissedip hissetmediklerini sorduğunda soru {muğlak} olur; bu yüzden katılımcılar soruyu farklı biçimlerde yorumlar ve sonuçları karşılaştırmak zorlaşır.",
+   "konu": "toplum"
   },
   "not": ""
  },
@@ -502,7 +502,7 @@
    "konu": "eğitim"
   },
   "s": {
-   "en": "Since no written records from the period have survived, historians can only offer ---- explanations for why the settlement was suddenly abandoned, such as a long drought or an outbreak of disease.",
+   "en": "Historical novelists often invent conversations between real people of the past, but good writers keep these dialogues ----, so that readers feel such people could really have spoken that way.",
    "a": "plausible",
    "d": [
     [
@@ -522,8 +522,8 @@
      "1|intrinsic|sıfat"
     ]
    ],
-   "tr": "O döneme ait hiçbir yazılı kayıt günümüze ulaşmadığı için tarihçiler, yerleşim yerinin neden birdenbire terk edildiğine dair uzun bir kuraklık ya da bir salgın gibi yalnızca {akla yatkın} açıklamalar sunabiliyor.",
-   "konu": "tarih"
+   "tr": "Tarihî roman yazarları çoğu zaman geçmişte yaşamış gerçek kişiler arasında geçen konuşmalar uydurur; ama iyi yazarlar bu diyalogların {inandırıcı} olmasına özen gösterir, böylece okurlar o kişilerin gerçekten de öyle konuşmuş olabileceğini hisseder.",
+   "konu": "sanat"
   },
   "not": ""
  },

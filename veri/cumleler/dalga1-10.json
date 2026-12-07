@@ -2,9 +2,9 @@
  {
   "id": "5|effect on|",
   "o": {
-   "en": "The new factory had a huge {effect on} life in our small town.",
-   "tr": "Yeni fabrikanın küçük kasabamızdaki hayat {üzerindeki etkisi} çok büyük oldu.",
-   "konu": "kent"
+   "en": "Soft music often has a calming {effect on} crying babies.",
+   "tr": "Yumuşak müziğin ağlayan bebekler {üzerindeki etkisi} çoğu zaman sakinleştiricidir.",
+   "konu": "psikoloji"
   },
   "s": {
    "en": "Economists have long debated whether raising the minimum wage has a negative ---- employment, since higher labour costs may lead some firms to hire fewer workers.",
@@ -1355,9 +1355,9 @@
  {
   "id": "9|allow sb to do|",
   "o": {
-   "en": "My parents {allowed} me {to stay} out late on Saturdays.",
-   "tr": "Annemle babam cumartesileri geç saate kadar dışarıda {kalmama izin verirdi}.",
-   "konu": "toplum"
+   "en": "Our landlord {allowed} us {to paint} the walls of the flat.",
+   "tr": "Ev sahibimiz dairenin duvarlarını {boyamamıza izin verdi}.",
+   "konu": "kent"
   },
   "s": {
    "en": "In several countries, new labour laws ---- employees to work from home for part of the week, provided that their tasks can be done without being in the office.",
@@ -1520,9 +1520,9 @@
  {
   "id": "9|be thought to do|",
   "o": {
-   "en": "This old castle {is thought to} be more than eight hundred years old.",
-   "tr": "Bu eski kalenin sekiz yüz yıldan daha eski {olduğu düşünülüyor}.",
-   "konu": "tarih"
+   "en": "The fire {is thought to} have started in the kitchen.",
+   "tr": "Yangının mutfakta {başladığı düşünülüyor}.",
+   "konu": "kent"
   },
   "s": {
    "en": "Although no written records survive, the first inhabitants of the island are ---- to have arrived by boat from the mainland several thousand years ago.",

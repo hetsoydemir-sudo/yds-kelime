@@ -596,9 +596,9 @@
  {
   "id": "2|remember|",
   "o": {
-   "en": "I still {remember} my first day at school very clearly.",
-   "tr": "Okuldaki ilk günümü hâlâ çok net {hatırlıyorum}.",
-   "konu": "psikoloji"
+   "en": "Can you {remember} where you parked the car?",
+   "tr": "Arabayı nereye park ettiğini {hatırlıyor musun}?",
+   "konu": "kent"
   },
   "s": {
    "en": "Historians interviewed elderly villagers who could still ---- what daily life had been like before the dam flooded the valley, hoping to record traditions that had since disappeared.",
@@ -761,9 +761,9 @@
  {
   "id": "2|grant|",
   "o": {
-   "en": "The university {granted} her a scholarship to study abroad.",
-   "tr": "Üniversite ona yurt dışında okuması için burs {verdi}.",
-   "konu": "eğitim"
+   "en": "The bank {granted} him a loan to open a small café.",
+   "tr": "Banka, küçük bir kafe açabilmesi için ona kredi {verdi}.",
+   "konu": "ekonomi"
   },
   "s": {
    "en": "After residents had collected thousands of signatures, the city council finally ---- permission to turn the empty factory into a community centre, and building work began the following spring.",
@@ -1223,9 +1223,9 @@
  {
   "id": "2|lessen|",
   "o": {
-   "en": "Talking to a friend can {lessen} the stress of a difficult day.",
-   "tr": "Bir arkadaşla konuşmak, zor bir günün stresini {hafifletebilir}.",
-   "konu": "psikoloji"
+   "en": "Practising every day {lessened} her fear of speaking English, but it never disappeared completely.",
+   "tr": "Her gün pratik yapması İngilizce konuşma korkusunu {azalttı}, ama bu korku hiçbir zaman tamamen geçmedi.",
+   "konu": "dil"
   },
   "s": {
    "en": "In times of sudden energy price rises, some governments give direct cash payments to low-income households in order to ---- the impact on family budgets.",

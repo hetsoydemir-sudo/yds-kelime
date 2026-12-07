@@ -134,8 +134,8 @@
  {
   "id": "1|especially|zarf",
   "o": {
-   "en": "Many tourists visit the city, {especially} in summer.",
-   "tr": "Şehri pek çok turist ziyaret ediyor, {özellikle} de yazın.",
+   "en": "This road is dangerous, {especially} at night when it is raining.",
+   "tr": "Bu yol tehlikelidir, {özellikle} de yağmurlu gecelerde.",
    "konu": "kent"
   },
   "s": {
@@ -1388,8 +1388,8 @@
  {
   "id": "1|drug|isim",
   "o": {
-   "en": "The doctor gave him a new {drug} for his headaches.",
-   "tr": "Doktor baş ağrıları için ona yeni bir {ilaç} verdi.",
+   "en": "This {drug} can make you sleepy, so do not drive after taking it.",
+   "tr": "Bu {ilaç} uyku yapabilir, bu yüzden aldıktan sonra araba kullanmayın.",
    "konu": "toplum"
   },
   "s": {
@@ -1586,9 +1586,9 @@
  {
   "id": "1|true|sıfat",
   "o": {
-   "en": "Is it {true} that the museum is free on Sundays?",
-   "tr": "Müzenin pazar günleri ücretsiz olduğu {doğru} mu?",
-   "konu": "kültür"
+   "en": "Is it {true} that you won the singing competition? Congratulations!",
+   "tr": "Şarkı yarışmasını kazandığın {doğru} mu? Tebrikler!",
+   "konu": "sanat"
   },
   "s": {
    "en": "Researchers warn that many claims shared on social media are not ----, yet such false stories often spread faster than accurate news because they provoke strong reactions.",

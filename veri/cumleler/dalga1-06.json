@@ -601,7 +601,7 @@
    "konu": "toplum"
   },
   "s": {
-   "en": "Although an earlier theory blaming a foreign invasion was popular for decades, few historians now ---- the evidence that the ancient city was abandoned because of a long drought.",
+   "en": "City councils sometimes ---- official census figures, arguing that many local residents, especially recent migrants, were never counted and that their city will therefore receive less public funding than it needs.",
    "a": "dispute",
    "d": [
     [
@@ -621,8 +621,8 @@
      "2|distinguish|"
     ]
    ],
-   "tr": "Bir dış istilayı sorumlu tutan eski bir kuram onlarca yıl boyunca rağbet görmüş olsa da antik kentin uzun süren bir kuraklık yüzünden terk edildiğini gösteren kanıtlara bugün {itiraz eden} tarihçi pek azdır.",
-   "konu": "tarih"
+   "tr": "Belediyeler kimi zaman resmî nüfus sayımı sonuçlarına {itiraz eder}; başta yeni gelen göçmenler olmak üzere pek çok yerel sakinin hiç sayılmadığını, bu yüzden de kentlerinin ihtiyaç duyduğundan daha az kamu kaynağı alacağını öne sürerler.",
+   "konu": "nüfus"
   },
   "not": ""
  },
@@ -1195,7 +1195,7 @@
    "konu": "toplum"
   },
   "s": {
-   "en": "The printing press, which allowed books to be produced quickly and cheaply, is widely ---- as one of the most important inventions in the history of European culture.",
+   "en": "When it first appeared in the 1890s, cinema was dismissed by many critics as cheap entertainment, but today it is widely ---- as a serious art form worthy of academic study.",
    "a": "regarded",
    "d": [
     [
@@ -1215,8 +1215,8 @@
      "2|relate|"
     ]
    ],
-   "tr": "Kitapların hızlı ve ucuz biçimde üretilmesini sağlayan matbaa, genel olarak Avrupa kültür tarihinin en önemli icatlarından biri olarak {kabul edilir}.",
-   "konu": "tarih"
+   "tr": "Sinema 1890'larda ilk ortaya çıktığında pek çok eleştirmen onu ucuz bir eğlence diye küçümsüyordu; bugün ise akademik incelemeye değer ciddi bir sanat dalı olarak geniş çevrelerce {kabul ediliyor}.",
+   "konu": "sanat"
   },
   "not": "regard X as Y: 'X'i Y olarak görmek'; bu anlamda as gerekir. associated ise with, related to, based on ile kullanılır."
  },

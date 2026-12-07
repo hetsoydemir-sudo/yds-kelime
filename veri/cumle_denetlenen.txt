@@ -26,3 +26,13 @@ dalga2-13  # 50 kart (isim/sıfat + fiil), Opus yazdı + Opus denetledi (7 Ara):
 dalga2-15  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 19 kart düzeltildi (11 Türkçe, 2 anlam)
 dalga2-16  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 18 kart düzeltildi (14 başka partileri tekrar eden içerik)
 dalga2-17  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 36 kart düzeltildi (çoğu tekrar eden açılış kalıpları; 3 anlam, 7 içerik)
+dalga2-18  # 50 kart (fiil), Opus yazdı + Opus denetledi (7 Ara): 22 kart düzeltildi (11 içerik: 7 başka partileri tekrar, 4 iddia; 4 İngilizce, 4 Türkçe, 2 not)
+dalga2-19  # 50 kart (20 fiil + 30 edatlı fiil), Opus yazdı + Opus denetledi (7 Ara): 18 kart düzeltildi (3 anlam, 7 Türkçe, 7 tekrar, 1 not)
+dalga2-24  # 50 kart (20 edat + 30 bağlaç), Opus yazdı + Opus denetledi (7 Ara): 19 kart düzeltildi (5 ikinci doğru şık, 3 içerik, 8 Türkçe, 7 not)
+dalga2-23  # 50 kart (48 edat + 2 edatlı kalıp), Opus yazdı + Opus denetledi (7 Ara): 17 kart düzeltildi (1 ikinci doğru şık, 1 anlam: ayrı kart olan kalıp, 4 İngilizce, 5+ Türkçe, 4 olgu, 3 tekrar)
+dalga2-21  # 50 kart (43 phrasal verb + 7 edatlı kalıp), Opus yazdı + Opus denetledi (7 Ara): 19 kart düzeltildi (11 tekrar, 5 içerik, 3 Türkçe, 3 not, 2 zayıf çeldirici)
+dalga2-22  # 50 kart (edatlı kalıp), Opus yazdı + Opus denetledi (7 Ara): 26 kart düzeltildi (15 tekrar, 5 içerik, 6 Türkçe, 2 ikinci doğru şık riski, 1 İngilizce)
+dalga2-20  # 50 kart (45 edatlı fiil + 5 phrasal verb), Opus yazdı + Opus denetledi (7 Ara): 29 kart düzeltildi (12 tekrar, 7 olgu, 4 Türkçe, 3 İngilizce, 2 not, 2 zayıf çeldirici)
+dalga2-25  # 50 kart (28 bağlaç + 22 eşdizim), Opus yazdı + Opus denetledi (7 Ara): 24 kart düzeltildi (10 içerik: 7 tekrar, 8 Türkçe, 3 İngilizce, 2 ikinci doğru şık); bağlaçlar ikinci bir kontrolden geçti
+dalga2-26  # 50 kart (30 eşdizim + 20 fiil kalıbı), Opus yazdı + Opus denetledi (7 Ara): 19 kart düzeltildi (15 tekrar, 3 olgu, 4 Türkçe, 2 not, 1 zayıf çeldirici)
+dalga2-27  # 25 kart (fiil kalıbı), Opus yazdı + Opus denetledi (7 Ara): 22 kart düzeltildi (13 tekrar, 1 ikinci doğru şık, 2 olgu, 6 Türkçe, 5 not, 2 zayıf çeldirici)
