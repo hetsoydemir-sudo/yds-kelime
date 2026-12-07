@@ -45,9 +45,13 @@ def cevapla(p, limit=200, foto_tipler=None, onek="tip-"):
             p.locator("[data-ac]").click(); p.wait_for_timeout(80)
         if p.locator("[data-ogren]").count():
             (p.locator("[data-biliyorum]") if random.random() < 0.2 else p.locator("[data-ogren]")).click()
-        elif p.locator("[data-goster]").count():
-            p.locator("[data-goster]").click(); p.wait_for_timeout(80)
-            p.locator(f"[data-g='{random.choice([1, 2, 3, 3, 4])}']").click()
+        elif p.locator(".kaydir-kart").count():
+            if random.random() < 0.3:
+                p.locator(".kaydir-kart [data-anlam]").click(); p.wait_for_timeout(60)
+            p.locator(random.choice(["[data-sag]", "[data-sag]", "[data-zor]", "[data-sol]"])).click()
+            p.wait_for_timeout(260)
+            if p.locator("[data-devam]").count():
+                p.locator("[data-devam]").first.click()
         elif p.locator(".secenek").count():
             ops = p.locator(".secenek")
             dogru_mu = random.random() < 0.75
@@ -157,6 +161,21 @@ with sync_playwright() as pw:
     p.click("[data-modlar]"); p.wait_for_selector(".modlar"); foto(p, "27-modlar-sonra")
     p.click("[data-alis='zor']"); p.wait_for_selector(".calis")
     t4 = cevapla(p, limit=60); print("zorlandıklarım tipleri:", t4); foto(p, "28-zor-ozet")
+    p.click("[data-ana]"); p.wait_for_selector(".modlar")
+    # Kaydırarak tekrar: sağa sürükle = bildim, sola düğme (bakmadan) = anlam + Devam; takvim değişmez
+    takvim_once = p.evaluate("JSON.stringify(H())")
+    p.click("[data-alis='kaydir']"); p.wait_for_selector(".kaydir-kart"); foto(p, "22-kaydir")
+    kutu = p.locator(".kaydir-kart [data-anlam]").bounding_box()
+    x, y = kutu["x"] + kutu["width"] / 2, kutu["y"] + kutu["height"] / 2
+    p.mouse.move(x, y); p.mouse.down(); p.mouse.move(x + 70, y, steps=5); foto(p, "22b-kaydir-surukle")
+    p.mouse.move(x + 170, y, steps=5); p.mouse.up(); p.wait_for_timeout(450)
+    r = p.evaluate("({mod: OT.mod, cevap: OT.cevap, dogru: OT.dogru})"); print("kaydırarak tekrar, sürükleme sonrası:", r)
+    assert r == {"mod": "kaydir", "cevap": 1, "dogru": 1}, "sağa sürükleme 'bildim' sayılmadı"
+    p.click("[data-sol]"); p.wait_for_timeout(200)
+    assert p.locator("[data-devam]").count() == 1 and "bekliyor" not in p.get_attribute(".kaydir-kart [data-anlam]", "class"), "bakmadan bilemedim: anlam açılmadı"
+    p.click("[data-devam]")
+    t5 = cevapla(p, limit=60); print("kaydırarak tekrar tipleri:", t5); foto(p, "22c-kaydir-ozet")
+    assert p.evaluate("JSON.stringify(H())") == takvim_once, "Kaydırarak tekrar takvimi değiştirdi"
     p.click("[data-ana]"); p.wait_for_selector(".modlar"); p.click("[data-geri-ana]")
 
     # 4b) Listelerim: liste ekranı, arama, listeye göre eleme ve çalışma
@@ -283,9 +302,19 @@ with sync_playwright() as pw:
     assert ust.startswith("yoklama") and p.locator(".cumle").count() == 1, "yoklama cümleyle gelmedi"
     p.evaluate("(id) => { delete S.cm[id]; }", kid)
     p.evaluate(kur, [kid, "ccevir"]); p.wait_for_timeout(150)
-    p.click("[data-goster]"); p.wait_for_timeout(150)
-    assert p.locator(".cumle-tr").count() == 1 and p.locator("[data-g]").count() == 4, "cümleli çevir eksik"
+    assert p.locator(".kaydir-kart .cumle-blok").count() == 1 and p.locator(".cumle-tr").count() == 0, "cümleli kaydırma kartı eksik"
+    p.click(".kaydir-kart [data-anlam]"); p.wait_for_timeout(150)
+    assert p.locator(".cumle-tr").count() == 1 and p.locator("[data-sag], [data-sol], [data-zor]").count() == 3, "cümleli kaydırma kartında çeviri/düğmeler eksik"
     foto(p, "33-ccevir")
+    p.click("[data-sag]"); p.wait_for_timeout(400)
+    planli = p.evaluate("(id) => (S.cm[id]?.due || 0) > Date.now()", kid)
+    print("kaydırma kartı (Cümle içi, bildim) planlandı:", planli); assert planli, "bildim sonrası kart planlanmadı"
+    p.evaluate(kur, [kid, "ccevir"]); p.wait_for_timeout(150)
+    p.click("[data-sol]"); p.wait_for_timeout(200)
+    assert p.locator("[data-devam]").count() == 1 and p.locator(".cumle-tr").count() == 1, "bakmadan bilemedim: anlam ve Devam görünmedi"
+    foto(p, "33b-ccevir-bilemedim")
+    p.click("[data-devam]"); p.wait_for_timeout(200)
+    p.evaluate("(id) => { clearTimeout(OT?.zaman); delete S.cm[id]; }", kid)
     p.evaluate("OT = null; goster('ana')"); p.wait_for_selector(".ana")
     p.evaluate("goster('modlar')"); p.wait_for_selector(".modlar"); foto(p, "30-modlar-cumle-secili")
     p.click("[data-mod='klasik']"); p.wait_for_selector(".ana")

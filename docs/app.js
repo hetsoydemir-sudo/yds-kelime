@@ -13,7 +13,7 @@ const MODLAR = {
   klasik: { ad: 'Klasik', aciklama: 'Anlamını seç, İngilizcesini bul, gerçek YDS şıkları' },
   cumle: { ad: 'Cümle içi', aciklama: 'Kelime cümlede: bağlamdan tahmin, YDS biçiminde boşluk' },
 };
-const ALISTIRMALAR = { usta: 'Bağlaç ustası', es: 'Eş anlam', eslestir: 'Eşleştirme', zor: 'Zorlandıklarım' };
+const ALISTIRMALAR = { kaydir: 'Kaydırarak tekrar', usta: 'Bağlaç ustası', es: 'Eş anlam', eslestir: 'Eşleştirme', zor: 'Zorlandıklarım' };
 
 const TEMALAR = [
   { id: 'kagit', ad: 'Kâğıt', bg: '#f4efe4', sf: '#fffdf7', ink: '#2a2520', ac: '#27467a', f: 'var(--serif)' },
@@ -51,6 +51,7 @@ const SVG = {
   yildizCizgi: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3.5 2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.8l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z"/></svg>',
   modlar: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.8"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.8"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.8"/></svg>',
   esanlam: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M5 9.5c2.3-1.6 4.7-1.6 7 0s4.7 1.6 7 0M5 15c2.3-1.6 4.7-1.6 7 0s4.7 1.6 7 0"/></svg>',
+  kaydir: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="7.5" y="4" width="9" height="14" rx="2.2" transform="rotate(8 12 11)"/><path d="M2.5 20h5M4.5 18l-2 2 2 2M16.5 20h5M19.5 18l2 2-2 2"/></svg>',
   eslestir: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="6" height="5" rx="1.5"/><rect x="3" y="14" width="6" height="5" rx="1.5"/><rect x="15" y="5" width="6" height="5" rx="1.5"/><rect x="15" y="14" width="6" height="5" rx="1.5"/><path d="M9 7.5h2.5l1 9H15M9 16.5h2.5l1-9H15"/></svg>',
   klasik: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2.5"/><path d="M9 9h6M9 13h4"/></svg>',
   cumle: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4 7h16M4 12h9M4 17h12"/><path d="M15.5 12h4.5" stroke-dasharray="1.5 2.5"/></svg>',
@@ -322,6 +323,7 @@ function cevreden(k, adet, filtre) {
 }
 function soruTipiSec(k, c, mod) {
   const yapiOlur = k.y && !k.ya;
+  if (mod === 'kaydir') return cumleli(k) ? 'ccevir' : 'cevir';
   if (mod === 'usta') return k.fn && (!yapiOlur || Math.random() < 0.5) ? 'islev' : 'yapi';
   // Eş anlam: önce ters yön (yakın anlamlılar verilir, kelime bulunur); oturmuş kartta iki yön karışık
   if (mod === 'es') return c?.st === 'r' && (c.ok || 0) >= 2 && Math.random() < 0.5 ? 'es2' : 'es';
@@ -706,7 +708,9 @@ function alistirmaBasla(tur = 'usta') {
   if (tur === 'eslestir') { eslestirBasla(); return; }
   const h = H();
   let sec = [];
-  if (tur === 'usta') {
+  if (tur === 'kaydir') {
+    sec = karistir(eslestirAday().sort((a, b) => (h[a.id].due || 0) - (h[b.id].due || 0)).slice(0, 50)).slice(0, TUR_BOYU);
+  } else if (tur === 'usta') {
     // Önce sık geçenler, biraz karışık
     sec = karistir(KARTLAR.filter(k => (k.fn || (k.y && !k.ya)) && k.r < 90)).slice(0, TUR_BOYU);
   } else if (tur === 'es') {
@@ -979,34 +983,89 @@ function baglacBilgi(k) {
     ${ornek ? `<div class="ornek-kutu" lang="en">${ornek}</div>` : ''}</div>`;
 }
 
+/* "Hatırlıyor musun?" (kendini puanlama), kaydırmalı: kartı sağa at = bildim, sola at = bilemedim, dokun = anlamı; "Zor" ortada.
+   Oturmuş kartın tekrarında ve "Kaydırarak tekrar" alıştırmasında. Cümle içi modunda öğretme cümlesiyle. */
 function cevirEkran(k, cumle = false) {
   calisCerceve(`
-    <article class="yuzey kart" data-kart>
+    <article class="yuzey kart kaydir-kart" data-surukle>
+      <span class="damga sag">Bildim</span><span class="damga sol">Bilemedim</span>
       ${kartUst(k, 'hatırlıyor musun?')}
       ${cumle ? cumleBlok(k.ex.o[0]) : `<div class="kelime ${k.en.length > 16 ? 'orta' : ''}"><span lang="en">${kac(k.en)}</span>${sesBtn(k.en)}</div>`}
       <div class="ayrac"></div>
-      <div class="anlam bekliyor" data-anlam>${cumle ? 'İşaretli kelimenin anlamını düşün, sonra dokun.' : 'Anlamını düşün, sonra dokun.'}</div>
+      <div class="anlam bekliyor" data-anlam>${cumle ? 'İşaretli kelimenin anlamını düşün · dokun: göster' : 'Anlamını düşün · dokun: göster'}</div>
     </article>`,
-    `<button class="btn birincil tam" data-goster>Göster</button>`, k.id);
-  const goster_ = () => {
-    etkilesim();
-    $('[data-anlam]').textContent = anlam(k); $('[data-anlam]').classList.remove('bekliyor');
-    $('[data-anlam]').insertAdjacentHTML('afterend', ikinciHtml(k) + esHtml(k));
-    if (cumle) $('.cumle-blok').insertAdjacentHTML('afterend', cumleTr(k.ex.o[1]));
-    const c = H()[k.id];
-    const et = [1, 2, 3, 4].map(g => planla(c, g, Date.now(), false).etiket);
-    $('.alt').innerHTML = `<div class="notlar">
-      <button class="not n1" data-g="1">Bilmiyorum<small>${et[0]}</small></button>
-      <button class="not n2" data-g="2">Zor<small>${et[1]}</small></button>
-      <button class="not n3" data-g="3">Biliyorum<small>${et[2]}</small></button>
-      <button class="not n4" data-g="4">Kolay<small>${et[3]}</small></button></div>`;
-    tazele();
-    $$('[data-g]').forEach(b => b.onclick = () => { etkilesim(); sonucIsle(k, +b.dataset.g, +b.dataset.g > 1); devam(); });
-    klavye = e => { const n = parseInt(e.key, 10); if (n >= 1 && n <= 4) $(`[data-g="${n}"]`).click(); };
+    `<div class="eleme-btns kaydir-btns">
+      <button class="btn bilmiyorum" data-sol>Bilemedim</button>
+      <button class="btn ikincil" data-zor>Zor</button>
+      <button class="btn biliyorum" data-sag>Bildim</button>
+    </div>
+    <div class="kucuk-not" style="text-align:center">Sağa kaydır: bildim · sola: bilemedim · dokun: anlamı</div>`, k.id);
+  const ot = OT;
+  const kart = $('[data-surukle]');
+  let acik = false, kilit = false;
+  const anlamAc = () => {
+    if (acik) return;
+    acik = true; etkilesim();
+    const a = $('[data-anlam]', kart); a.textContent = anlam(k); a.classList.remove('bekliyor');
+    a.insertAdjacentHTML('afterend', ikinciHtml(k) + esHtml(k));
+    if (cumle) $('.cumle-blok', kart).insertAdjacentHTML('afterend', cumleTr(k.ex.o[1]));
   };
-  $('[data-goster]').onclick = goster_;
-  $('[data-kart]').onclick = e => { if (!e.target.closest('[data-oku]') && $('[data-goster]')) goster_(); };
-  klavye = e => { if (e.key === ' ' || e.key === 'Enter') goster_(); };
+  const damgaSag = $('.damga.sag', kart), damgaSol = $('.damga.sol', kart);
+  const karar = g => {
+    if (kilit || OT !== ot) return; // çift dokunma aynı kartı iki kez saymasın
+    kilit = true; klavye = null;
+    etkilesim();
+    const acikti = acik;
+    sonucIsle(k, g, g > 1);
+    // Anlamına bakmadan "bilemedim" denirse önce anlamı gösterilir (öğrenmeden geçilmesin)
+    if (g === 1 && !acikti) {
+      anlamAc();
+      kart.style.transition = 'transform .25s var(--ease)'; kart.style.transform = '';
+      damgaSag.style.opacity = damgaSol.style.opacity = 0;
+      $('.alt').innerHTML = `<button class="btn birincil tam" data-devam>Devam</button>`;
+      tazele();
+      $('[data-devam]').onclick = devam;
+      klavye = e => { if (e.key === 'Enter' || e.key === ' ') devam(); };
+      $('.kart-alan').scrollTop = 0;
+      return;
+    }
+    const sag = g > 1;
+    (sag ? damgaSag : damgaSol).style.opacity = 1;
+    kart.style.transition = 'transform .28s ease-out, opacity .28s';
+    kart.style.transform = g === 2 ? 'translateY(-30%) scale(.9)' : `translateX(${sag ? 130 : -130}%) rotate(${sag ? 14 : -14}deg)`;
+    kart.style.opacity = '0';
+    setTimeout(() => { if (OT === ot) devam(); }, 220);
+  };
+  $('[data-sag]').onclick = () => karar(3);
+  $('[data-sol]').onclick = () => karar(1);
+  $('[data-zor]').onclick = () => karar(2);
+  klavye = e => {
+    if (e.key === 'ArrowRight' || e.key === '3') karar(3); else if (e.key === 'ArrowLeft' || e.key === '1') karar(1);
+    else if (e.key === 'ArrowUp' || e.key === '2') karar(2); else if (e.key === ' ' || e.key === 'Enter') anlamAc();
+  };
+  // Sürükleme (kenardan başlayan dokunuşlar Safari'nin geri hareketine bırakılır; ses düğmesi sürüklemez)
+  let x0 = null, y0 = 0, dx = 0, id = null;
+  kart.addEventListener('pointerdown', e => {
+    if (kilit || e.target.closest('button') || e.clientX < 24 || e.clientX > innerWidth - 24) return;
+    if (Date.now() - cizimAni < korumaSuresi) return; // önceki ekrandan kalan dokunuş
+    x0 = e.clientX; y0 = e.clientY; dx = 0; id = e.pointerId; kart.setPointerCapture(id); kart.style.transition = 'none';
+  });
+  kart.addEventListener('pointermove', e => {
+    if (x0 === null || e.pointerId !== id) return;
+    dx = e.clientX - x0;
+    kart.style.transform = `translateX(${dx}px) rotate(${dx / 22}deg)`;
+    damgaSag.style.opacity = clamp(dx / 90, 0, 1); damgaSol.style.opacity = clamp(-dx / 90, 0, 1);
+  });
+  const birak = e => {
+    if (x0 === null || e.pointerId !== id) return;
+    const dy = Math.abs(e.clientY - y0);
+    x0 = null;
+    if (Math.abs(dx) > 90) { karar(dx > 0 ? 3 : 1); return; }
+    kart.style.transition = 'transform .25s var(--ease)'; kart.style.transform = ''; damgaSag.style.opacity = damgaSol.style.opacity = 0;
+    if (Math.abs(dx) < 8 && dy < 8) anlamAc();
+  };
+  kart.addEventListener('pointerup', birak);
+  kart.addEventListener('pointercancel', birak);
 }
 
 /** Cevabı işler. Çalışma modunda kartı planlar ve basamağın önceki/sonraki değerini döndürür. */
@@ -1071,7 +1130,7 @@ function ozetEkran(bitti) {
     <p>${alis ? (!OT.cevap ? bosMetin : bitti ? 'Takvime yazılmadı; istersen yeni bir tur başlat.' : `${kalan} soru daha var.`) : bitti ? (OT.liste ? 'Bu listenin tekrarları zamanı gelince gelecek.' : 'Tekrarlar zamanı gelince kendiliğinden gelecek.') : `${kalan} kart daha var. Kısa bir mola da iyi gelir.`}</p>
     ${OT.cevap ? `<div class="ozet-izgara">
       <div class="yuzey"><b>${n || OT.cevap}</b><span>${OT.mod === 'eslestir' ? 'kelime' : 'cevap'}</span></div>
-      <div class="yuzey"><b>%${oran}</b><span>${OT.mod === 'eslestir' ? 'ilk denemede' : 'doğru'}</span></div>
+      <div class="yuzey"><b>%${oran}</b><span>${OT.mod === 'eslestir' ? 'ilk denemede' : OT.mod === 'kaydir' ? 'bildim' : 'doğru'}</span></div>
       <div class="yuzey"><b>${alis ? dk : OT.yeni}</b><span>${alis ? 'dakika' : 'yeni kelime'}</span></div>
     </div>` : ''}
     <div class="btns">
@@ -1121,6 +1180,7 @@ function modlarEkran() {
     <div class="karolar">${modKart('klasik')}${modKart('cumle')}</div>
     <div class="bolum-bas"><span class="etiket">Alıştırmalar</span><span class="kucuk-not">Takvime yazılmaz; dakikana ve serine sayılır</span></div>
     <div class="karolar">
+      ${karo('kaydir', SVG.kaydir, eslesir ? `${sayiTR(eslesir)} kelime · sağa bildim, sola bilemedim` : 'Önce birkaç kelime öğren', !eslesir)}
       ${karo('usta', SVG.bag, 'although mı, despite mı? İşlev ve yapı')}
       ${karo('es', SVG.esanlam, `${sayiTR(esHavuz().length)} kelime · yakın anlamlıyı bul`)}
       ${karo('eslestir', SVG.eslestir, eslesir >= 5 ? 'Son öğrendiklerinle beşli eşleştir' : 'Önce birkaç kelime öğren', eslesir < 5)}
